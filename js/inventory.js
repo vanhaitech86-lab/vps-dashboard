@@ -84,9 +84,9 @@ window.InventoryModule = {
                 slowMachinesQty: 6,
                 slowMachinesVal: 2834611,
                 slowPartsQty: 92,
-                slowPartsVal: 172556412,
+                slowPartsVal: 263101604,
                 totalSlowQty: 98,
-                totalSlowVal: 175391023,
+                totalSlowVal: 265936215,
                 avgMonthlyRev: 8830000000,
                 avgMonthlyInv: 7159772470,
                 weeklyStatus: { '1': 'Đã chốt', '2': 'Đã chốt', '3': 'Đã cập nhật', '4': 'Đang kiểm' },
@@ -97,7 +97,7 @@ window.InventoryModule = {
                     { stt: "4", name: "Part", vals: [null, null, null, null, 433630377], qtys: [null, null, null, null, 7693] },
                     { stt: "5", name: "Dự án", vals: [null, null, null, null, null], qtys: [null, null, null, null, null], isProject: true },
                     { stt: "6", name: "Khác", vals: [null, null, null, null, 142576697], qtys: [null, null, null, null, 1691] },
-                    { stt: "7", name: "Hàng chậm luân chuyển", vals: [null, null, null, null, 175391023], qtys: [null, null, null, null, 98], isSlowMoving: true }
+                    { stt: "7", name: "Hàng chậm luân chuyển", vals: [null, null, null, null, 265936215], qtys: [null, null, null, null, 98], isSlowMoving: true }
                 ]
             },
 

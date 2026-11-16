@@ -199,7 +199,7 @@ function extractMonthFromHeader(row0) {
 // Nguồn: period_archive trong google_sheets_live_data.js (do máy quét lưu) + localStorage (bổ sung từ trình duyệt)
 // ============================================================
 window.VPSArchive = {
-    LS_KEY: 'vps_period_archive_v4',
+    LS_KEY: 'vps_period_archive_v5',
     _arch: null,
     detectPeriod(csv) {
         const text = (csv || []).slice(0, 4).map(r => (r || []).join(' ')).join(' ');
