@@ -10,7 +10,7 @@
 window.CustomersModule = {
     currentPeriod: 'month',
     currentCompany: 'all',
-    selectedMonth: '10/2026',
+    selectedMonth: '11/2026',
 
     monthlyData: {
         '10/2026': {
@@ -2496,15 +2496,45 @@ window.CustomersModule = {
             });
         }
 
+        // Tự động nạp dữ liệu Khách hàng Tháng 11/2026 (Tuần 2) mới quét từ Google Sheets vào monthlyData['11/2026'] (giữ nguyên 10/2026 đã chốt)
+        if (window.LIVE_GOOGLE_SHEETS_DATA && window.LIVE_GOOGLE_SHEETS_DATA.customers_matrix) {
+            const liveMat = window.LIVE_GOOGLE_SHEETS_DATA.customers_matrix;
+            const base10 = JSON.parse(JSON.stringify(this.monthlyData['10/2026'] || {}));
+            const m11 = JSON.parse(JSON.stringify(base10));
+            ['THH', 'Viet', 'XemSon', 'VPSM', 'ITSS', 'VPVPS'].forEach(cId => {
+                if (liveMat[cId] && Object.keys(liveMat[cId]).length > 0) {
+                    m11[cId] = Object.assign({}, m11[cId] || {}, JSON.parse(JSON.stringify(liveMat[cId])));
+                }
+            });
+            // Tính lại m11.all từ 6 đơn vị
+            const cats = ['thue_may', 'mc', 'dv_photo', 'dv_may_in', 'dv_khac', 'cua_hang', 'phan_phoi', 'kh_duoi_3_thang'];
+            m11.all = {};
+            cats.forEach(cat => {
+                const sumObj = { dau: { may: 0, kh: 0 }, ke_hoach: { may: 0, kh: 0 }, tang: { may: 0, kh: 0 }, giam: { may: 0, kh: 0 }, cuoi: { may: 0, kh: 0 } };
+                ['THH', 'Viet', 'XemSon', 'VPSM', 'ITSS', 'VPVPS'].forEach(cId => {
+                    const r = m11[cId] && m11[cId][cat];
+                    if (r) {
+                        sumObj.dau.may += (r.dau?.may || 0); sumObj.dau.kh += (r.dau?.kh || 0);
+                        sumObj.ke_hoach.may += (r.ke_hoach?.may || 0); sumObj.ke_hoach.kh += (r.ke_hoach?.kh || 0);
+                        sumObj.tang.may += (r.tang?.may || 0); sumObj.tang.kh += (r.tang?.kh || 0);
+                        sumObj.giam.may += (r.giam?.may || 0); sumObj.giam.kh += (r.giam?.kh || 0);
+                        sumObj.cuoi.may += (r.cuoi?.may || 0); sumObj.cuoi.kh += (r.cuoi?.kh || 0);
+                    }
+                });
+                m11.all[cat] = sumObj;
+            });
+            this.monthlyData['11/2026'] = m11;
+        }
+
         // Initialize Month Dropdown in table header
         const monthFilter = document.getElementById('customers-month-filter');
         if (monthFilter) {
-            const months = ['10/2026', '09/2026', '08/2026', '07/2026', '06/2026'];
+            const months = ['11/2026', '10/2026', '09/2026', '08/2026', '07/2026', '06/2026'];
             monthFilter.innerHTML = '';
             months.forEach(m => {
                 const opt = document.createElement('option');
                 opt.value = m;
-                opt.textContent = 'THÁNG ' + m.split('/')[0] + ' / ' + m.split('/')[1] + (m === '10/2026' ? ' (Mới nhất)' : '');
+                opt.textContent = 'THÁNG ' + m.split('/')[0] + ' / ' + m.split('/')[1] + (m === '11/2026' ? ' (Tuần 2 - Mới nhất)' : (m === '10/2026' ? ' (Đã chốt sổ)' : ''));
                 if (m === this.selectedMonth) opt.selected = true;
                 monthFilter.appendChild(opt);
             });

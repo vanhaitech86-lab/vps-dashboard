@@ -327,19 +327,19 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
     "THH": {
       "quota": 54,
       "official": 48,
-      "probation": 3,
-      "totalEmployees": 51,
+      "probation": 5,
+      "totalEmployees": 53,
       "resigned": 0,
       "newHires": 2,
       "departments": [
         {
           "name": "Kinh doanh",
-          "quota": 14,
+          "quota": 16,
           "official": 14,
           "newHires": 0,
           "resigned": 0,
-          "probation": 0,
-          "vacancy": 0
+          "probation": 2,
+          "vacancy": 2
         },
         {
           "name": "Kỹ thuật",
@@ -467,9 +467,9 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
     "XemSon": {
       "quota": 98,
       "official": 94,
-      "probation": 0,
-      "totalEmployees": 94,
-      "resigned": 1,
+      "probation": 1,
+      "totalEmployees": 95,
+      "resigned": 0,
       "newHires": 0,
       "departments": [
         {
@@ -492,12 +492,12 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
         },
         {
           "name": "Kỹ thuật",
-          "quota": 43,
+          "quota": 44,
           "official": 43,
           "newHires": 0,
-          "resigned": 1,
-          "probation": 0,
-          "vacancy": 0
+          "resigned": 0,
+          "probation": 1,
+          "vacancy": 1
         },
         {
           "name": "Kế toán",
@@ -658,10 +658,10 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
     },
     "VPVPS": {
       "quota": 25,
-      "official": 18,
+      "official": 17,
       "probation": 1,
-      "totalEmployees": 19,
-      "resigned": 0,
+      "totalEmployees": 18,
+      "resigned": 1,
       "newHires": 0,
       "departments": [
         {
@@ -675,10 +675,10 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
         },
         {
           "name": "Kế hoạch - Cung ứng",
-          "quota": 3,
-          "official": 3,
+          "quota": 2,
+          "official": 2,
           "newHires": 0,
-          "resigned": 0,
+          "resigned": 1,
           "probation": 0,
           "vacancy": 0
         },
@@ -732,7 +732,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
         "A": 6,
         "B": 8,
         "C": 3,
-        "D": 1
+        "D": 0
       }
     }
   },
@@ -971,7 +971,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
     "THH": {
       "thue_may": {
         "dau": {
-          "may": 355,
+          "may": 358,
           "kh": 103
         },
         "ke_hoach": {
@@ -979,15 +979,15 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
           "kh": 5
         },
         "tang": {
-          "may": 8,
-          "kh": 2
+          "may": 1,
+          "kh": 0
         },
         "giam": {
-          "may": 5,
-          "kh": 2
+          "may": 0,
+          "kh": 0
         },
         "cuoi": {
-          "may": 358,
+          "may": 359,
           "kh": 103
         }
       },
@@ -1015,24 +1015,24 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
       },
       "dv_photo": {
         "dau": {
-          "may": 1775,
-          "kh": 628
+          "may": 1779,
+          "kh": 632
         },
         "ke_hoach": {
           "may": 0,
           "kh": 0
         },
         "tang": {
-          "may": 4,
-          "kh": 4
+          "may": 1,
+          "kh": 1
         },
         "giam": {
           "may": 0,
           "kh": 0
         },
         "cuoi": {
-          "may": 1779,
-          "kh": 632
+          "may": 1780,
+          "kh": 633
         }
       },
       "dv_may_in": {
@@ -1082,7 +1082,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
       "phan_phoi": {
         "dau": {
           "may": 0,
-          "kh": 373
+          "kh": 375
         },
         "ke_hoach": {
           "may": 0,
@@ -1090,7 +1090,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
         },
         "tang": {
           "may": 0,
-          "kh": 2
+          "kh": 1
         },
         "giam": {
           "may": 0,
@@ -1098,7 +1098,29 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
         },
         "cuoi": {
           "may": 0,
-          "kh": 375
+          "kh": 376
+        }
+      },
+      "kh_duoi_3_thang": {
+        "dau": {
+          "may": 0,
+          "kh": 65
+        },
+        "ke_hoach": {
+          "may": 0,
+          "kh": 0
+        },
+        "tang": {
+          "may": 0,
+          "kh": 1
+        },
+        "giam": {
+          "may": 0,
+          "kh": 0
+        },
+        "cuoi": {
+          "may": 0,
+          "kh": 66
         }
       }
     },
@@ -1234,6 +1256,50 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
           "may": 0,
           "kh": 317
         }
+      },
+      "kh_duoi_3_thang": {
+        "dau": {
+          "may": 0,
+          "kh": 0
+        },
+        "ke_hoach": {
+          "may": 0,
+          "kh": 0
+        },
+        "tang": {
+          "may": 0,
+          "kh": 0
+        },
+        "giam": {
+          "may": 0,
+          "kh": 0
+        },
+        "cuoi": {
+          "may": 0,
+          "kh": 0
+        }
+      },
+      "cua_hang": {
+        "dau": {
+          "may": 0,
+          "kh": 148
+        },
+        "ke_hoach": {
+          "may": 0,
+          "kh": 5
+        },
+        "tang": {
+          "may": 0,
+          "kh": 8
+        },
+        "giam": {
+          "may": 0,
+          "kh": 0
+        },
+        "cuoi": {
+          "may": 0,
+          "kh": 156
+        }
       }
     },
     "XemSon": {
@@ -1367,6 +1433,28 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
         "cuoi": {
           "may": 0,
           "kh": 503
+        }
+      },
+      "kh_duoi_3_thang": {
+        "dau": {
+          "may": 0,
+          "kh": 0
+        },
+        "ke_hoach": {
+          "may": 0,
+          "kh": 0
+        },
+        "tang": {
+          "may": 0,
+          "kh": 0
+        },
+        "giam": {
+          "may": 0,
+          "kh": 0
+        },
+        "cuoi": {
+          "may": 0,
+          "kh": 0
         }
       }
     },
@@ -1502,6 +1590,28 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
           "may": 0,
           "kh": 70
         }
+      },
+      "kh_duoi_3_thang": {
+        "dau": {
+          "may": 0,
+          "kh": 0
+        },
+        "ke_hoach": {
+          "may": 0,
+          "kh": 0
+        },
+        "tang": {
+          "may": 0,
+          "kh": 0
+        },
+        "giam": {
+          "may": 0,
+          "kh": 0
+        },
+        "cuoi": {
+          "may": 0,
+          "kh": 0
+        }
       }
     },
     "ITSS": {
@@ -1616,6 +1726,28 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
         }
       },
       "phan_phoi": {
+        "dau": {
+          "may": 0,
+          "kh": 0
+        },
+        "ke_hoach": {
+          "may": 0,
+          "kh": 0
+        },
+        "tang": {
+          "may": 0,
+          "kh": 0
+        },
+        "giam": {
+          "may": 0,
+          "kh": 0
+        },
+        "cuoi": {
+          "may": 0,
+          "kh": 0
+        }
+      },
+      "kh_duoi_3_thang": {
         "dau": {
           "may": 0,
           "kh": 0
@@ -1770,12 +1902,34 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
           "may": 0,
           "kh": 0
         }
+      },
+      "kh_duoi_3_thang": {
+        "dau": {
+          "may": 0,
+          "kh": 0
+        },
+        "ke_hoach": {
+          "may": 0,
+          "kh": 0
+        },
+        "tang": {
+          "may": 0,
+          "kh": 0
+        },
+        "giam": {
+          "may": 0,
+          "kh": 0
+        },
+        "cuoi": {
+          "may": 0,
+          "kh": 0
+        }
       }
     },
     "all": {
       "thue_may": {
         "dau": {
-          "may": 4012,
+          "may": 4015,
           "kh": 1231
         },
         "ke_hoach": {
@@ -1783,15 +1937,15 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
           "kh": 0
         },
         "tang": {
-          "may": 70,
-          "kh": 17
+          "may": 63,
+          "kh": 15
         },
         "giam": {
-          "may": 22,
-          "kh": 6
+          "may": 17,
+          "kh": 4
         },
         "cuoi": {
-          "may": 4059,
+          "may": 4060,
           "kh": 1242
         }
       },
@@ -1819,24 +1973,24 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
       },
       "dv_photo": {
         "dau": {
-          "may": 6747,
-          "kh": 2189
+          "may": 6751,
+          "kh": 2193
         },
         "ke_hoach": {
           "may": 0,
           "kh": 0
         },
         "tang": {
-          "may": 69,
-          "kh": 10
+          "may": 66,
+          "kh": 7
         },
         "giam": {
           "may": 33,
           "kh": 17
         },
         "cuoi": {
-          "may": 6783,
-          "kh": 2182
+          "may": 6784,
+          "kh": 2183
         }
       },
       "dv_may_in": {
@@ -1883,10 +2037,10 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
           "kh": 4
         }
       },
-      "phan_phoi": {
+      "cua_hang": {
         "dau": {
           "may": 0,
-          "kh": 1256
+          "kh": 148
         },
         "ke_hoach": {
           "may": 0,
@@ -1894,7 +2048,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
         },
         "tang": {
           "may": 0,
-          "kh": 9
+          "kh": 8
         },
         "giam": {
           "may": 0,
@@ -1902,18 +2056,62 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
         },
         "cuoi": {
           "may": 0,
-          "kh": 1265
+          "kh": 156
+        }
+      },
+      "phan_phoi": {
+        "dau": {
+          "may": 0,
+          "kh": 1258
+        },
+        "ke_hoach": {
+          "may": 0,
+          "kh": 0
+        },
+        "tang": {
+          "may": 0,
+          "kh": 8
+        },
+        "giam": {
+          "may": 0,
+          "kh": 0
+        },
+        "cuoi": {
+          "may": 0,
+          "kh": 1266
+        }
+      },
+      "kh_duoi_3_thang": {
+        "dau": {
+          "may": 0,
+          "kh": 65
+        },
+        "ke_hoach": {
+          "may": 0,
+          "kh": 0
+        },
+        "tang": {
+          "may": 0,
+          "kh": 1
+        },
+        "giam": {
+          "may": 0,
+          "kh": 0
+        },
+        "cuoi": {
+          "may": 0,
+          "kh": 66
         }
       }
     }
   },
   "customers_by_company": {
     "THH": {
-      "total_kh": 1324,
-      "total_may": 3523
+      "total_kh": 1392,
+      "total_may": 3525
     },
     "Viet": {
-      "total_kh": 564,
+      "total_kh": 720,
       "total_may": 833
     },
     "XemSon": {
@@ -7247,14 +7445,14 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
   },
   "historical_vault": {
     "created_at": "2026-11-09 08:16:15",
-    "last_updated": "2026-11-16 11:43:51",
+    "last_updated": "2026-11-16 13:35:37",
     "units": {
       "THH": {
         "company": "THH",
         "companyName": "Tân Hồng Hà",
         "periods": {
           "10/2026": {
-            "recorded_at": "2026-11-16 11:43:51",
+            "recorded_at": "2026-11-16 13:35:37",
             "ds_7pb_kh_trieu": 48983.0,
             "ds_7pb_th_trieu": 20849.1,
             "lg_7pb_kh_trieu": 6402.3,
@@ -7288,17 +7486,17 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
               }
             },
             "inventory_vnd": 28791701143.0,
-            "hr_total": 51,
+            "hr_total": 53,
             "hr_official": 48,
-            "hr_probation": 3,
-            "customers_kh": 1324,
-            "customers_may": 3523,
+            "hr_probation": 5,
+            "customers_kh": 1392,
+            "customers_may": 3525,
             "products_vnd": 13719055668.0,
             "expense_vnd": 1477620000.0
           }
         },
         "latest_snapshot": {
-          "recorded_at": "2026-11-16 11:43:51",
+          "recorded_at": "2026-11-16 13:35:37",
           "ds_7pb_kh_trieu": 48983.0,
           "ds_7pb_th_trieu": 20849.1,
           "lg_7pb_kh_trieu": 6402.3,
@@ -7332,11 +7530,11 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
             }
           },
           "inventory_vnd": 28791701143.0,
-          "hr_total": 51,
+          "hr_total": 53,
           "hr_official": 48,
-          "hr_probation": 3,
-          "customers_kh": 1324,
-          "customers_may": 3523,
+          "hr_probation": 5,
+          "customers_kh": 1392,
+          "customers_may": 3525,
           "products_vnd": 13719055668.0,
           "expense_vnd": 1477620000.0
         }
@@ -7346,7 +7544,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
         "companyName": "Việt",
         "periods": {
           "10/2026": {
-            "recorded_at": "2026-11-16 11:43:51",
+            "recorded_at": "2026-11-16 13:35:37",
             "ds_7pb_kh_trieu": 9808.0,
             "ds_7pb_th_trieu": 6433.6,
             "lg_7pb_kh_trieu": 2206.8,
@@ -7383,14 +7581,14 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
             "hr_total": 40,
             "hr_official": 39,
             "hr_probation": 1,
-            "customers_kh": 564,
+            "customers_kh": 720,
             "customers_may": 833,
             "products_vnd": 1459000000.0,
             "expense_vnd": 1356020000.0
           }
         },
         "latest_snapshot": {
-          "recorded_at": "2026-11-16 11:43:51",
+          "recorded_at": "2026-11-16 13:35:37",
           "ds_7pb_kh_trieu": 9808.0,
           "ds_7pb_th_trieu": 6433.6,
           "lg_7pb_kh_trieu": 2206.8,
@@ -7427,7 +7625,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
           "hr_total": 40,
           "hr_official": 39,
           "hr_probation": 1,
-          "customers_kh": 564,
+          "customers_kh": 720,
           "customers_may": 833,
           "products_vnd": 1459000000.0,
           "expense_vnd": 1356020000.0
@@ -7438,7 +7636,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
         "companyName": "Xem Sơn",
         "periods": {
           "10/2026": {
-            "recorded_at": "2026-11-16 11:43:51",
+            "recorded_at": "2026-11-16 13:35:37",
             "ds_7pb_kh_trieu": 14700.0,
             "ds_7pb_th_trieu": 12130.0,
             "lg_7pb_kh_trieu": 3588.0,
@@ -7466,9 +7664,9 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
               }
             },
             "inventory_vnd": 26287425116.0,
-            "hr_total": 94,
+            "hr_total": 95,
             "hr_official": 94,
-            "hr_probation": 0,
+            "hr_probation": 1,
             "customers_kh": 1185,
             "customers_may": 2792,
             "products_vnd": 0.0,
@@ -7476,7 +7674,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
           }
         },
         "latest_snapshot": {
-          "recorded_at": "2026-11-16 11:43:51",
+          "recorded_at": "2026-11-16 13:35:37",
           "ds_7pb_kh_trieu": 14700.0,
           "ds_7pb_th_trieu": 12130.0,
           "lg_7pb_kh_trieu": 3588.0,
@@ -7504,9 +7702,9 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
             }
           },
           "inventory_vnd": 26287425116.0,
-          "hr_total": 94,
+          "hr_total": 95,
           "hr_official": 94,
-          "hr_probation": 0,
+          "hr_probation": 1,
           "customers_kh": 1185,
           "customers_may": 2792,
           "products_vnd": 0.0,
@@ -7518,7 +7716,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
         "companyName": "VPS M",
         "periods": {
           "10/2026": {
-            "recorded_at": "2026-11-16 11:43:51",
+            "recorded_at": "2026-11-16 13:35:37",
             "ds_7pb_kh_trieu": 2360.0,
             "ds_7pb_th_trieu": 2147.6,
             "lg_7pb_kh_trieu": 727.0,
@@ -7556,7 +7754,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
           }
         },
         "latest_snapshot": {
-          "recorded_at": "2026-11-16 11:43:51",
+          "recorded_at": "2026-11-16 13:35:37",
           "ds_7pb_kh_trieu": 2360.0,
           "ds_7pb_th_trieu": 2147.6,
           "lg_7pb_kh_trieu": 727.0,
@@ -7598,7 +7796,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
         "companyName": "ITSS",
         "periods": {
           "10/2026": {
-            "recorded_at": "2026-11-16 11:43:51",
+            "recorded_at": "2026-11-16 13:35:37",
             "ds_7pb_kh_trieu": 705.0,
             "ds_7pb_th_trieu": 484.0,
             "lg_7pb_kh_trieu": 198.0,
@@ -7642,7 +7840,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
           }
         },
         "latest_snapshot": {
-          "recorded_at": "2026-11-16 11:43:51",
+          "recorded_at": "2026-11-16 13:35:37",
           "ds_7pb_kh_trieu": 705.0,
           "ds_7pb_th_trieu": 484.0,
           "lg_7pb_kh_trieu": 198.0,
@@ -7690,7 +7888,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
         "companyName": "Văn phòng VPS",
         "periods": {
           "10/2026": {
-            "recorded_at": "2026-11-16 11:43:51",
+            "recorded_at": "2026-11-16 13:35:37",
             "ds_7pb_kh_trieu": 5000.0,
             "ds_7pb_th_trieu": 5671.0,
             "lg_7pb_kh_trieu": 500.0,
@@ -7724,8 +7922,8 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
               }
             },
             "inventory_vnd": 1186520404.0,
-            "hr_total": 19,
-            "hr_official": 18,
+            "hr_total": 18,
+            "hr_official": 17,
             "hr_probation": 1,
             "customers_kh": 2224,
             "customers_may": 7757,
@@ -7734,7 +7932,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
           }
         },
         "latest_snapshot": {
-          "recorded_at": "2026-11-16 11:43:51",
+          "recorded_at": "2026-11-16 13:35:37",
           "ds_7pb_kh_trieu": 5000.0,
           "ds_7pb_th_trieu": 5671.0,
           "lg_7pb_kh_trieu": 500.0,
@@ -7768,8 +7966,8 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
             }
           },
           "inventory_vnd": 1186520404.0,
-          "hr_total": 19,
-          "hr_official": 18,
+          "hr_total": 18,
+          "hr_official": 17,
           "hr_probation": 1,
           "customers_kh": 2224,
           "customers_may": 7757,
@@ -7779,6 +7977,61 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
       }
     },
     "audit_log": [
+      {
+        "timestamp": "2026-11-16 13:35:37",
+        "company": "VPSM",
+        "companyName": "VPS Miền Trung",
+        "module": "2. 7 Phòng ban (DS & LG)",
+        "period": "10/2026",
+        "metric": "Chốt sổ chính thức Doanh số & Lãi gộp Tháng 10/2026",
+        "oldValue": "DS T10: 1.895,00 tr | LG: 221,00 tr",
+        "newValue": "DS KH: 2.360,00 tr | DS TH: 2.147,60 tr (91,0%) | LG KH: 727,00 tr | LG TH: 664,50 tr (91,4%)",
+        "status": "ĐÃ CHỐT SỔ THÁNG 10"
+      },
+      {
+        "timestamp": "2026-11-16 13:35:37",
+        "company": "VPVPS",
+        "companyName": "Văn phòng VPS",
+        "module": "4. Khách hàng & 6. Nhân sự",
+        "period": "10/2026",
+        "metric": "Biến động KH & Nhân sự",
+        "oldValue": "NS: 19 NV | KH: 2224",
+        "newValue": "NS: 18 NV | KH: 2224",
+        "status": "ĐỒNG BỘ KỲ 10/2026"
+      },
+      {
+        "timestamp": "2026-11-16 13:35:37",
+        "company": "XemSon",
+        "companyName": "Xem Sơn",
+        "module": "4. Khách hàng & 6. Nhân sự",
+        "period": "10/2026",
+        "metric": "Biến động KH & Nhân sự",
+        "oldValue": "NS: 94 NV | KH: 1185",
+        "newValue": "NS: 95 NV | KH: 1185",
+        "status": "ĐỒNG BỘ KỲ 10/2026"
+      },
+      {
+        "timestamp": "2026-11-16 13:35:37",
+        "company": "Viet",
+        "companyName": "Việt",
+        "module": "4. Khách hàng & 6. Nhân sự",
+        "period": "10/2026",
+        "metric": "Biến động KH & Nhân sự",
+        "oldValue": "NS: 40 NV | KH: 564",
+        "newValue": "NS: 40 NV | KH: 720",
+        "status": "ĐỒNG BỘ KỲ 10/2026"
+      },
+      {
+        "timestamp": "2026-11-16 13:35:37",
+        "company": "THH",
+        "companyName": "Tân Hồng Hà",
+        "module": "4. Khách hàng & 6. Nhân sự",
+        "period": "10/2026",
+        "metric": "Biến động KH & Nhân sự",
+        "oldValue": "NS: 51 NV | KH: 1324",
+        "newValue": "NS: 53 NV | KH: 1392",
+        "status": "ĐỒNG BỘ KỲ 10/2026"
+      },
       {
         "timestamp": "2026-11-16 11:43:51",
         "company": "VPSM",
