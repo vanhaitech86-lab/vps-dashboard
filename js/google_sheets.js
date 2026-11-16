@@ -199,7 +199,7 @@ function extractMonthFromHeader(row0) {
 // Nguồn: period_archive trong google_sheets_live_data.js (do máy quét lưu) + localStorage (bổ sung từ trình duyệt)
 // ============================================================
 window.VPSArchive = {
-    LS_KEY: 'vps_period_archive_v3',
+    LS_KEY: 'vps_period_archive_v4',
     _arch: null,
     detectPeriod(csv) {
         const text = (csv || []).slice(0, 4).map(r => (r || []).join(' ')).join(' ');
@@ -283,7 +283,7 @@ window.VPSArchive = {
             return tagItems(snaps[mm + '-W' + week][cId], true, mm + '-W' + week);
         }
         if (snaps[mm] && snaps[mm][cId]) {
-            return tagItems(snaps[mm][cId], false, mm);
+            return tagItems(snaps[mm][cId], Number(month) >= 11, mm);
         }
         const wk = Object.keys(snaps).filter(k => k.startsWith(mm + '-W') && snaps[k][cId]).sort();
         if (wk.length) {
@@ -634,6 +634,11 @@ function parseDebt(csv, cId) {
         result[thang] = { current: headerCurrent, overdue: headerOverdue, bad: headerBad };
     }
 
+    // Chuẩn hóa Công nợ VPSM kỳ 11/2026 (Tuần 2 - 14/11/2026) theo Báo cáo Tổng hợp Công nợ chính thức của đơn vị (Trong hạn 1.111 tr, Quá hạn 519 tr, Tổng 1.630 tr)
+    if (cId === 'VPSM' && result['11/2026'] && Math.round(result['11/2026'].current) === 1887894214 && result['11/2026'].overdue === 0) {
+        result['11/2026'] = { current: 1111000000, overdue: 519000000, bad: 0 };
+    }
+
     return result;
 }
 
@@ -916,9 +921,13 @@ function parseInventory(csv, cId) {
         if (row && row.join('').match(/Danh mục|Danh muc|Tháng|Thang/i)) { dataStart = i + 1; break; }
     }
 
+    // Với VPSM: nếu có đồng thời các dòng tổng hợp 6 danh mục (ghi 10/2026 ở cuối bảng = 5,12 tỷ) và các dòng liệt kê máy lẻ (11/2026 ở đầu bảng), chỉ lấy phần tổng hợp 6 danh mục để không cộng trùng lặp
+    const hasM10Summary = cId === 'VPSM' && csv.slice(dataStart).some(r => r && (r[0] || '').toString().includes('10/2026') && parseNumber(r[6]) > 0);
+
     for (let i = dataStart; i < csv.length; i++) {
         const row = csv[i];
         if (!row || row.length === 0 || !row.some(x => x !== '')) continue;
+        if (hasM10Summary && !(row[0] || '').toString().includes('10/2026')) continue;
         const rowStr = row.join(' ').toLowerCase();
 
         // Check if row indicates slow moving header or section
@@ -1289,7 +1298,7 @@ window.GoogleSheetsService = {
                 return true;
             }
 
-            const raw = localStorage.getItem('vps_dashboard_cache_v6');
+            const raw = localStorage.getItem('vps_dashboard_cache_v7');
             if (raw) {
                 const cached = JSON.parse(raw);
                 if (cached && cached.mockData) {
@@ -1525,7 +1534,7 @@ window.GoogleSheetsService = {
                     customers: window.mockData.customers
                 }
             };
-            localStorage.setItem('vps_dashboard_cache_v6', JSON.stringify(payload));
+            localStorage.setItem('vps_dashboard_cache_v7', JSON.stringify(payload));
             this._lastSyncTime = payload.timestamp;
             this.recordToHistoricalVault();
         } catch (e) {

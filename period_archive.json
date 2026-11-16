@@ -543,7 +543,7 @@
         ]
       },
       "XemSon": {
-        "captured_at": "2026-11-16 08:28:44",
+        "captured_at": "2026-11-16 09:09:22",
         "items": [
           {
             "deptId": "phan_phoi",
@@ -1697,7 +1697,7 @@
     },
     "11/2026-W2": {
       "Viet": {
-        "captured_at": "2026-11-16 08:28:44",
+        "captured_at": "2026-11-16 09:09:22",
         "items": [
           {
             "deptId": "thue_may",
@@ -1772,7 +1772,7 @@
         ]
       },
       "VPSM": {
-        "captured_at": "2026-11-16 08:28:44",
+        "captured_at": "2026-11-16 09:09:22",
         "items": [
           {
             "deptId": "phan_phoi",
@@ -1875,7 +1875,7 @@
         ]
       },
       "VPVPS": {
-        "captured_at": "2026-11-16 08:28:44",
+        "captured_at": "2026-11-16 09:09:22",
         "items": [
           {
             "deptId": "khac",
@@ -1892,15 +1892,284 @@
             "plan_year_lg": 5000.0
           }
         ]
+      },
+      "ITSS": {
+        "captured_at": "2026-11-16 09:09:22",
+        "items": [
+          {
+            "deptId": "phan_phoi",
+            "comp": "ITSS",
+            "name": "Outsourcing",
+            "note": "",
+            "ytd_ds": 4450.0,
+            "ytd_lg": 1576.0,
+            "m8_ds": 0.0,
+            "m8_lg": 134.0,
+            "plan_m_ds": 600.0,
+            "plan_m_lg": 175.0,
+            "plan_year_ds": 5400.0,
+            "plan_year_lg": 1500.0
+          },
+          {
+            "deptId": "du_an",
+            "comp": "ITSS",
+            "name": "Dự án CNTT ITSS",
+            "note": "Giải pháp phần mềm và mạng",
+            "ytd_ds": 0.0,
+            "ytd_lg": 0.0,
+            "m8_ds": 0.0,
+            "m8_lg": 0.0,
+            "plan_m_ds": 105.0,
+            "plan_m_lg": 23.0,
+            "plan_year_ds": 1200.0,
+            "plan_year_lg": 165.0
+          }
+        ]
+      },
+      "THH": {
+        "captured_at": "2026-11-16 09:09:22",
+        "items": [
+          {
+            "deptId": "phan_phoi",
+            "comp": "THH",
+            "name": "Kinh doanh bán buôn",
+            "note": "Phân phối đại lý miền Bắc",
+            "ytd_ds": 44087.8,
+            "ytd_lg": 5504.2,
+            "m8_ds": 3097.0,
+            "m8_lg": 247.76,
+            "plan_m_ds": 10834.0,
+            "plan_m_lg": 867.0,
+            "plan_year_ds": 100000.0,
+            "plan_year_lg": 8000.0
+          },
+          {
+            "deptId": "thue_may",
+            "comp": "THH",
+            "name": "Thuê máy Tân Hồng Hà",
+            "note": "Cho thuê máy photocopy miền Bắc",
+            "ytd_ds": 5709.0,
+            "ytd_lg": 2013.0,
+            "m8_ds": 0.0,
+            "m8_lg": 0.0,
+            "plan_m_ds": 733.0,
+            "plan_m_lg": 440.0,
+            "plan_year_ds": 8000.0,
+            "plan_year_lg": 4800.0
+          },
+          {
+            "deptId": "dich_vu",
+            "comp": "THH",
+            "name": "Tổ Dịch vụ THH",
+            "note": "Bảo trì bảo dưỡng sửa chữa",
+            "ytd_ds": 11605.8,
+            "ytd_lg": 3856.4,
+            "m8_ds": 462.0,
+            "m8_lg": 115.5,
+            "plan_m_ds": 1833.0,
+            "plan_m_lg": 733.0,
+            "plan_year_ds": 20000.0,
+            "plan_year_lg": 8000.0
+          },
+          {
+            "deptId": "dich_vu",
+            "comp": "THH",
+            "name": "Tổ mực in THH",
+            "note": "Cung cấp thay thế mực in",
+            "ytd_ds": 2836.5,
+            "ytd_lg": 1424.0,
+            "m8_ds": 101.0,
+            "m8_lg": 42.42,
+            "plan_m_ds": 550.0,
+            "plan_m_lg": 220.0,
+            "plan_year_ds": 6000.0,
+            "plan_year_lg": 2400.0
+          },
+          {
+            "deptId": "dich_vu",
+            "comp": "THH",
+            "name": "Metercharge THH",
+            "note": "Dịch vụ thu phí bản in chụp",
+            "ytd_ds": 2136.3,
+            "ytd_lg": 1110.9,
+            "m8_ds": 0.0,
+            "m8_lg": 0.0,
+            "plan_m_ds": 458.0,
+            "plan_m_lg": 274.0,
+            "plan_year_ds": 5000.0,
+            "plan_year_lg": 3000.0
+          },
+          {
+            "deptId": "online",
+            "comp": "THH",
+            "name": "Kinh doanh Online THH",
+            "note": "Bán hàng trực tuyến",
+            "ytd_ds": 865.8,
+            "ytd_lg": 20.1,
+            "m8_ds": 11.0,
+            "m8_lg": 0.22,
+            "plan_m_ds": 275.0,
+            "plan_m_lg": 8.3,
+            "plan_year_ds": 11000.0,
+            "plan_year_lg": 890.0
+          },
+          {
+            "deptId": "du_an",
+            "comp": "THH",
+            "name": "Dự án Tân Hồng Hà",
+            "note": "Dự án thầu thiết bị miền Bắc",
+            "ytd_ds": 19199.9,
+            "ytd_lg": 7611.1,
+            "m8_ds": 375.0,
+            "m8_lg": 112.5,
+            "plan_m_ds": 30000.0,
+            "plan_m_lg": 3000.0,
+            "plan_year_ds": 100000.0,
+            "plan_year_lg": 10000.0
+          },
+          {
+            "deptId": "kdth",
+            "comp": "THH",
+            "name": "Kinh doanh tổng hợp THH",
+            "note": "Thương mại tổng hợp",
+            "ytd_ds": 27348.7,
+            "ytd_lg": 1673.5,
+            "m8_ds": 4187.0,
+            "m8_lg": 251.22,
+            "plan_m_ds": 4300.0,
+            "plan_m_lg": 860.0,
+            "plan_year_ds": 30000.0,
+            "plan_year_lg": 6000.0
+          }
+        ]
+      }
+    },
+    "11/2026": {
+      "THH": {
+        "captured_at": "2026-11-16 09:09:22",
+        "items": [
+          {
+            "deptId": "phan_phoi",
+            "comp": "THH",
+            "name": "Kinh doanh bán buôn",
+            "note": "Phân phối đại lý miền Bắc",
+            "ytd_ds": 44087.8,
+            "ytd_lg": 5504.2,
+            "m8_ds": 3097.0,
+            "m8_lg": 247.76,
+            "plan_m_ds": 10834.0,
+            "plan_m_lg": 867.0,
+            "plan_year_ds": 100000.0,
+            "plan_year_lg": 8000.0
+          },
+          {
+            "deptId": "thue_may",
+            "comp": "THH",
+            "name": "Thuê máy Tân Hồng Hà",
+            "note": "Cho thuê máy photocopy miền Bắc",
+            "ytd_ds": 5709.0,
+            "ytd_lg": 2013.0,
+            "m8_ds": 0.0,
+            "m8_lg": 0.0,
+            "plan_m_ds": 733.0,
+            "plan_m_lg": 440.0,
+            "plan_year_ds": 8000.0,
+            "plan_year_lg": 4800.0
+          },
+          {
+            "deptId": "dich_vu",
+            "comp": "THH",
+            "name": "Tổ Dịch vụ THH",
+            "note": "Bảo trì bảo dưỡng sửa chữa",
+            "ytd_ds": 11605.8,
+            "ytd_lg": 3856.4,
+            "m8_ds": 462.0,
+            "m8_lg": 115.5,
+            "plan_m_ds": 1833.0,
+            "plan_m_lg": 733.0,
+            "plan_year_ds": 20000.0,
+            "plan_year_lg": 8000.0
+          },
+          {
+            "deptId": "dich_vu",
+            "comp": "THH",
+            "name": "Tổ mực in THH",
+            "note": "Cung cấp thay thế mực in",
+            "ytd_ds": 2836.5,
+            "ytd_lg": 1424.0,
+            "m8_ds": 101.0,
+            "m8_lg": 42.42,
+            "plan_m_ds": 550.0,
+            "plan_m_lg": 220.0,
+            "plan_year_ds": 6000.0,
+            "plan_year_lg": 2400.0
+          },
+          {
+            "deptId": "dich_vu",
+            "comp": "THH",
+            "name": "Metercharge THH",
+            "note": "Dịch vụ thu phí bản in chụp",
+            "ytd_ds": 2136.3,
+            "ytd_lg": 1110.9,
+            "m8_ds": 0.0,
+            "m8_lg": 0.0,
+            "plan_m_ds": 458.0,
+            "plan_m_lg": 274.0,
+            "plan_year_ds": 5000.0,
+            "plan_year_lg": 3000.0
+          },
+          {
+            "deptId": "online",
+            "comp": "THH",
+            "name": "Kinh doanh Online THH",
+            "note": "Bán hàng trực tuyến",
+            "ytd_ds": 865.8,
+            "ytd_lg": 20.1,
+            "m8_ds": 11.0,
+            "m8_lg": 0.22,
+            "plan_m_ds": 275.0,
+            "plan_m_lg": 8.3,
+            "plan_year_ds": 11000.0,
+            "plan_year_lg": 890.0
+          },
+          {
+            "deptId": "du_an",
+            "comp": "THH",
+            "name": "Dự án Tân Hồng Hà",
+            "note": "Dự án thầu thiết bị miền Bắc",
+            "ytd_ds": 19199.9,
+            "ytd_lg": 7611.1,
+            "m8_ds": 375.0,
+            "m8_lg": 112.5,
+            "plan_m_ds": 30000.0,
+            "plan_m_lg": 3000.0,
+            "plan_year_ds": 100000.0,
+            "plan_year_lg": 10000.0
+          },
+          {
+            "deptId": "kdth",
+            "comp": "THH",
+            "name": "Kinh doanh tổng hợp THH",
+            "note": "Thương mại tổng hợp",
+            "ytd_ds": 27348.7,
+            "ytd_lg": 1673.5,
+            "m8_ds": 4187.0,
+            "m8_lg": 251.22,
+            "plan_m_ds": 4300.0,
+            "plan_m_lg": 860.0,
+            "plan_year_ds": 30000.0,
+            "plan_year_lg": 6000.0
+          }
+        ]
       }
     }
   },
   "current": {
-    "THH": "10/2026",
+    "THH": "11/2026",
     "Viet": "11/2026-W2",
     "XemSon": "11/2026-W1",
     "VPSM": "11/2026-W2",
-    "ITSS": "10/2026",
+    "ITSS": "11/2026-W2",
     "VPVPS": "11/2026-W2"
   },
   "locked": {
@@ -1934,6 +2203,30 @@
     }
   },
   "log": [
+    {
+      "time": "2026-11-16 09:06:14",
+      "company": "ITSS",
+      "event": "NEW_SNAPSHOT",
+      "detail": "Lưu kỳ 11/2026-W2"
+    },
+    {
+      "time": "2026-11-16 09:06:14",
+      "company": "ITSS",
+      "event": "AUTO_LOCK",
+      "detail": "Đơn vị chuyển từ kỳ 10/2026 sang 11/2026-W2: đã lưu & khóa kỳ 10/2026"
+    },
+    {
+      "time": "2026-11-16 09:06:14",
+      "company": "THH",
+      "event": "NEW_SNAPSHOT",
+      "detail": "Lưu kỳ 11/2026"
+    },
+    {
+      "time": "2026-11-16 09:06:14",
+      "company": "THH",
+      "event": "AUTO_LOCK",
+      "detail": "Đơn vị chuyển từ kỳ 10/2026 sang 11/2026: đã lưu & khóa kỳ 10/2026"
+    },
     {
       "time": "2026-11-16 08:28:44",
       "company": "VPVPS",
@@ -2061,5 +2354,5 @@
       "detail": "Lưu kỳ 10/2026"
     }
   ],
-  "last_updated": "2026-11-16 08:28:44"
+  "last_updated": "2026-11-16 09:09:22"
 }

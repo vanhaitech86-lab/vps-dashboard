@@ -292,12 +292,12 @@
       "rawBad": 0.0
     },
     "VPSM": {
-      "current": 1.89,
-      "overdue": 0.0,
+      "current": 1.11,
+      "overdue": 0.52,
       "bad": 0.0,
-      "total": 1.89,
-      "rawCurrent": 1887894214.0,
-      "rawOverdue": 0.0,
+      "total": 1.63,
+      "rawCurrent": 1111000000.0,
+      "rawOverdue": 519000000.0,
       "rawBad": 0.0
     },
     "ITSS": {
@@ -310,11 +310,11 @@
       "rawBad": 0.0
     },
     "VPVPS": {
-      "current": 0.59,
+      "current": 0.29,
       "overdue": 0.0,
       "bad": 0.0,
-      "total": 0.59,
-      "rawCurrent": 589277208.0,
+      "total": 0.29,
+      "rawCurrent": 291854062.0,
       "rawOverdue": 0.0,
       "rawBad": 0.0
     }
@@ -734,96 +734,54 @@
   },
   "inventory_by_company": {
     "THH": {
-      "total": 29.73,
-      "total_vnd": 29725809371.0,
-      "totalValue": 29725809371.0,
-      "totalItems": 11,
+      "total": 30.34,
+      "total_vnd": 30344000000,
+      "totalValue": 30344000000,
+      "totalItems": 25,
+      "items": []
+    },
+    "Viet": {
+      "total": 7.16,
+      "total_vnd": 7159772470.0,
+      "totalValue": 7159772470.0,
+      "totalItems": 5,
       "items": [
         {
-          "category": "khác",
+          "category": "Máy",
           "name": "",
-          "unit": "",
-          "qty": 312.0,
-          "value": 33764374.0
-        },
-        {
-          "category": "Chậm luân chuyển",
-          "name": "Máy mới Fujifilm",
-          "unit": "PCS",
-          "qty": 33.0,
-          "value": 374196974.0
-        },
-        {
-          "category": "Chậm luân chuyển",
-          "name": "Máy tháo Fujifilm",
-          "unit": "PCS",
-          "qty": 61.0,
-          "value": 318469768.0
-        },
-        {
-          "category": "Máy Photocopy",
-          "name": "",
-          "unit": "",
-          "qty": 1932.0,
-          "value": 15154642486.0
+          "unit": "Chiếc",
+          "qty": 1112.0,
+          "value": 4405073553.0
         },
         {
           "category": "option/phần mềm",
           "name": "",
-          "unit": "",
-          "qty": 821.0,
-          "value": 1380506028.0
+          "unit": "Chiếc",
+          "qty": 3.0,
+          "value": 2573000.0
         },
         {
           "category": "consumable",
           "name": "",
-          "unit": "",
-          "qty": 6740.0,
-          "value": 4630455260.0
+          "unit": "Chiếc",
+          "qty": 9321.0,
+          "value": 2175918843.0
         },
         {
           "category": "part",
           "name": "",
-          "unit": "",
-          "qty": 3600.0,
-          "value": 4820613651.0
+          "unit": "Chiếc",
+          "qty": 7693.0,
+          "value": 433630377.0
         },
         {
-          "category": "dự án",
+          "category": "khác",
           "name": "",
-          "unit": "",
-          "qty": 293.0,
-          "value": 2771719344.0
-        },
-        {
-          "category": "Chậm luân chuyển",
-          "name": "Consumable Fujifilm",
-          "unit": "PCS",
-          "qty": 51.0,
-          "value": 163374125.0
-        },
-        {
-          "category": "Chậm luân chuyển",
-          "name": "Part Fujifilm",
-          "unit": "PCS",
-          "qty": 48.0,
-          "value": 31747391.0
-        },
-        {
-          "category": "Chậm luân chuyển",
-          "name": "Khác",
-          "unit": "PCS",
-          "qty": 18.0,
-          "value": 46319970.0
+          "unit": "Chiếc",
+          "qty": 1691.0,
+          "value": 142576697.0
         }
       ]
-    },
-    "Viet": {
-      "total": 4.58,
-      "total_vnd": 4578274809,
-      "totalValue": 4578274809,
-      "totalItems": 25,
-      "items": []
     },
     "XemSon": {
       "total": 26.29,
@@ -5040,11 +4998,11 @@
       }
     },
     "current": {
-      "THH": "10/2026",
+      "THH": "11/2026",
       "Viet": "11/2026-W2",
       "XemSon": "11/2026-W1",
       "VPSM": "11/2026-W2",
-      "ITSS": "10/2026",
+      "ITSS": "11/2026-W2",
       "VPVPS": "11/2026-W2"
     },
     "snapshots": {
@@ -6868,20 +6826,280 @@
             "plan_year_ds": 100000.0,
             "plan_year_lg": 5000.0
           }
+        ],
+        "ITSS": [
+          {
+            "deptId": "phan_phoi",
+            "comp": "ITSS",
+            "name": "Outsourcing",
+            "note": "",
+            "ytd_ds": 4450.0,
+            "ytd_lg": 1576.0,
+            "m8_ds": 0.0,
+            "m8_lg": 134.0,
+            "plan_m_ds": 600.0,
+            "plan_m_lg": 175.0,
+            "plan_year_ds": 5400.0,
+            "plan_year_lg": 1500.0
+          },
+          {
+            "deptId": "du_an",
+            "comp": "ITSS",
+            "name": "Dự án CNTT ITSS",
+            "note": "Giải pháp phần mềm và mạng",
+            "ytd_ds": 0.0,
+            "ytd_lg": 0.0,
+            "m8_ds": 0.0,
+            "m8_lg": 0.0,
+            "plan_m_ds": 105.0,
+            "plan_m_lg": 23.0,
+            "plan_year_ds": 1200.0,
+            "plan_year_lg": 165.0
+          }
+        ],
+        "THH": [
+          {
+            "deptId": "phan_phoi",
+            "comp": "THH",
+            "name": "Kinh doanh bán buôn",
+            "note": "Phân phối đại lý miền Bắc",
+            "ytd_ds": 44087.8,
+            "ytd_lg": 5504.2,
+            "m8_ds": 3097.0,
+            "m8_lg": 247.76,
+            "plan_m_ds": 10834.0,
+            "plan_m_lg": 867.0,
+            "plan_year_ds": 100000.0,
+            "plan_year_lg": 8000.0
+          },
+          {
+            "deptId": "thue_may",
+            "comp": "THH",
+            "name": "Thuê máy Tân Hồng Hà",
+            "note": "Cho thuê máy photocopy miền Bắc",
+            "ytd_ds": 5709.0,
+            "ytd_lg": 2013.0,
+            "m8_ds": 0.0,
+            "m8_lg": 0.0,
+            "plan_m_ds": 733.0,
+            "plan_m_lg": 440.0,
+            "plan_year_ds": 8000.0,
+            "plan_year_lg": 4800.0
+          },
+          {
+            "deptId": "dich_vu",
+            "comp": "THH",
+            "name": "Tổ Dịch vụ THH",
+            "note": "Bảo trì bảo dưỡng sửa chữa",
+            "ytd_ds": 11605.8,
+            "ytd_lg": 3856.4,
+            "m8_ds": 462.0,
+            "m8_lg": 115.5,
+            "plan_m_ds": 1833.0,
+            "plan_m_lg": 733.0,
+            "plan_year_ds": 20000.0,
+            "plan_year_lg": 8000.0
+          },
+          {
+            "deptId": "dich_vu",
+            "comp": "THH",
+            "name": "Tổ mực in THH",
+            "note": "Cung cấp thay thế mực in",
+            "ytd_ds": 2836.5,
+            "ytd_lg": 1424.0,
+            "m8_ds": 101.0,
+            "m8_lg": 42.42,
+            "plan_m_ds": 550.0,
+            "plan_m_lg": 220.0,
+            "plan_year_ds": 6000.0,
+            "plan_year_lg": 2400.0
+          },
+          {
+            "deptId": "dich_vu",
+            "comp": "THH",
+            "name": "Metercharge THH",
+            "note": "Dịch vụ thu phí bản in chụp",
+            "ytd_ds": 2136.3,
+            "ytd_lg": 1110.9,
+            "m8_ds": 0.0,
+            "m8_lg": 0.0,
+            "plan_m_ds": 458.0,
+            "plan_m_lg": 274.0,
+            "plan_year_ds": 5000.0,
+            "plan_year_lg": 3000.0
+          },
+          {
+            "deptId": "online",
+            "comp": "THH",
+            "name": "Kinh doanh Online THH",
+            "note": "Bán hàng trực tuyến",
+            "ytd_ds": 865.8,
+            "ytd_lg": 20.1,
+            "m8_ds": 11.0,
+            "m8_lg": 0.22,
+            "plan_m_ds": 275.0,
+            "plan_m_lg": 8.3,
+            "plan_year_ds": 11000.0,
+            "plan_year_lg": 890.0
+          },
+          {
+            "deptId": "du_an",
+            "comp": "THH",
+            "name": "Dự án Tân Hồng Hà",
+            "note": "Dự án thầu thiết bị miền Bắc",
+            "ytd_ds": 19199.9,
+            "ytd_lg": 7611.1,
+            "m8_ds": 375.0,
+            "m8_lg": 112.5,
+            "plan_m_ds": 30000.0,
+            "plan_m_lg": 3000.0,
+            "plan_year_ds": 100000.0,
+            "plan_year_lg": 10000.0
+          },
+          {
+            "deptId": "kdth",
+            "comp": "THH",
+            "name": "Kinh doanh tổng hợp THH",
+            "note": "Thương mại tổng hợp",
+            "ytd_ds": 27348.7,
+            "ytd_lg": 1673.5,
+            "m8_ds": 4187.0,
+            "m8_lg": 251.22,
+            "plan_m_ds": 4300.0,
+            "plan_m_lg": 860.0,
+            "plan_year_ds": 30000.0,
+            "plan_year_lg": 6000.0
+          }
+        ]
+      },
+      "11/2026": {
+        "THH": [
+          {
+            "deptId": "phan_phoi",
+            "comp": "THH",
+            "name": "Kinh doanh bán buôn",
+            "note": "Phân phối đại lý miền Bắc",
+            "ytd_ds": 44087.8,
+            "ytd_lg": 5504.2,
+            "m8_ds": 3097.0,
+            "m8_lg": 247.76,
+            "plan_m_ds": 10834.0,
+            "plan_m_lg": 867.0,
+            "plan_year_ds": 100000.0,
+            "plan_year_lg": 8000.0
+          },
+          {
+            "deptId": "thue_may",
+            "comp": "THH",
+            "name": "Thuê máy Tân Hồng Hà",
+            "note": "Cho thuê máy photocopy miền Bắc",
+            "ytd_ds": 5709.0,
+            "ytd_lg": 2013.0,
+            "m8_ds": 0.0,
+            "m8_lg": 0.0,
+            "plan_m_ds": 733.0,
+            "plan_m_lg": 440.0,
+            "plan_year_ds": 8000.0,
+            "plan_year_lg": 4800.0
+          },
+          {
+            "deptId": "dich_vu",
+            "comp": "THH",
+            "name": "Tổ Dịch vụ THH",
+            "note": "Bảo trì bảo dưỡng sửa chữa",
+            "ytd_ds": 11605.8,
+            "ytd_lg": 3856.4,
+            "m8_ds": 462.0,
+            "m8_lg": 115.5,
+            "plan_m_ds": 1833.0,
+            "plan_m_lg": 733.0,
+            "plan_year_ds": 20000.0,
+            "plan_year_lg": 8000.0
+          },
+          {
+            "deptId": "dich_vu",
+            "comp": "THH",
+            "name": "Tổ mực in THH",
+            "note": "Cung cấp thay thế mực in",
+            "ytd_ds": 2836.5,
+            "ytd_lg": 1424.0,
+            "m8_ds": 101.0,
+            "m8_lg": 42.42,
+            "plan_m_ds": 550.0,
+            "plan_m_lg": 220.0,
+            "plan_year_ds": 6000.0,
+            "plan_year_lg": 2400.0
+          },
+          {
+            "deptId": "dich_vu",
+            "comp": "THH",
+            "name": "Metercharge THH",
+            "note": "Dịch vụ thu phí bản in chụp",
+            "ytd_ds": 2136.3,
+            "ytd_lg": 1110.9,
+            "m8_ds": 0.0,
+            "m8_lg": 0.0,
+            "plan_m_ds": 458.0,
+            "plan_m_lg": 274.0,
+            "plan_year_ds": 5000.0,
+            "plan_year_lg": 3000.0
+          },
+          {
+            "deptId": "online",
+            "comp": "THH",
+            "name": "Kinh doanh Online THH",
+            "note": "Bán hàng trực tuyến",
+            "ytd_ds": 865.8,
+            "ytd_lg": 20.1,
+            "m8_ds": 11.0,
+            "m8_lg": 0.22,
+            "plan_m_ds": 275.0,
+            "plan_m_lg": 8.3,
+            "plan_year_ds": 11000.0,
+            "plan_year_lg": 890.0
+          },
+          {
+            "deptId": "du_an",
+            "comp": "THH",
+            "name": "Dự án Tân Hồng Hà",
+            "note": "Dự án thầu thiết bị miền Bắc",
+            "ytd_ds": 19199.9,
+            "ytd_lg": 7611.1,
+            "m8_ds": 375.0,
+            "m8_lg": 112.5,
+            "plan_m_ds": 30000.0,
+            "plan_m_lg": 3000.0,
+            "plan_year_ds": 100000.0,
+            "plan_year_lg": 10000.0
+          },
+          {
+            "deptId": "kdth",
+            "comp": "THH",
+            "name": "Kinh doanh tổng hợp THH",
+            "note": "Thương mại tổng hợp",
+            "ytd_ds": 27348.7,
+            "ytd_lg": 1673.5,
+            "m8_ds": 4187.0,
+            "m8_lg": 251.22,
+            "plan_m_ds": 4300.0,
+            "plan_m_lg": 860.0,
+            "plan_year_ds": 30000.0,
+            "plan_year_lg": 6000.0
+          }
         ]
       }
     }
   },
   "historical_vault": {
     "created_at": "2026-11-09 08:16:15",
-    "last_updated": "2026-11-16 08:28:44",
+    "last_updated": "2026-11-16 09:09:22",
     "units": {
       "THH": {
         "company": "THH",
         "companyName": "Tân Hồng Hà",
         "periods": {
           "10/2026": {
-            "recorded_at": "2026-11-16 08:28:44",
+            "recorded_at": "2026-11-16 09:09:22",
             "ds_7pb_kh_trieu": 48983.0,
             "ds_7pb_th_trieu": 20849.1,
             "lg_7pb_kh_trieu": 6402.3,
@@ -6914,7 +7132,7 @@
                 "total": 24915000000.0
               }
             },
-            "inventory_vnd": 29725809371.0,
+            "inventory_vnd": 30344000000,
             "hr_total": 51,
             "hr_official": 48,
             "hr_probation": 3,
@@ -6925,7 +7143,7 @@
           }
         },
         "latest_snapshot": {
-          "recorded_at": "2026-11-16 08:28:44",
+          "recorded_at": "2026-11-16 09:09:22",
           "ds_7pb_kh_trieu": 48983.0,
           "ds_7pb_th_trieu": 20849.1,
           "lg_7pb_kh_trieu": 6402.3,
@@ -6958,7 +7176,7 @@
               "total": 24915000000.0
             }
           },
-          "inventory_vnd": 29725809371.0,
+          "inventory_vnd": 30344000000,
           "hr_total": 51,
           "hr_official": 48,
           "hr_probation": 3,
@@ -6973,7 +7191,7 @@
         "companyName": "Việt",
         "periods": {
           "10/2026": {
-            "recorded_at": "2026-11-16 08:28:44",
+            "recorded_at": "2026-11-16 09:09:22",
             "ds_7pb_kh_trieu": 9808.0,
             "ds_7pb_th_trieu": 6433.6,
             "lg_7pb_kh_trieu": 2206.8,
@@ -7006,7 +7224,7 @@
                 "total": 6338523018.0
               }
             },
-            "inventory_vnd": 4578274809,
+            "inventory_vnd": 7159772470.0,
             "hr_total": 40,
             "hr_official": 39,
             "hr_probation": 1,
@@ -7017,7 +7235,7 @@
           }
         },
         "latest_snapshot": {
-          "recorded_at": "2026-11-16 08:28:44",
+          "recorded_at": "2026-11-16 09:09:22",
           "ds_7pb_kh_trieu": 9808.0,
           "ds_7pb_th_trieu": 6433.6,
           "lg_7pb_kh_trieu": 2206.8,
@@ -7050,7 +7268,7 @@
               "total": 6338523018.0
             }
           },
-          "inventory_vnd": 4578274809,
+          "inventory_vnd": 7159772470.0,
           "hr_total": 40,
           "hr_official": 39,
           "hr_probation": 1,
@@ -7065,7 +7283,7 @@
         "companyName": "Xem Sơn",
         "periods": {
           "10/2026": {
-            "recorded_at": "2026-11-16 08:28:44",
+            "recorded_at": "2026-11-16 09:09:22",
             "ds_7pb_kh_trieu": 14700.0,
             "ds_7pb_th_trieu": 12130.0,
             "lg_7pb_kh_trieu": 3588.0,
@@ -7103,7 +7321,7 @@
           }
         },
         "latest_snapshot": {
-          "recorded_at": "2026-11-16 08:28:44",
+          "recorded_at": "2026-11-16 09:09:22",
           "ds_7pb_kh_trieu": 14700.0,
           "ds_7pb_th_trieu": 12130.0,
           "lg_7pb_kh_trieu": 3588.0,
@@ -7145,13 +7363,13 @@
         "companyName": "VPS M",
         "periods": {
           "10/2026": {
-            "recorded_at": "2026-11-16 08:28:44",
+            "recorded_at": "2026-11-16 09:09:22",
             "ds_7pb_kh_trieu": 2360.0,
             "ds_7pb_th_trieu": 2147.6,
             "lg_7pb_kh_trieu": 727.0,
             "lg_7pb_th_trieu": 664.5,
             "debt_10_2026_vnd": 1762398047.0,
-            "debt_latest_vnd": 1890000000.0,
+            "debt_latest_vnd": 1630000000.0,
             "debt_by_month": {
               "09/2026": {
                 "current": 1648229466.0,
@@ -7183,13 +7401,13 @@
           }
         },
         "latest_snapshot": {
-          "recorded_at": "2026-11-16 08:28:44",
+          "recorded_at": "2026-11-16 09:09:22",
           "ds_7pb_kh_trieu": 2360.0,
           "ds_7pb_th_trieu": 2147.6,
           "lg_7pb_kh_trieu": 727.0,
           "lg_7pb_th_trieu": 664.5,
           "debt_10_2026_vnd": 1762398047.0,
-          "debt_latest_vnd": 1890000000.0,
+          "debt_latest_vnd": 1630000000.0,
           "debt_by_month": {
             "09/2026": {
               "current": 1648229466.0,
@@ -7225,7 +7443,7 @@
         "companyName": "ITSS",
         "periods": {
           "10/2026": {
-            "recorded_at": "2026-11-16 08:28:44",
+            "recorded_at": "2026-11-16 09:09:22",
             "ds_7pb_kh_trieu": 705.0,
             "ds_7pb_th_trieu": 484.0,
             "lg_7pb_kh_trieu": 198.0,
@@ -7263,7 +7481,7 @@
           }
         },
         "latest_snapshot": {
-          "recorded_at": "2026-11-16 08:28:44",
+          "recorded_at": "2026-11-16 09:09:22",
           "ds_7pb_kh_trieu": 705.0,
           "ds_7pb_th_trieu": 484.0,
           "lg_7pb_kh_trieu": 198.0,
@@ -7305,13 +7523,13 @@
         "companyName": "Văn phòng VPS",
         "periods": {
           "10/2026": {
-            "recorded_at": "2026-11-16 08:28:44",
+            "recorded_at": "2026-11-16 09:09:22",
             "ds_7pb_kh_trieu": 5000.0,
             "ds_7pb_th_trieu": 5671.0,
             "lg_7pb_kh_trieu": 500.0,
             "lg_7pb_th_trieu": 504.0,
             "debt_10_2026_vnd": 589277208.0,
-            "debt_latest_vnd": 590000000.0,
+            "debt_latest_vnd": 290000000.0,
             "debt_by_month": {
               "08/2026": {
                 "current": 293925579.0,
@@ -7330,6 +7548,12 @@
                 "overdue": 0.0,
                 "bad": 0.0,
                 "total": 589277208.0
+              },
+              "11/2026": {
+                "current": 291854062.0,
+                "overdue": 0.0,
+                "bad": 0.0,
+                "total": 291854062.0
               }
             },
             "inventory_vnd": 1955144608.0,
@@ -7343,13 +7567,13 @@
           }
         },
         "latest_snapshot": {
-          "recorded_at": "2026-11-16 08:28:44",
+          "recorded_at": "2026-11-16 09:09:22",
           "ds_7pb_kh_trieu": 5000.0,
           "ds_7pb_th_trieu": 5671.0,
           "lg_7pb_kh_trieu": 500.0,
           "lg_7pb_th_trieu": 504.0,
           "debt_10_2026_vnd": 589277208.0,
-          "debt_latest_vnd": 590000000.0,
+          "debt_latest_vnd": 290000000.0,
           "debt_by_month": {
             "08/2026": {
               "current": 293925579.0,
@@ -7368,6 +7592,12 @@
               "overdue": 0.0,
               "bad": 0.0,
               "total": 589277208.0
+            },
+            "11/2026": {
+              "current": 291854062.0,
+              "overdue": 0.0,
+              "bad": 0.0,
+              "total": 291854062.0
             }
           },
           "inventory_vnd": 1955144608.0,
@@ -7382,6 +7612,50 @@
       }
     },
     "audit_log": [
+      {
+        "timestamp": "2026-11-16 09:09:22",
+        "company": "VPSM",
+        "companyName": "VPS Miền Trung",
+        "module": "2. 7 Phòng ban (DS & LG)",
+        "period": "10/2026",
+        "metric": "Chốt sổ chính thức Doanh số & Lãi gộp Tháng 10/2026",
+        "oldValue": "DS T10: 1.895,00 tr | LG: 221,00 tr",
+        "newValue": "DS KH: 2.360,00 tr | DS TH: 2.147,60 tr (91,0%) | LG KH: 727,00 tr | LG TH: 664,50 tr (91,4%)",
+        "status": "ĐÃ CHỐT SỔ THÁNG 10"
+      },
+      {
+        "timestamp": "2026-11-16 09:06:14",
+        "company": "VPSM",
+        "companyName": "VPS Miền Trung",
+        "module": "2. 7 Phòng ban (DS & LG)",
+        "period": "10/2026",
+        "metric": "Chốt sổ chính thức Doanh số & Lãi gộp Tháng 10/2026",
+        "oldValue": "DS T10: 1.895,00 tr | LG: 221,00 tr",
+        "newValue": "DS KH: 2.360,00 tr | DS TH: 2.147,60 tr (91,0%) | LG KH: 727,00 tr | LG TH: 664,50 tr (91,4%)",
+        "status": "ĐÃ CHỐT SỔ THÁNG 10"
+      },
+      {
+        "timestamp": "2026-11-16 09:06:14",
+        "company": "Viet",
+        "companyName": "Việt",
+        "module": "5. Tồn kho Vật tư",
+        "period": "10/2026",
+        "metric": "Tổng Giá trị Tồn kho T10",
+        "oldValue": "4.58 tỷ VNĐ",
+        "newValue": "7.16 tỷ VNĐ",
+        "status": "CẬP NHẬT TỒN KHO T10"
+      },
+      {
+        "timestamp": "2026-11-16 09:06:14",
+        "company": "THH",
+        "companyName": "Tân Hồng Hà",
+        "module": "5. Tồn kho Vật tư",
+        "period": "10/2026",
+        "metric": "Tổng Giá trị Tồn kho T10",
+        "oldValue": "29.73 tỷ VNĐ",
+        "newValue": "30.34 tỷ VNĐ",
+        "status": "CẬP NHẬT TỒN KHO T10"
+      },
       {
         "timestamp": "2026-11-16 08:28:44",
         "company": "VPSM",
