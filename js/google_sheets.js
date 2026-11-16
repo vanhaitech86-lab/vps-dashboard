@@ -4,12 +4,12 @@
 // ============================================================
 
 const COMPANY_SHEETS = {
-    'THH':    { name: 'Tân Hồng Hà',   id: '1TP2ISnfspKYLuN7U9eETeggBMWkQbaRl_G1X8juCePY' },
-    'Viet':   { name: 'Việt',         id: '1Pp7HC4cgUVAM69DDOGTvRct0kRiJ8hqNRj5K339xH4o' },
-    'XemSon': { name: 'Xem Sơn',       id: '1yXyzTKccGWQSn0mCNFmxPkHyx5auTwQw2SZcngPNIFg' },
-    'VPSM':   { name: 'VPS M',         id: '13o7mqOd_30DbYqRhF18qn_yTqno3FzAWeqZDJ6nVTFA' },
-    'ITSS':   { name: 'ITSS',          id: '1JHGl2WSw8zezqWXSIJrKHWYpnW8nIatedn4UbzPilVM' },
-    'VPVPS':  { name: 'Văn phòng VPS', id: '1pHdTs3sM3RMF1ST6eWenuo947hG66V_kLU6FupNJZcE' },
+    'THH': { name: 'Tân Hồng Hà', id: '1TP2ISnfspKYLuN7U9eETeggBMWkQbaRl_G1X8juCePY' },
+    'Viet': { name: 'Việt', id: '1Pp7HC4cgUVAM69DDOGTvRct0kRiJ8hqNRj5K339xH4o' },
+    'XemSon': { name: 'Xem Sơn', id: '1yXyzTKccGWQSn0mCNFmxPkHyx5auTwQw2SZcngPNIFg' },
+    'VPSM': { name: 'VPS M', id: '13o7mqOd_30DbYqRhF18qn_yTqno3FzAWeqZDJ6nVTFA' },
+    'ITSS': { name: 'ITSS', id: '1JHGl2WSw8zezqWXSIJrKHWYpnW8nIatedn4UbzPilVM' },
+    'VPVPS': { name: 'Văn phòng VPS', id: '1pHdTs3sM3RMF1ST6eWenuo947hG66V_kLU6FupNJZcE' },
 };
 
 const SHEET_NAMES = [
@@ -166,9 +166,9 @@ function parseNumber(val) {
         return parseFloat(s.replace(/[.,]/g, '')) || 0;
     }
 
-    const dotCount  = (s.match(/\./g)  || []).length;
-    const commaCount= (s.match(/,/g)   || []).length;
-    if (dotCount > 1)        s = s.replace(/\./g, '');
+    const dotCount = (s.match(/\./g) || []).length;
+    const commaCount = (s.match(/,/g) || []).length;
+    if (dotCount > 1) s = s.replace(/\./g, '');
     else if (commaCount > 1) s = s.replace(/,/g, '');
     else if (dotCount === 1 && commaCount === 1) {
         const lastDot = s.lastIndexOf('.');
@@ -199,7 +199,7 @@ function extractMonthFromHeader(row0) {
 // Nguồn: period_archive trong google_sheets_live_data.js (do máy quét lưu) + localStorage (bổ sung từ trình duyệt)
 // ============================================================
 window.VPSArchive = {
-    LS_KEY: 'vps_period_archive_v2',
+    LS_KEY: 'vps_period_archive_v3',
     _arch: null,
     detectPeriod(csv) {
         const text = (csv || []).slice(0, 4).map(r => (r || []).join(' ')).join(' ');
@@ -232,7 +232,7 @@ window.VPSArchive = {
                     a.locked[pk] = Object.assign({}, a.locked[pk] || {}, per);
                 });
             }
-        } catch (e) {}
+        } catch (e) { }
         this._arch = a;
         this._publish();
         return a;
@@ -266,7 +266,7 @@ window.VPSArchive = {
             (a.snapshots[pk] = a.snapshots[pk] || {})[cId] = normalizedItems;
         }
         this._publish();
-        try { localStorage.setItem(this.LS_KEY, JSON.stringify({ snapshots: a.snapshots, locked: a.locked, current: a.current })); } catch (e) {}
+        try { localStorage.setItem(this.LS_KEY, JSON.stringify({ snapshots: a.snapshots, locked: a.locked, current: a.current })); } catch (e) { }
     },
     // Lấy số liệu 7 phòng ban của 1 đơn vị theo kỳ (tháng + tuần)
     getItems(cId, month, week) {
@@ -318,13 +318,13 @@ function parseRawCSV(text) {
     for (let i = 0; i < text.length; i++) {
         const c = text[i];
         if (c === '"') {
-            if (inQuotes && text[i+1] === '"') { cell += '"'; i++; }
+            if (inQuotes && text[i + 1] === '"') { cell += '"'; i++; }
             else { inQuotes = !inQuotes; }
         } else if (c === ',' && !inQuotes) {
             row.push(cell.trim());
             cell = '';
         } else if ((c === '\r' || c === '\n') && !inQuotes) {
-            if (c === '\r' && text[i+1] === '\n') i++;
+            if (c === '\r' && text[i + 1] === '\n') i++;
             row.push(cell.trim());
             if (row.some(x => x !== '')) lines.push(row);
             row = [];
@@ -349,7 +349,7 @@ function getCachedTabName(sheetId, sheetName) {
             const map = JSON.parse(raw);
             return map[`${sheetId}_${sheetName}`] || null;
         }
-    } catch(e) {}
+    } catch (e) { }
     return null;
 }
 function setCachedTabName(sheetId, sheetName, tabName) {
@@ -358,7 +358,7 @@ function setCachedTabName(sheetId, sheetName, tabName) {
         const map = raw ? JSON.parse(raw) : {};
         map[`${sheetId}_${sheetName}`] = tabName;
         localStorage.setItem(TAB_NAME_CACHE_KEY, JSON.stringify(map));
-    } catch(e) {}
+    } catch (e) { }
 }
 
 async function fetchSheetCsv(sheetId, sheetName, companyId = '') {
@@ -378,8 +378,8 @@ async function fetchSheetCsv(sheetId, sheetName, companyId = '') {
                 const isErr = text.includes('google.visualization.Query.setResponse') && text.includes('error');
                 if (!isErr) {
                     const firstLine = (text.split('\n')[0] || '').toLowerCase();
-                    const isCloned = !sheetName.toLowerCase().includes('doanh thu') && 
-                                     (firstLine.includes('báo cáo doanh thu') || firstLine.includes('doanh số kế hoạch'));
+                    const isCloned = !sheetName.toLowerCase().includes('doanh thu') &&
+                        (firstLine.includes('báo cáo doanh thu') || firstLine.includes('doanh số kế hoạch'));
                     if (!isCloned) {
                         if (window.Papa) {
                             return await new Promise(resolve => {
@@ -390,7 +390,7 @@ async function fetchSheetCsv(sheetId, sheetName, companyId = '') {
                     }
                 }
             }
-        } catch(e) {}
+        } catch (e) { }
     }
 
     const cachedName = getCachedTabName(sheetId, sheetName);
@@ -453,7 +453,7 @@ async function fetchSheetCsv(sheetId, sheetName, companyId = '') {
             if (!res.ok) continue;
             const text = await res.text();
             if (text.includes('google.visualization.Query.setResponse') && text.includes('error')) continue;
-            
+
             // Nếu tìm sheet không phải Doanh thu mà kết quả trả về nhảy về Doanh thu thì bỏ qua
             if (!sheetName.toLowerCase().includes('doanh thu')) {
                 const firstLine = (text.split('\n')[0] || '').toLowerCase();
@@ -465,7 +465,7 @@ async function fetchSheetCsv(sheetId, sheetName, companyId = '') {
             // Lưu ngay vào cache tên tab chuẩn xác để lần sau chỉ tốn đúng 1 request!
             setCachedTabName(sheetId, sheetName, name);
             break;
-        } catch(e) {}
+        } catch (e) { }
     }
 
     if (!validText) return [];
@@ -620,7 +620,7 @@ function parseDebt(csv, cId) {
         const mMatch = row[0] ? row[0].toString().match(/(\d{2}\/\d{4})/) : null;
         if (mMatch) thang = mMatch[1];
         let current = parseNumber(row[2]), overdue = parseNumber(row[3]), bad = parseNumber(row[4]);
-        
+
         // Chỉ nhận row nếu có số tiền cụ thể (>= 1000 VNĐ) để tránh cộng lặp ô tỷ lệ % hoặc ô rỗng
         if (current >= 1000 || overdue >= 1000 || bad >= 1000) {
             foundRowData = true;
@@ -639,15 +639,15 @@ function parseDebt(csv, cId) {
 
 // 3. NHÂN SỰ
 function parseHR(csv, cId) {
-    const result = { 
-        quota: 0, 
-        official: 0, 
-        probation: 0, 
-        resigned: 0, 
-        newHires: 0, 
+    const result = {
+        quota: 0,
+        official: 0,
+        probation: 0,
+        resigned: 0,
+        newHires: 0,
         kpi: { A: 0, B: 0, C: 0, D: 0 },
         departments: [],
-        analysis: { cause: '', solution: '' } 
+        analysis: { cause: '', solution: '' }
     };
     let dataStart = 1;
     for (let i = 0; i < Math.min(csv.length, 5); i++) {
@@ -691,17 +691,17 @@ function parseHR(csv, cId) {
             seenDepts.add(dept.toLowerCase());
         }
 
-        const cuoiky   = parseNumber(row[7]);
-        const thuviec  = parseNumber(row[6]);
+        const cuoiky = parseNumber(row[7]);
+        const thuviec = parseNumber(row[6]);
         const nghiviec = parseNumber(row[5]);
         const tuyenmoi = parseNumber(row[4]);
         if (cuoiky > 0 || tuyenmoi > 0 || nghiviec > 0 || thuviec > 0) {
             const official = Math.max(cuoiky - thuviec, 0);
-            result.quota     += cuoiky;
+            result.quota += cuoiky;
             result.probation += thuviec;
-            result.resigned  += nghiviec;
-            result.newHires  += tuyenmoi;
-            result.official  += official;
+            result.resigned += nghiviec;
+            result.newHires += tuyenmoi;
+            result.official += official;
 
             if (dept) {
                 result.departments.push({
@@ -856,7 +856,7 @@ function parseHR(csv, cId) {
 function parseCustomers(csv, cId) {
     const headerMonth = csv.length > 0 ? extractMonthFromHeader(csv[0]) : '';
     let thang = headerMonth || '08/2026';
-    const result = {}; 
+    const result = {};
     let dataStart = 1;
     for (let i = 0; i < Math.min(csv.length, 5); i++) {
         const row = csv[i];
@@ -874,7 +874,7 @@ function parseCustomers(csv, cId) {
         const dau_may = parseNumber(row[3]), dau_kh = parseNumber(row[4]);
         let kh_may = 0, kh_kh = 0, tang_may = 0, tang_kh = 0, giam_may = 0, giam_kh = 0, cuoi_may = 0, cuoi_kh = 0;
         if (row.length >= 12) {
-            kh_may   = parseNumber(row[5]); kh_kh   = parseNumber(row[6]);
+            kh_may = parseNumber(row[5]); kh_kh = parseNumber(row[6]);
             tang_may = parseNumber(row[7]); tang_kh = parseNumber(row[8]);
             giam_may = parseNumber(row[9]); giam_kh = parseNumber(row[10]);
             cuoi_may = parseNumber(row[11]); cuoi_kh = parseNumber(row[12]);
@@ -884,11 +884,11 @@ function parseCustomers(csv, cId) {
             cuoi_may = parseNumber(row[9]); cuoi_kh = parseNumber(row[10]);
         }
         const entry = {
-            dau:      { may: dau_may,  kh: dau_kh  },
-            ke_hoach: { may: kh_may,   kh: kh_kh   },
-            tang:     { may: tang_may, kh: tang_kh },
-            giam:     { may: giam_may, kh: giam_kh },
-            cuoi:     { may: cuoi_may || (dau_may + tang_may - giam_may), kh: cuoi_kh || (dau_kh + tang_kh - giam_kh) }
+            dau: { may: dau_may, kh: dau_kh },
+            ke_hoach: { may: kh_may, kh: kh_kh },
+            tang: { may: tang_may, kh: tang_kh },
+            giam: { may: giam_may, kh: giam_kh },
+            cuoi: { may: cuoi_may || (dau_may + tang_may - giam_may), kh: cuoi_kh || (dau_kh + tang_kh - giam_kh) }
         };
         if (!result[thang]) result[thang] = {};
         result[thang][catId] = entry;
@@ -1300,7 +1300,7 @@ window.GoogleSheetsService = {
                     return true;
                 }
             }
-        } catch(e) {
+        } catch (e) {
             console.warn('[GS] Error hydrating cache:', e);
         }
         return false;
@@ -1403,7 +1403,7 @@ window.GoogleSheetsService = {
         const recencyCats = ['kh_duoi_3_thang', 'kh_3_den_6_thang', 'kh_tren_6_thang'];
         const allCustomerCats = [...standardCats, ...recencyCats];
         const fullMatrix = { ...(liveData.customers_matrix || {}) };
-        
+
         fullMatrix['all'] = {};
         allCustomerCats.forEach(catId => {
             fullMatrix['all'][catId] = {
@@ -1417,16 +1417,16 @@ window.GoogleSheetsService = {
                 const r = fullMatrix[cId]?.[catId];
                 const a = fullMatrix['all'][catId];
                 if (r && a) {
-                    a.dau.may  += r.dau?.may || 0;
-                    a.dau.kh   += r.dau?.kh || 0;
+                    a.dau.may += r.dau?.may || 0;
+                    a.dau.kh += r.dau?.kh || 0;
                     a.ke_hoach.may += r.ke_hoach?.may || 0;
-                    a.ke_hoach.kh  += r.ke_hoach?.kh || 0;
+                    a.ke_hoach.kh += r.ke_hoach?.kh || 0;
                     a.tang.may += r.tang?.may || 0;
-                    a.tang.kh  += r.tang?.kh || 0;
+                    a.tang.kh += r.tang?.kh || 0;
                     a.giam.may += r.giam?.may || 0;
-                    a.giam.kh  += r.giam?.kh || 0;
+                    a.giam.kh += r.giam?.kh || 0;
                     a.cuoi.may += r.cuoi?.may || 0;
-                    a.cuoi.kh  += r.cuoi?.kh || 0;
+                    a.cuoi.kh += r.cuoi?.kh || 0;
                 }
             });
         });
@@ -1528,7 +1528,7 @@ window.GoogleSheetsService = {
             localStorage.setItem('vps_dashboard_cache_v6', JSON.stringify(payload));
             this._lastSyncTime = payload.timestamp;
             this.recordToHistoricalVault();
-        } catch(e) {
+        } catch (e) {
             console.warn('[GS] Error saving cache:', e);
         }
     },
@@ -1557,12 +1557,12 @@ window.GoogleSheetsService = {
                             }
                         });
                     }
-                } catch(err) {}
+                } catch (err) { }
             }
 
             const now = new Date();
             const pad = n => String(n).padStart(2, '0');
-            const nowStr = `${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())} ${pad(now.getHours())}:${pad(now.getMinutes())}:${pad(now.getSeconds())}`;
+            const nowStr = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())} ${pad(now.getHours())}:${pad(now.getMinutes())}:${pad(now.getSeconds())}`;
 
             const subItems = window._LIVE_DEPT_SUB_ITEMS || (window.LIVE_GOOGLE_SHEETS_DATA && window.LIVE_GOOGLE_SHEETS_DATA.dept_7_sub_items) || [];
             const compNames = {
@@ -1664,7 +1664,7 @@ window.GoogleSheetsService = {
             localStorage.setItem(VAULT_KEY, JSON.stringify(vault));
             window.VPS_DATA_VAULT = vault;
             return vault;
-        } catch(e) {
+        } catch (e) {
             console.warn('[GS] recordToHistoricalVault warning:', e);
             return null;
         }
@@ -1702,21 +1702,21 @@ window.GoogleSheetsService = {
             });
             const allResults = await Promise.all(allFetches);
 
-            const revenueByCompany   = {};
-            const revenueByMonth     = {};
-            const debtByCompany      = {};
-            const hrByCompany        = {};
-            const customersByMonth   = {};
+            const revenueByCompany = {};
+            const revenueByMonth = {};
+            const debtByCompany = {};
+            const hrByCompany = {};
+            const customersByMonth = {};
             const inventoryByCompany = {};
-            const rawProducts        = [['CÔNG TY', 'THÁNG', 'HÃNG', 'NHÓM', 'DOANH THU']];
-            const rawExpenses        = [['CÔNG TY', 'THÁNG', 'NHÓM', 'HẠNG MỤC', 'GIÁ TRỊ']];
-            const expenseStructured  = {};
-            const rawISO             = [['CÔNG TY', 'PHÒNG BAN', 'TÊN QUY TRÌNH / QUY ĐỊNH', 'PHÂN LOẠI']];
-            const rawService         = [['STT', 'Họ và tên', 'Mã NV', 'Bộ phận', 'Công ty', 'Số lượt việc', 'Điểm TB', 'Tổng điểm', 'TG phản hồi (h)', 'TG đến (h)', 'TG xử lý (h)', 'TG về (h)', 'Biên bản lập', 'Biên bản thay thế', 'Thu hồi vật tư', 'Tháng']];
-            const trainingSummary    = [];
-            const cultureData        = {};
-            const brandData          = {};
-            const liveDept7SubItems  = [];
+            const rawProducts = [['CÔNG TY', 'THÁNG', 'HÃNG', 'NHÓM', 'DOANH THU']];
+            const rawExpenses = [['CÔNG TY', 'THÁNG', 'NHÓM', 'HẠNG MỤC', 'GIÁ TRỊ']];
+            const expenseStructured = {};
+            const rawISO = [['CÔNG TY', 'PHÒNG BAN', 'TÊN QUY TRÌNH / QUY ĐỊNH', 'PHÂN LOẠI']];
+            const rawService = [['STT', 'Họ và tên', 'Mã NV', 'Bộ phận', 'Công ty', 'Số lượt việc', 'Điểm TB', 'Tổng điểm', 'TG phản hồi (h)', 'TG đến (h)', 'TG xử lý (h)', 'TG về (h)', 'Biên bản lập', 'Biên bản thay thế', 'Thu hồi vật tư', 'Tháng']];
+            const trainingSummary = [];
+            const cultureData = {};
+            const brandData = {};
+            const liveDept7SubItems = [];
 
             let totalRevVND = 0, totalDebtVND = 0;
             const availableMonths = new Set();
@@ -1760,24 +1760,24 @@ window.GoogleSheetsService = {
                 let compActualTrieu = 0, compPlanTrieu = 0, compLgActualTrieu = 0, compLgPlanTrieu = 0;
                 if (comp7Items && comp7Items.length > 0) {
                     comp7Items.forEach(item => {
-                        compActualTrieu   += (item.m8_ds || 0);
-                        compPlanTrieu     += (item.plan_m_ds || 0);
+                        compActualTrieu += (item.m8_ds || 0);
+                        compPlanTrieu += (item.plan_m_ds || 0);
                         compLgActualTrieu += (item.m8_lg || 0);
-                        compLgPlanTrieu   += (item.plan_m_lg || 0);
+                        compLgPlanTrieu += (item.plan_m_lg || 0);
                     });
                 }
                 const actualTy = compActualTrieu / 1000;
-                const planTy   = compPlanTrieu / 1000;
-                const lgPct    = compActualTrieu > 0 ? (compLgActualTrieu / compActualTrieu * 100) : 0;
+                const planTy = compPlanTrieu / 1000;
+                const lgPct = compActualTrieu > 0 ? (compLgActualTrieu / compActualTrieu * 100) : 0;
 
                 revenueByCompany[cId] = {
                     actual: parseFloat(actualTy.toFixed(3)),
-                    plan:   parseFloat(planTy.toFixed(3)),
+                    plan: parseFloat(planTy.toFixed(3)),
                     actualRaw: compActualTrieu * 1e6,
-                    planRaw:   compPlanTrieu * 1e6,
-                    lg_pct:    parseFloat(lgPct.toFixed(1)),
-                    cp:        0,
-                    lntt:      0
+                    planRaw: compPlanTrieu * 1e6,
+                    lg_pct: parseFloat(lgPct.toFixed(1)),
+                    cp: 0,
+                    lntt: 0
                 };
                 totalRevVND += compActualTrieu * 1e6;
                 revenueByMonth[cId] = {
@@ -1804,10 +1804,10 @@ window.GoogleSheetsService = {
                     debtByCompany[cId] = {
                         current: parseFloat(curTy.toFixed(2)),
                         overdue: parseFloat(ovrTy.toFixed(2)),
-                        bad:     parseFloat(badTy.toFixed(2)),
+                        bad: parseFloat(badTy.toFixed(2)),
                         rawCurrent: d.current,
                         rawOverdue: d.overdue,
-                        rawBad:     d.bad
+                        rawBad: d.bad
                     };
                     totalDebtVND += (d.current + d.overdue + d.bad);
                 } else {
@@ -1882,11 +1882,11 @@ window.GoogleSheetsService = {
 
             // ── Tổng hợp Kế hoạch Tài chính 2026 (ĐVT: Triệu VNĐ) cho bảng revenuePlanTable ──
             const BASELINE_PLAN = {
-                'THH':    { ds: 17010, lg_pct: 14, cp: 1350, lntt: 1031 },
-                'Viet':   { ds: 8779,  lg_pct: 22, cp: 1170, lntt: 761 },
+                'THH': { ds: 17010, lg_pct: 14, cp: 1350, lntt: 1031 },
+                'Viet': { ds: 8779, lg_pct: 22, cp: 1170, lntt: 761 },
                 'XemSon': { ds: 14000, lg_pct: 26, cp: 2580, lntt: 1060 },
-                'VPSM':   { ds: 3000,  lg_pct: 19, cp: 350,  lntt: 220 },
-                'ITSS':   { ds: 1137,  lg_pct: 25, cp: 240,  lntt: 44 }
+                'VPSM': { ds: 3000, lg_pct: 19, cp: 350, lntt: 220 },
+                'ITSS': { ds: 1137, lg_pct: 25, cp: 240, lntt: 44 }
             };
 
             const plan2026 = {
@@ -2097,9 +2097,9 @@ window.GoogleSheetsService = {
 
             // ── Cập nhật raw data cho Sản Phẩm, Chi Phí, ISO ──
             window.mockData.products_raw = rawProducts;
-            window.mockData.expense_raw  = rawExpenses;
+            window.mockData.expense_raw = rawExpenses;
             window.mockData.expense_structured = expenseStructured;
-            window.mockData.iso_raw      = rawISO;
+            window.mockData.iso_raw = rawISO;
 
             // ── Cập nhật dữ liệu cho Dịch Vụ, Đào Tạo, Văn Hóa, Thương Hiệu ──
             if (rawService.length > 1) {
@@ -2120,7 +2120,7 @@ window.GoogleSheetsService = {
             const recencyCats = ['kh_duoi_3_thang', 'kh_3_den_6_thang', 'kh_tren_6_thang'];
             const allCustomerCats = [...standardCats, ...recencyCats];
 
-            window.GoogleSheetsService.buildCustomerDataForMonth = function(month) {
+            window.GoogleSheetsService.buildCustomerDataForMonth = function (month) {
                 const targetData = customersByMonth[month] || {};
                 const res = {
                     total: 0,
@@ -2169,16 +2169,16 @@ window.GoogleSheetsService = {
                         const r = res.matrix[cId][catId];
                         const a = res.matrix['all'][catId];
                         if (r && a) {
-                            a.dau.may  += r.dau.may || 0;
-                            a.dau.kh   += r.dau.kh || 0;
+                            a.dau.may += r.dau.may || 0;
+                            a.dau.kh += r.dau.kh || 0;
                             a.ke_hoach.may += r.ke_hoach?.may || 0;
-                            a.ke_hoach.kh  += r.ke_hoach?.kh || 0;
+                            a.ke_hoach.kh += r.ke_hoach?.kh || 0;
                             a.tang.may += r.tang.may || 0;
-                            a.tang.kh  += r.tang.kh || 0;
+                            a.tang.kh += r.tang.kh || 0;
                             a.giam.may += r.giam.may || 0;
-                            a.giam.kh  += r.giam.kh || 0;
+                            a.giam.kh += r.giam.kh || 0;
                             a.cuoi.may += r.cuoi.may || 0;
-                            a.cuoi.kh  += r.cuoi.kh || 0;
+                            a.cuoi.kh += r.cuoi.kh || 0;
                         }
                     });
                 });
@@ -2239,7 +2239,7 @@ window.GoogleSheetsService = {
 
             return window.mockData;
 
-        } catch(e) {
+        } catch (e) {
             console.error('[GS] Loi tong hop du lieu:', e);
             return window.mockData;
         }
@@ -2255,7 +2255,7 @@ if (typeof window !== 'undefined' && window.GoogleSheetsService) {
 // ============================================================
 // GIAO DIỆN KHO LƯU TRỮ & ĐỐI CHIẾU LỊCH SỬ NHẬP LIỆU 6 ĐƠN VỊ
 // ============================================================
-window.openHistoricalVaultModal = function() {
+window.openHistoricalVaultModal = function () {
     const vault = (window.GoogleSheetsService && window.GoogleSheetsService.recordToHistoricalVault(false))
         || window.VPS_DATA_VAULT
         || (window.LIVE_GOOGLE_SHEETS_DATA && window.LIVE_GOOGLE_SHEETS_DATA.historical_vault)
@@ -2300,7 +2300,7 @@ window.openHistoricalVaultModal = function() {
                 <td style="padding:10px 12px;text-align:right;font-weight:700;color:#38bdf8;">${lgTh.toLocaleString('vi-VN')} tr</td>
                 <td style="padding:10px 12px;text-align:right;color:#fbbf24;font-weight:600;">${debtTy.toFixed(2)} tỷ</td>
                 <td style="padding:10px 12px;text-align:right;color:#a78bfa;font-weight:600;">${invTy.toFixed(2)} tỷ</td>
-                <td style="padding:10px 12px;text-align:right;color:#f472b6;">${cpTr > 0 ? cpTr.toLocaleString('vi-VN', {maximumFractionDigits:1}) + ' tr' : '—'}</td>
+                <td style="padding:10px 12px;text-align:right;color:#f472b6;">${cpTr > 0 ? cpTr.toLocaleString('vi-VN', { maximumFractionDigits: 1 }) + ' tr' : '—'}</td>
                 <td style="padding:10px 12px;text-align:center;color:#e2e8f0;">${hrTot} NV</td>
                 <td style="padding:10px 12px;text-align:center;color:#94a3b8;font-size:0.75rem;">${mayTot} máy / ${khTot} KH</td>
                 <td style="padding:10px 12px;text-align:center;"><span style="padding:3px 8px;border-radius:12px;font-size:0.7rem;font-weight:700;background:rgba(16,185,129,0.15);color:#10b981;border:1px solid rgba(16,185,129,0.35);">Đã lưu & Bảo toàn</span></td>
@@ -2365,7 +2365,7 @@ window.openHistoricalVaultModal = function() {
                                     <td style="padding:11px 12px;text-align:right;color:#38bdf8;">${totLgTh.toLocaleString('vi-VN')} tr</td>
                                     <td style="padding:11px 12px;text-align:right;color:#fbbf24;">${totDebt.toFixed(2)} tỷ</td>
                                     <td style="padding:11px 12px;text-align:right;color:#a78bfa;">${totInv.toFixed(2)} tỷ</td>
-                                    <td style="padding:11px 12px;text-align:right;color:#f472b6;">${totCp.toLocaleString('vi-VN', {maximumFractionDigits:1})} tr</td>
+                                    <td style="padding:11px 12px;text-align:right;color:#f472b6;">${totCp.toLocaleString('vi-VN', { maximumFractionDigits: 1 })} tr</td>
                                     <td colspan="3" style="padding:11px 12px;text-align:center;color:#10b981;">Đã đồng bộ & lưu kho đối chiếu 100%</td>
                                 </tr>
                             </tbody>
@@ -2398,7 +2398,7 @@ window.openHistoricalVaultModal = function() {
     modal.style.display = 'flex';
 };
 
-window.takeManualVaultSnapshot = function() {
+window.takeManualVaultSnapshot = function () {
     if (window.GoogleSheetsService) {
         window.GoogleSheetsService.recordToHistoricalVault(true);
         window.openHistoricalVaultModal();
@@ -2406,7 +2406,7 @@ window.takeManualVaultSnapshot = function() {
     }
 };
 
-window.exportHistoricalVaultCSV = function() {
+window.exportHistoricalVaultCSV = function () {
     const vault = window.VPS_DATA_VAULT || (window.LIVE_GOOGLE_SHEETS_DATA && window.LIVE_GOOGLE_SHEETS_DATA.historical_vault) || {};
     const logs = vault.audit_log || [];
     let csv = '\uFEFFThời điểm ghi nhận,Mã ĐV,Tên Đơn vị,Phân hệ,Kỳ báo cáo,Chỉ tiêu,Số liệu cũ,Số liệu mới,Trạng thái\n';
@@ -2418,7 +2418,7 @@ window.exportHistoricalVaultCSV = function() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `Lich_Su_Doi_Chieu_So_Lieu_VPS_${new Date().toISOString().slice(0,10)}.csv`;
+    a.download = `Lich_Su_Doi_Chieu_So_Lieu_VPS_${new Date().toISOString().slice(0, 10)}.csv`;
     document.body.appendChild(a);
     a.click();
     document.body.removeChild(a);

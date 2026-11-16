@@ -27,40 +27,40 @@ window.RevenueModule = {
             actualsByCompDept: {
                 'XemSon': {
                     'phan_phoi': { ds: 3279, lg: 612 },
-                    'thue_may':  { ds: 2166, lg: 1365 },
-                    'dich_vu':   { ds: 1161, lg: 508 },
-                    'online':    { ds: 3918, lg: 113 },
-                    'du_an':     { ds: 3426, lg: 1245 },
-                    'ban_le':    { ds: 191, lg: 49 },
-                    'khac':      { ds: 0, lg: 0 }
+                    'thue_may': { ds: 2166, lg: 1365 },
+                    'dich_vu': { ds: 1161, lg: 508 },
+                    'online': { ds: 3918, lg: 113 },
+                    'du_an': { ds: 3426, lg: 1245 },
+                    'ban_le': { ds: 191, lg: 49 },
+                    'khac': { ds: 0, lg: 0 }
                 },
                 'THH': {
                     'phan_phoi': { ds: 8883, lg: 888.3 },
-                    'thue_may':  { ds: 0, lg: 0 },
-                    'dich_vu':   { ds: 1071, lg: 420 },
-                    'online':    { ds: 49, lg: 1.8 },
-                    'du_an':     { ds: 931, lg: 470 },
-                    'kdth':      { ds: 7044, lg: 240 }
+                    'thue_may': { ds: 0, lg: 0 },
+                    'dich_vu': { ds: 1071, lg: 420 },
+                    'online': { ds: 49, lg: 1.8 },
+                    'du_an': { ds: 931, lg: 470 },
+                    'kdth': { ds: 7044, lg: 240 }
                 },
                 'Viet': {
-                    'thue_may':  { ds: 1546, lg: 910 },
-                    'online':    { ds: 3764, lg: 241 },
-                    'kdth':      { ds: 2213, lg: 166 },
-                    'ban_le':    { ds: 90.37, lg: 61.81 },
-                    'khac':      { ds: 11.1, lg: 0.13 }
+                    'thue_may': { ds: 1546, lg: 910 },
+                    'online': { ds: 3764, lg: 241 },
+                    'kdth': { ds: 2213, lg: 166 },
+                    'ban_le': { ds: 90.37, lg: 61.81 },
+                    'khac': { ds: 11.1, lg: 0.13 }
                 },
                 'VPSM': {
                     'phan_phoi': { ds: 1050, lg: 67 },
-                    'thue_may':  { ds: 80, lg: 20 },
-                    'dich_vu':   { ds: 280, lg: 130 },
-                    'online':    { ds: 105, lg: 3 },
-                    'ban_le':    { ds: 5, lg: 1 }
+                    'thue_may': { ds: 80, lg: 20 },
+                    'dich_vu': { ds: 280, lg: 130 },
+                    'online': { ds: 105, lg: 3 },
+                    'ban_le': { ds: 5, lg: 1 }
                 },
                 'ITSS': {
-                    'du_an':     { ds: 597, lg: 162 }
+                    'du_an': { ds: 597, lg: 162 }
                 },
                 'VPVPS': {
-                    'khac':      { ds: 7386, lg: 288 }
+                    'khac': { ds: 7386, lg: 288 }
                 }
             },
             weekWeights: { '1': 0.22, '2': 0.24, '3': 0.26, '4': 0.28, '5': 0.0 }
@@ -75,38 +75,38 @@ window.RevenueModule = {
                     byCompDept: {
                         'XemSon': {
                             'phan_phoi': { ds: 825, lg: 155 },
-                            'thue_may':  { ds: 545, lg: 342 },
-                            'dich_vu':   { ds: 295, lg: 128 },
-                            'online':    { ds: 980, lg: 29 },
-                            'du_an':     { ds: 860, lg: 310 },
-                            'ban_le':    { ds: 50, lg: 13 }
+                            'thue_may': { ds: 545, lg: 342 },
+                            'dich_vu': { ds: 295, lg: 128 },
+                            'online': { ds: 980, lg: 29 },
+                            'du_an': { ds: 860, lg: 310 },
+                            'ban_le': { ds: 50, lg: 13 }
                         },
                         'THH': {
                             'phan_phoi': { ds: 920, lg: 122 },
-                            'thue_may':  { ds: 175, lg: 89 },
-                            'dich_vu':   { ds: 490, lg: 145 },
-                            'online':    { ds: 28, lg: 3 },
-                            'du_an':     { ds: 360, lg: 80 },
-                            'kdth':      { ds: 315, lg: 45 }
+                            'thue_may': { ds: 175, lg: 89 },
+                            'dich_vu': { ds: 490, lg: 145 },
+                            'online': { ds: 28, lg: 3 },
+                            'du_an': { ds: 360, lg: 80 },
+                            'kdth': { ds: 315, lg: 45 }
                         },
                         'Viet': {
-                            'thue_may':  { ds: 390, lg: 230 },
-                            'online':    { ds: 945, lg: 62 },
-                            'kdth':      { ds: 555, lg: 42 },
-                            'ban_le':    { ds: 25, lg: 16 },
-                            'khac':      { ds: 3, lg: 0.1 }
+                            'thue_may': { ds: 390, lg: 230 },
+                            'online': { ds: 945, lg: 62 },
+                            'kdth': { ds: 555, lg: 42 },
+                            'ban_le': { ds: 25, lg: 16 },
+                            'khac': { ds: 3, lg: 0.1 }
                         },
                         'VPSM': {
                             'phan_phoi': { ds: 265, lg: 17 },
-                            'thue_may':  { ds: 21, lg: 5 },
-                            'dich_vu':   { ds: 72, lg: 33 },
-                            'online':    { ds: 27, lg: 1 }
+                            'thue_may': { ds: 21, lg: 5 },
+                            'dich_vu': { ds: 72, lg: 33 },
+                            'online': { ds: 27, lg: 1 }
                         },
                         'ITSS': {
-                            'du_an':     { ds: 155, lg: 42 }
+                            'du_an': { ds: 155, lg: 42 }
                         },
                         'VPVPS': {
-                            'khac':      { ds: 780, lg: 94 }
+                            'khac': { ds: 780, lg: 94 }
                         }
                     }
                 },
@@ -115,37 +115,37 @@ window.RevenueModule = {
                     byCompDept: {
                         'XemSon': {
                             'phan_phoi': { ds: 840, lg: 158 },
-                            'thue_may':  { ds: 550, lg: 345 },
-                            'dich_vu':   { ds: 302, lg: 131 },
-                            'online':    { ds: 995, lg: 31 },
-                            'du_an':     { ds: 880, lg: 318 },
-                            'ban_le':    { ds: 52, lg: 14 }
+                            'thue_may': { ds: 550, lg: 345 },
+                            'dich_vu': { ds: 302, lg: 131 },
+                            'online': { ds: 995, lg: 31 },
+                            'du_an': { ds: 880, lg: 318 },
+                            'ban_le': { ds: 52, lg: 14 }
                         },
                         'THH': {
                             'phan_phoi': { ds: 950, lg: 128 },
-                            'thue_may':  { ds: 180, lg: 92 },
-                            'dich_vu':   { ds: 510, lg: 152 },
-                            'online':    { ds: 30, lg: 4 },
-                            'du_an':     { ds: 375, lg: 84 },
-                            'kdth':      { ds: 330, lg: 48 }
+                            'thue_may': { ds: 180, lg: 92 },
+                            'dich_vu': { ds: 510, lg: 152 },
+                            'online': { ds: 30, lg: 4 },
+                            'du_an': { ds: 375, lg: 84 },
+                            'kdth': { ds: 330, lg: 48 }
                         },
                         'Viet': {
-                            'thue_may':  { ds: 395, lg: 235 },
-                            'online':    { ds: 960, lg: 64 },
-                            'kdth':      { ds: 565, lg: 44 },
-                            'ban_le':    { ds: 26, lg: 17 }
+                            'thue_may': { ds: 395, lg: 235 },
+                            'online': { ds: 960, lg: 64 },
+                            'kdth': { ds: 565, lg: 44 },
+                            'ban_le': { ds: 26, lg: 17 }
                         },
                         'VPSM': {
                             'phan_phoi': { ds: 270, lg: 18 },
-                            'thue_may':  { ds: 22, lg: 6 },
-                            'dich_vu':   { ds: 75, lg: 35 },
-                            'online':    { ds: 28, lg: 1.2 }
+                            'thue_may': { ds: 22, lg: 6 },
+                            'dich_vu': { ds: 75, lg: 35 },
+                            'online': { ds: 28, lg: 1.2 }
                         },
                         'ITSS': {
-                            'du_an':     { ds: 160, lg: 44 }
+                            'du_an': { ds: 160, lg: 44 }
                         },
                         'VPVPS': {
-                            'khac':      { ds: 795, lg: 96 }
+                            'khac': { ds: 795, lg: 96 }
                         }
                     }
                 },
@@ -169,12 +169,12 @@ window.RevenueModule = {
             desc: 'Bán buôn máy, linh kiện, KD sỉ',
             // Phân bổ tỷ trọng kế hoạch năm (Triệu VNĐ)
             plans: {
-                'THH':    { ds: 100000, lg: 8000, lg_pct: 8 },
-                'Viet':   { ds: 0, lg: 0, lg_pct: 0 },
+                'THH': { ds: 100000, lg: 8000, lg_pct: 8 },
+                'Viet': { ds: 0, lg: 0, lg_pct: 0 },
                 'XemSon': { ds: 66000, lg: 6300, lg_pct: 10 },
-                'VPSM':   { ds: 13500, lg: 1350, lg_pct: 10 },
-                'ITSS':   { ds: 0, lg: 0, lg_pct: 0 },
-                'VPVPS':  { ds: 0, lg: 0, lg_pct: 0 }
+                'VPSM': { ds: 13500, lg: 1350, lg_pct: 10 },
+                'ITSS': { ds: 0, lg: 0, lg_pct: 0 },
+                'VPVPS': { ds: 0, lg: 0, lg_pct: 0 }
             }
         },
         {
@@ -187,12 +187,12 @@ window.RevenueModule = {
             bgColor: 'rgba(16, 185, 129, 0.1)',
             desc: 'Thuê máy kỹ thuật & KD thuê máy',
             plans: {
-                'THH':    { ds: 8000, lg: 4800, lg_pct: 60 },
-                'Viet':   { ds: 18500, lg: 10730, lg_pct: 58 },
+                'THH': { ds: 8000, lg: 4800, lg_pct: 60 },
+                'Viet': { ds: 18500, lg: 10730, lg_pct: 58 },
                 'XemSon': { ds: 42000, lg: 25480, lg_pct: 61 },
-                'VPSM':   { ds: 1200, lg: 780, lg_pct: 65 },
-                'ITSS':   { ds: 0, lg: 0, lg_pct: 0 },
-                'VPVPS':  { ds: 0, lg: 0, lg_pct: 0 }
+                'VPSM': { ds: 1200, lg: 780, lg_pct: 65 },
+                'ITSS': { ds: 0, lg: 0, lg_pct: 0 },
+                'VPVPS': { ds: 0, lg: 0, lg_pct: 0 }
             }
         },
         {
@@ -205,12 +205,12 @@ window.RevenueModule = {
             bgColor: 'rgba(245, 158, 11, 0.1)',
             desc: 'DVKT, Tổ dịch vụ, mực in, metercharge',
             plans: {
-                'THH':    { ds: 31000, lg: 13400, lg_pct: 43.2 },
-                'Viet':   { ds: 0, lg: 0, lg_pct: 0 },
+                'THH': { ds: 31000, lg: 13400, lg_pct: 43.2 },
+                'Viet': { ds: 0, lg: 0, lg_pct: 0 },
                 'XemSon': { ds: 26000, lg: 8580, lg_pct: 33 },
-                'VPSM':   { ds: 3500, lg: 1820, lg_pct: 52 },
-                'ITSS':   { ds: 0, lg: 0, lg_pct: 0 },
-                'VPVPS':  { ds: 0, lg: 0, lg_pct: 0 }
+                'VPSM': { ds: 3500, lg: 1820, lg_pct: 52 },
+                'ITSS': { ds: 0, lg: 0, lg_pct: 0 },
+                'VPVPS': { ds: 0, lg: 0, lg_pct: 0 }
             }
         },
         {
@@ -223,12 +223,12 @@ window.RevenueModule = {
             bgColor: 'rgba(139, 92, 246, 0.1)',
             desc: 'E-commerce, Shopee-Online, trực tuyến',
             plans: {
-                'THH':    { ds: 11000, lg: 890, lg_pct: 8.1 },
-                'Viet':   { ds: 30500, lg: 1830, lg_pct: 6 },
+                'THH': { ds: 11000, lg: 890, lg_pct: 8.1 },
+                'Viet': { ds: 30500, lg: 1830, lg_pct: 6 },
                 'XemSon': { ds: 24000, lg: 1200, lg_pct: 5 },
-                'VPSM':   { ds: 1400, lg: 84, lg_pct: 6 },
-                'ITSS':   { ds: 0, lg: 0, lg_pct: 0 },
-                'VPVPS':  { ds: 0, lg: 0, lg_pct: 0 }
+                'VPSM': { ds: 1400, lg: 84, lg_pct: 6 },
+                'ITSS': { ds: 0, lg: 0, lg_pct: 0 },
+                'VPVPS': { ds: 0, lg: 0, lg_pct: 0 }
             }
         },
         {
@@ -241,12 +241,12 @@ window.RevenueModule = {
             bgColor: 'rgba(236, 72, 153, 0.1)',
             desc: 'Dự án văn phòng, CNTT, thiết bị',
             plans: {
-                'THH':    { ds: 100000, lg: 10000, lg_pct: 10 },
-                'Viet':   { ds: 0, lg: 0, lg_pct: 0 },
+                'THH': { ds: 100000, lg: 10000, lg_pct: 10 },
+                'Viet': { ds: 0, lg: 0, lg_pct: 0 },
                 'XemSon': { ds: 0, lg: 0, lg_pct: 0 },
-                'VPSM':   { ds: 0, lg: 0, lg_pct: 0 },
-                'ITSS':   { ds: 5500, lg: 2035, lg_pct: 37 },
-                'VPVPS':  { ds: 0, lg: 0, lg_pct: 0 }
+                'VPSM': { ds: 0, lg: 0, lg_pct: 0 },
+                'ITSS': { ds: 5500, lg: 2035, lg_pct: 37 },
+                'VPVPS': { ds: 0, lg: 0, lg_pct: 0 }
             }
         },
         {
@@ -259,12 +259,12 @@ window.RevenueModule = {
             bgColor: 'rgba(6, 182, 212, 0.1)',
             desc: 'Kinh doanh tổng hợp thương mại',
             plans: {
-                'THH':    { ds: 30000, lg: 6000, lg_pct: 20 },
-                'Viet':   { ds: 23000, lg: 1840, lg_pct: 8 },
+                'THH': { ds: 30000, lg: 6000, lg_pct: 20 },
+                'Viet': { ds: 23000, lg: 1840, lg_pct: 8 },
                 'XemSon': { ds: 0, lg: 0, lg_pct: 0 },
-                'VPSM':   { ds: 0, lg: 0, lg_pct: 0 },
-                'ITSS':   { ds: 0, lg: 0, lg_pct: 0 },
-                'VPVPS':  { ds: 0, lg: 0, lg_pct: 0 }
+                'VPSM': { ds: 0, lg: 0, lg_pct: 0 },
+                'ITSS': { ds: 0, lg: 0, lg_pct: 0 },
+                'VPVPS': { ds: 0, lg: 0, lg_pct: 0 }
             }
         },
         {
@@ -277,12 +277,12 @@ window.RevenueModule = {
             bgColor: 'rgba(249, 115, 22, 0.1)',
             desc: 'Cửa hàng, bán máy lẻ, showroom',
             plans: {
-                'THH':    { ds: 0, lg: 0, lg_pct: 0 },
-                'Viet':   { ds: 6000, lg: 900, lg_pct: 15 },
+                'THH': { ds: 0, lg: 0, lg_pct: 0 },
+                'Viet': { ds: 6000, lg: 900, lg_pct: 15 },
                 'XemSon': { ds: 5500, lg: 1265, lg_pct: 23 },
-                'VPSM':   { ds: 600, lg: 108, lg_pct: 18 },
-                'ITSS':   { ds: 0, lg: 0, lg_pct: 0 },
-                'VPVPS':  { ds: 0, lg: 0, lg_pct: 0 }
+                'VPSM': { ds: 600, lg: 108, lg_pct: 18 },
+                'ITSS': { ds: 0, lg: 0, lg_pct: 0 },
+                'VPVPS': { ds: 0, lg: 0, lg_pct: 0 }
             }
         },
         {
@@ -295,12 +295,12 @@ window.RevenueModule = {
             bgColor: 'rgba(100, 116, 139, 0.1)',
             desc: 'Bán nội bộ, thương mại khác, xuất khẩu',
             plans: {
-                'THH':    { ds: 0, lg: 0, lg_pct: 0 },
-                'Viet':   { ds: 600, lg: 75, lg_pct: 12.5 },
+                'THH': { ds: 0, lg: 0, lg_pct: 0 },
+                'Viet': { ds: 600, lg: 75, lg_pct: 12.5 },
                 'XemSon': { ds: 0, lg: 0, lg_pct: 0 },
-                'VPSM':   { ds: 0, lg: 0, lg_pct: 0 },
-                'ITSS':   { ds: 0, lg: 0, lg_pct: 0 },
-                'VPVPS':  { ds: 36000, lg: 4320, lg_pct: 12 }
+                'VPSM': { ds: 0, lg: 0, lg_pct: 0 },
+                'ITSS': { ds: 0, lg: 0, lg_pct: 0 },
+                'VPVPS': { ds: 36000, lg: 4320, lg_pct: 12 }
             }
         }
     ],
@@ -309,53 +309,53 @@ window.RevenueModule = {
     DEPT_SUB_ITEMS: (typeof window !== 'undefined' && window.LIVE_GOOGLE_SHEETS_DATA && window.LIVE_GOOGLE_SHEETS_DATA.dept_7_sub_items && window.LIVE_GOOGLE_SHEETS_DATA.dept_7_sub_items.length > 0)
         ? window.LIVE_GOOGLE_SHEETS_DATA.dept_7_sub_items
         : [
-        // 1. Phân phối
-        { deptId: 'phan_phoi', comp: 'THH', name: 'Kinh doanh bán buôn', note: 'Phân phối đại lý miền Bắc', ytd_ds: 33978.0, ytd_lg: 3605.0, m8_ds: 8883.0, m8_lg: 888.3, plan_m_ds: 10834.0, plan_m_lg: 867.0, plan_year_ds: 100000.0, plan_year_lg: 8000.0 },
-        { deptId: 'phan_phoi', comp: 'XemSon', name: 'Kinh doanh bán buôn', note: 'Phân phối đại lý miền Nam', ytd_ds: 27002.0, ytd_lg: 4410.0, m8_ds: 4168.0, m8_lg: 682.0, plan_m_ds: 5500, plan_m_lg: 525, plan_year_ds: 66000, plan_year_lg: 6300 },
-        { deptId: 'phan_phoi', comp: 'VPSM', name: 'Kinh doanh máy - bán buôn', note: 'Bán buôn máy VPS Miền Trung', ytd_ds: 6667.0, ytd_lg: 600.0, m8_ds: 1483.7, m8_lg: 440.0, plan_m_ds: 1500.0, plan_m_lg: 450.0, plan_year_ds: 10000, plan_year_lg: 900 },
-        { deptId: 'phan_phoi', comp: 'VPSM', name: 'Kinh doanh linh kiện - bán buôn', note: 'Bán buôn linh kiện mực in', ytd_ds: 2333.0, ytd_lg: 300.0, m8_ds: 168.5, m8_lg: 29.0, plan_m_ds: 200.0, plan_m_lg: 35.0, plan_year_ds: 3500, plan_year_lg: 450 },
+            // 1. Phân phối
+            { deptId: 'phan_phoi', comp: 'THH', name: 'Kinh doanh bán buôn', note: 'Phân phối đại lý miền Bắc', ytd_ds: 33978.0, ytd_lg: 3605.0, m8_ds: 8883.0, m8_lg: 888.3, plan_m_ds: 10834.0, plan_m_lg: 867.0, plan_year_ds: 100000.0, plan_year_lg: 8000.0 },
+            { deptId: 'phan_phoi', comp: 'XemSon', name: 'Kinh doanh bán buôn', note: 'Phân phối đại lý miền Nam', ytd_ds: 27002.0, ytd_lg: 4410.0, m8_ds: 4168.0, m8_lg: 682.0, plan_m_ds: 5500, plan_m_lg: 525, plan_year_ds: 66000, plan_year_lg: 6300 },
+            { deptId: 'phan_phoi', comp: 'VPSM', name: 'Kinh doanh máy - bán buôn', note: 'Bán buôn máy VPS Miền Trung', ytd_ds: 6667.0, ytd_lg: 600.0, m8_ds: 1483.7, m8_lg: 440.0, plan_m_ds: 1500.0, plan_m_lg: 450.0, plan_year_ds: 10000, plan_year_lg: 900 },
+            { deptId: 'phan_phoi', comp: 'VPSM', name: 'Kinh doanh linh kiện - bán buôn', note: 'Bán buôn linh kiện mực in', ytd_ds: 2333.0, ytd_lg: 300.0, m8_ds: 168.5, m8_lg: 29.0, plan_m_ds: 200.0, plan_m_lg: 35.0, plan_year_ds: 3500, plan_year_lg: 450 },
 
-        // 2. Thuê máy
-        { deptId: 'thue_may', comp: 'THH', name: 'Thuê máy Tân Hồng Hà', note: 'Cho thuê máy photocopy miền Bắc', ytd_ds: 4990.0, ytd_lg: 1767.0, m8_ds: 0.0, m8_lg: 0.0, plan_m_ds: 733.0, plan_m_lg: 440.0, plan_year_ds: 8000.0, plan_year_lg: 4800.0 },
-        { deptId: 'thue_may', comp: 'Viet', name: 'Thuê máy Công ty Việt', note: 'Cho thuê máy Công ty Việt', ytd_ds: 12422.0, ytd_lg: 7195.0, m8_ds: 1546.0, m8_lg: 910.0, plan_year_ds: 18500, plan_year_lg: 10730 },
-        { deptId: 'thue_may', comp: 'XemSon', name: 'Thuê máy Xem Sơn', note: 'Cho thuê máy photocopy miền Nam', ytd_ds: 16958.0, ytd_lg: 11264.0, m8_ds: 2078.0, m8_lg: 1337.0, plan_m_ds: 3500, plan_m_lg: 2123, plan_year_ds: 42000, plan_year_lg: 25480 },
-        { deptId: 'thue_may', comp: 'VPSM', name: 'Thuê máy Miền Trung', note: 'Thuê máy khu vực miền Trung', ytd_ds: 800.0, ytd_lg: 520.0, m8_ds: 93.0, m8_lg: 54.0, plan_m_ds: 100.0, plan_m_lg: 65.0, plan_year_ds: 1200, plan_year_lg: 780 },
+            // 2. Thuê máy
+            { deptId: 'thue_may', comp: 'THH', name: 'Thuê máy Tân Hồng Hà', note: 'Cho thuê máy photocopy miền Bắc', ytd_ds: 4990.0, ytd_lg: 1767.0, m8_ds: 0.0, m8_lg: 0.0, plan_m_ds: 733.0, plan_m_lg: 440.0, plan_year_ds: 8000.0, plan_year_lg: 4800.0 },
+            { deptId: 'thue_may', comp: 'Viet', name: 'Thuê máy Công ty Việt', note: 'Cho thuê máy Công ty Việt', ytd_ds: 12422.0, ytd_lg: 7195.0, m8_ds: 1546.0, m8_lg: 910.0, plan_year_ds: 18500, plan_year_lg: 10730 },
+            { deptId: 'thue_may', comp: 'XemSon', name: 'Thuê máy Xem Sơn', note: 'Cho thuê máy photocopy miền Nam', ytd_ds: 16958.0, ytd_lg: 11264.0, m8_ds: 2078.0, m8_lg: 1337.0, plan_m_ds: 3500, plan_m_lg: 2123, plan_year_ds: 42000, plan_year_lg: 25480 },
+            { deptId: 'thue_may', comp: 'VPSM', name: 'Thuê máy Miền Trung', note: 'Thuê máy khu vực miền Trung', ytd_ds: 800.0, ytd_lg: 520.0, m8_ds: 93.0, m8_lg: 54.0, plan_m_ds: 100.0, plan_m_lg: 65.0, plan_year_ds: 1200, plan_year_lg: 780 },
 
-        // 3. Dịch vụ
-        { deptId: 'dich_vu', comp: 'THH', name: 'Tổ Dịch vụ THH', note: 'Bảo trì bảo dưỡng sửa chữa', ytd_ds: 10305.0, ytd_lg: 3425.0, m8_ds: 867.0, m8_lg: 317.0, plan_m_ds: 1833.0, plan_m_lg: 733.0, plan_year_ds: 20000.0, plan_year_lg: 8000.0 },
-        { deptId: 'dich_vu', comp: 'THH', name: 'Tổ mực in THH', note: 'Cung cấp thay thế mực in', ytd_ds: 2527.0, ytd_lg: 1292.0, m8_ds: 204.0, m8_lg: 103.0, plan_m_ds: 550.0, plan_m_lg: 220.0, plan_year_ds: 6000.0, plan_year_lg: 2400.0 },
-        { deptId: 'dich_vu', comp: 'THH', name: 'Metercharge THH', note: 'Dịch vụ thu phí bản in chụp', ytd_ds: 1916.0, ytd_lg: 1060.0, m8_ds: 0.0, m8_lg: 0.0, plan_m_ds: 458.0, plan_m_lg: 274.0, plan_year_ds: 5000.0, plan_year_lg: 3000.0 },
-        { deptId: 'dich_vu', comp: 'XemSon', name: 'Tổ Dịch vụ Xem Sơn', note: 'Kỹ thuật dịch vụ máy VP', ytd_ds: 9931.0, ytd_lg: 4063.0, m8_ds: 1295.0, m8_lg: 597.0, plan_m_ds: 2137, plan_m_lg: 715, plan_year_ds: 26000, plan_year_lg: 8580 },
-        { deptId: 'dich_vu', comp: 'XemSon', name: 'Tổ mực In', note: 'Cung cấp thay thế mực in', ytd_ds: 0, ytd_lg: 0, m8_ds: 0, m8_lg: 0, plan_m_ds: 0, plan_m_lg: 0, plan_year_ds: 0, plan_year_lg: 0 },
-        { deptId: 'dich_vu', comp: 'XemSon', name: 'Metercharge', note: 'Dịch vụ thu phí bản in chụp', ytd_ds: 0, ytd_lg: 0, m8_ds: 0, m8_lg: 0, plan_m_ds: 0, plan_m_lg: 0, plan_year_ds: 0, plan_year_lg: 0 },
-        { deptId: 'dich_vu', comp: 'VPSM', name: 'Dịch vụ kỹ thuật VPSM', note: 'Bảo trì sửa chữa máy', ytd_ds: 1800.0, ytd_lg: 900.0, m8_ds: 211.0, m8_lg: 97.0, plan_m_ds: 250.0, plan_m_lg: 110.0, plan_year_ds: 2700, plan_year_lg: 1350 },
-        { deptId: 'dich_vu', comp: 'VPSM', name: 'Dịch vụ toàn phần VPSM', note: 'Hợp đồng bảo trì trọn gói', ytd_ds: 533.0, ytd_lg: 313.0, m8_ds: 55.4, m8_lg: 38.5, plan_m_ds: 60.0, plan_m_lg: 50.0, plan_year_ds: 800, plan_year_lg: 470 },
+            // 3. Dịch vụ
+            { deptId: 'dich_vu', comp: 'THH', name: 'Tổ Dịch vụ THH', note: 'Bảo trì bảo dưỡng sửa chữa', ytd_ds: 10305.0, ytd_lg: 3425.0, m8_ds: 867.0, m8_lg: 317.0, plan_m_ds: 1833.0, plan_m_lg: 733.0, plan_year_ds: 20000.0, plan_year_lg: 8000.0 },
+            { deptId: 'dich_vu', comp: 'THH', name: 'Tổ mực in THH', note: 'Cung cấp thay thế mực in', ytd_ds: 2527.0, ytd_lg: 1292.0, m8_ds: 204.0, m8_lg: 103.0, plan_m_ds: 550.0, plan_m_lg: 220.0, plan_year_ds: 6000.0, plan_year_lg: 2400.0 },
+            { deptId: 'dich_vu', comp: 'THH', name: 'Metercharge THH', note: 'Dịch vụ thu phí bản in chụp', ytd_ds: 1916.0, ytd_lg: 1060.0, m8_ds: 0.0, m8_lg: 0.0, plan_m_ds: 458.0, plan_m_lg: 274.0, plan_year_ds: 5000.0, plan_year_lg: 3000.0 },
+            { deptId: 'dich_vu', comp: 'XemSon', name: 'Tổ Dịch vụ Xem Sơn', note: 'Kỹ thuật dịch vụ máy VP', ytd_ds: 9931.0, ytd_lg: 4063.0, m8_ds: 1295.0, m8_lg: 597.0, plan_m_ds: 2137, plan_m_lg: 715, plan_year_ds: 26000, plan_year_lg: 8580 },
+            { deptId: 'dich_vu', comp: 'XemSon', name: 'Tổ mực In', note: 'Cung cấp thay thế mực in', ytd_ds: 0, ytd_lg: 0, m8_ds: 0, m8_lg: 0, plan_m_ds: 0, plan_m_lg: 0, plan_year_ds: 0, plan_year_lg: 0 },
+            { deptId: 'dich_vu', comp: 'XemSon', name: 'Metercharge', note: 'Dịch vụ thu phí bản in chụp', ytd_ds: 0, ytd_lg: 0, m8_ds: 0, m8_lg: 0, plan_m_ds: 0, plan_m_lg: 0, plan_year_ds: 0, plan_year_lg: 0 },
+            { deptId: 'dich_vu', comp: 'VPSM', name: 'Dịch vụ kỹ thuật VPSM', note: 'Bảo trì sửa chữa máy', ytd_ds: 1800.0, ytd_lg: 900.0, m8_ds: 211.0, m8_lg: 97.0, plan_m_ds: 250.0, plan_m_lg: 110.0, plan_year_ds: 2700, plan_year_lg: 1350 },
+            { deptId: 'dich_vu', comp: 'VPSM', name: 'Dịch vụ toàn phần VPSM', note: 'Hợp đồng bảo trì trọn gói', ytd_ds: 533.0, ytd_lg: 313.0, m8_ds: 55.4, m8_lg: 38.5, plan_m_ds: 60.0, plan_m_lg: 50.0, plan_year_ds: 800, plan_year_lg: 470 },
 
-        // 4. Online
-        { deptId: 'online', comp: 'THH', name: 'Kinh doanh Online THH', note: 'Bán hàng trực tuyến', ytd_ds: 811.0, ytd_lg: 18.0, m8_ds: 49.0, m8_lg: 1.8, plan_m_ds: 275.0, plan_m_lg: 8.3, plan_year_ds: 11000.0, plan_year_lg: 890.0 },
-        { deptId: 'online', comp: 'Viet', name: 'KD Online Việt', note: 'Kênh online sàn TMĐT', ytd_ds: 19902.0, ytd_lg: 1239.0, m8_ds: 3764.0, m8_lg: 241.0, plan_year_ds: 30500, plan_year_lg: 1830 },
-        { deptId: 'online', comp: 'XemSon', name: 'Kinh doanh Online', note: 'Bán hàng trực tuyến', ytd_ds: 23597.0, ytd_lg: 882.0, m8_ds: 3918.0, m8_lg: 113.0, plan_m_ds: 2000, plan_m_lg: 100, plan_year_ds: 24000, plan_year_lg: 1200 },
-        { deptId: 'online', comp: 'VPSM', name: 'Shopee-Online VPSM', note: 'Gian hàng Shopee Miền Trung', ytd_ds: 933.0, ytd_lg: 56.0, m8_ds: 102.0, m8_lg: 3.0, plan_m_ds: 150.0, plan_m_lg: 7.0, plan_year_ds: 1400, plan_year_lg: 84 },
+            // 4. Online
+            { deptId: 'online', comp: 'THH', name: 'Kinh doanh Online THH', note: 'Bán hàng trực tuyến', ytd_ds: 811.0, ytd_lg: 18.0, m8_ds: 49.0, m8_lg: 1.8, plan_m_ds: 275.0, plan_m_lg: 8.3, plan_year_ds: 11000.0, plan_year_lg: 890.0 },
+            { deptId: 'online', comp: 'Viet', name: 'KD Online Việt', note: 'Kênh online sàn TMĐT', ytd_ds: 19902.0, ytd_lg: 1239.0, m8_ds: 3764.0, m8_lg: 241.0, plan_year_ds: 30500, plan_year_lg: 1830 },
+            { deptId: 'online', comp: 'XemSon', name: 'Kinh doanh Online', note: 'Bán hàng trực tuyến', ytd_ds: 23597.0, ytd_lg: 882.0, m8_ds: 3918.0, m8_lg: 113.0, plan_m_ds: 2000, plan_m_lg: 100, plan_year_ds: 24000, plan_year_lg: 1200 },
+            { deptId: 'online', comp: 'VPSM', name: 'Shopee-Online VPSM', note: 'Gian hàng Shopee Miền Trung', ytd_ds: 933.0, ytd_lg: 56.0, m8_ds: 102.0, m8_lg: 3.0, plan_m_ds: 150.0, plan_m_lg: 7.0, plan_year_ds: 1400, plan_year_lg: 84 },
 
-        // 5. Dự án
-        { deptId: 'du_an', comp: 'THH', name: 'Dự án Tân Hồng Hà', note: 'Dự án thầu thiết bị miền Bắc', ytd_ds: 18170.0, ytd_lg: 7304.0, m8_ds: 931.0, m8_lg: 470.0, plan_m_ds: 30000.0, plan_m_lg: 3000.0, plan_year_ds: 100000.0, plan_year_lg: 10000.0 },
-        { deptId: 'du_an', comp: 'XemSon', name: 'Dự án Xem Sơn', note: 'Dự án thầu thiết bị miền Nam', ytd_ds: 4182.0, ytd_lg: 1351.0, m8_ds: 3426.0, m8_lg: 1245.0, plan_m_ds: 0, plan_m_lg: 0, plan_year_ds: 0, plan_year_lg: 0 },
-        { deptId: 'du_an', comp: 'ITSS', name: 'Dự án CNTT ITSS', note: 'Giải pháp phần mềm và mạng', ytd_ds: 3555.0, ytd_lg: 1309.0, m8_ds: 640.0, m8_lg: 210.0, plan_year_ds: 5500, plan_year_lg: 2035 },
+            // 5. Dự án
+            { deptId: 'du_an', comp: 'THH', name: 'Dự án Tân Hồng Hà', note: 'Dự án thầu thiết bị miền Bắc', ytd_ds: 18170.0, ytd_lg: 7304.0, m8_ds: 931.0, m8_lg: 470.0, plan_m_ds: 30000.0, plan_m_lg: 3000.0, plan_year_ds: 100000.0, plan_year_lg: 10000.0 },
+            { deptId: 'du_an', comp: 'XemSon', name: 'Dự án Xem Sơn', note: 'Dự án thầu thiết bị miền Nam', ytd_ds: 4182.0, ytd_lg: 1351.0, m8_ds: 3426.0, m8_lg: 1245.0, plan_m_ds: 0, plan_m_lg: 0, plan_year_ds: 0, plan_year_lg: 0 },
+            { deptId: 'du_an', comp: 'ITSS', name: 'Dự án CNTT ITSS', note: 'Giải pháp phần mềm và mạng', ytd_ds: 3555.0, ytd_lg: 1309.0, m8_ds: 640.0, m8_lg: 210.0, plan_year_ds: 5500, plan_year_lg: 2035 },
 
-        // 6. Kinh doanh tổng hợp (KDTH)
-        { deptId: 'kdth', comp: 'THH', name: 'Kinh doanh tổng hợp THH', note: 'Thương mại tổng hợp', ytd_ds: 20246.0, ytd_lg: 1429.0, m8_ds: 7044.0, m8_lg: 240.0, plan_m_ds: 4300.0, plan_m_lg: 860.0, plan_year_ds: 30000.0, plan_year_lg: 6000.0 },
-        { deptId: 'kdth', comp: 'Viet', name: 'KDTH Công ty Việt', note: 'Kinh doanh tổng hợp', ytd_ds: 14838.0, ytd_lg: 1135.0, m8_ds: 2213.0, m8_lg: 166.0, plan_year_ds: 23000, plan_year_lg: 1840 },
-        { deptId: 'kdth', comp: 'XemSon', name: 'Kinh doanh tổng hợp', note: 'Thương mại tổng hợp', ytd_ds: 0, ytd_lg: 0, m8_ds: 0, m8_lg: 0, plan_m_ds: 0, plan_m_lg: 0, plan_year_ds: 0, plan_year_lg: 0 },
+            // 6. Kinh doanh tổng hợp (KDTH)
+            { deptId: 'kdth', comp: 'THH', name: 'Kinh doanh tổng hợp THH', note: 'Thương mại tổng hợp', ytd_ds: 20246.0, ytd_lg: 1429.0, m8_ds: 7044.0, m8_lg: 240.0, plan_m_ds: 4300.0, plan_m_lg: 860.0, plan_year_ds: 30000.0, plan_year_lg: 6000.0 },
+            { deptId: 'kdth', comp: 'Viet', name: 'KDTH Công ty Việt', note: 'Kinh doanh tổng hợp', ytd_ds: 14838.0, ytd_lg: 1135.0, m8_ds: 2213.0, m8_lg: 166.0, plan_year_ds: 23000, plan_year_lg: 1840 },
+            { deptId: 'kdth', comp: 'XemSon', name: 'Kinh doanh tổng hợp', note: 'Thương mại tổng hợp', ytd_ds: 0, ytd_lg: 0, m8_ds: 0, m8_lg: 0, plan_m_ds: 0, plan_m_lg: 0, plan_year_ds: 0, plan_year_lg: 0 },
 
-        // 7. Kinh doanh lẻ
-        { deptId: 'ban_le', comp: 'Viet', name: 'Cửa hàng Việt', note: 'Bán lẻ tại điểm bán', ytd_ds: 835.27, ytd_lg: 355.78, m8_ds: 90.37, m8_lg: 61.81, plan_m_ds: 550, plan_m_lg: 82.5, plan_year_ds: 6000, plan_year_lg: 900 },
-        { deptId: 'ban_le', comp: 'XemSon', name: 'Bán máy lẻ Xem Sơn', note: 'Bán lẻ thiết bị văn phòng', ytd_ds: 3667.0, ytd_lg: 843.0, m8_ds: 191.0, m8_lg: 49.0, plan_m_ds: 458, plan_m_lg: 105, plan_year_ds: 5500, plan_year_lg: 1265 },
-        { deptId: 'ban_le', comp: 'VPSM', name: 'Bán lẻ VPS Miền Trung', note: 'Bán lẻ tại showroom', ytd_ds: 400.0, ytd_lg: 72.0, m8_ds: 34.0, m8_lg: 3.0, plan_m_ds: 100.0, plan_m_lg: 10.0, plan_year_ds: 600, plan_year_lg: 108 },
+            // 7. Kinh doanh lẻ
+            { deptId: 'ban_le', comp: 'Viet', name: 'Cửa hàng Việt', note: 'Bán lẻ tại điểm bán', ytd_ds: 835.27, ytd_lg: 355.78, m8_ds: 90.37, m8_lg: 61.81, plan_m_ds: 550, plan_m_lg: 82.5, plan_year_ds: 6000, plan_year_lg: 900 },
+            { deptId: 'ban_le', comp: 'XemSon', name: 'Bán máy lẻ Xem Sơn', note: 'Bán lẻ thiết bị văn phòng', ytd_ds: 3667.0, ytd_lg: 843.0, m8_ds: 191.0, m8_lg: 49.0, plan_m_ds: 458, plan_m_lg: 105, plan_year_ds: 5500, plan_year_lg: 1265 },
+            { deptId: 'ban_le', comp: 'VPSM', name: 'Bán lẻ VPS Miền Trung', note: 'Bán lẻ tại showroom', ytd_ds: 400.0, ytd_lg: 72.0, m8_ds: 34.0, m8_lg: 3.0, plan_m_ds: 100.0, plan_m_lg: 10.0, plan_year_ds: 600, plan_year_lg: 108 },
 
-        // 8. Kinh doanh khác
-        { deptId: 'khac', comp: 'Viet', name: 'Bán nội bộ Việt', note: 'Hoạt động nội bộ', ytd_ds: 607.91, ytd_lg: 78.97, m8_ds: 11.1, m8_lg: 0.13, plan_m_ds: 10, plan_m_lg: 1, plan_year_ds: 600, plan_year_lg: 75 },
-        { deptId: 'khac', comp: 'VPVPS', name: 'VP VPS - Hoạt động KD', note: 'Bán nội bộ, xuất khẩu, thương mại', ytd_ds: 24000.0, ytd_lg: 2880.0, m8_ds: 7386.0, m8_lg: 288.0, plan_m_ds: 3000, plan_m_lg: 360, plan_year_ds: 36000, plan_year_lg: 4320 }
-    ],
+            // 8. Kinh doanh khác
+            { deptId: 'khac', comp: 'Viet', name: 'Bán nội bộ Việt', note: 'Hoạt động nội bộ', ytd_ds: 607.91, ytd_lg: 78.97, m8_ds: 11.1, m8_lg: 0.13, plan_m_ds: 10, plan_m_lg: 1, plan_year_ds: 600, plan_year_lg: 75 },
+            { deptId: 'khac', comp: 'VPVPS', name: 'VP VPS - Hoạt động KD', note: 'Bán nội bộ, xuất khẩu, thương mại', ytd_ds: 24000.0, ytd_lg: 2880.0, m8_ds: 7386.0, m8_lg: 288.0, plan_m_ds: 3000, plan_m_lg: 360, plan_year_ds: 36000, plan_year_lg: 4320 }
+        ],
 
     init() {
         document.addEventListener('vps_filter_changed', (e) => {
@@ -475,11 +475,11 @@ window.RevenueModule = {
         else if (company === 'Việt' || company.includes('Vi')) dataKey = 'Viet';
         else if (company === 'Xem Sơn' || company.includes('Xem')) dataKey = 'XemSon';
         else if (company === 'VPS M' || company.includes('VPS M')) dataKey = 'VPSM';
-        else if (company === 'ITSS' || company.includes('ITSS')) dataKey = 'ITSS'; 
+        else if (company === 'ITSS' || company.includes('ITSS')) dataKey = 'ITSS';
         else if (company !== 'all') dataKey = 'VPVPS';
 
         let labels = [], actualData = [], planData = [];
-        
+
         if (company === 'all') {
             for (const [compName, compData] of Object.entries(data.byCompany)) {
                 labels.push(compName);
@@ -488,7 +488,7 @@ window.RevenueModule = {
             }
         } else {
             const compData = data.byCompany[dataKey];
-            if(compData) {
+            if (compData) {
                 labels = [company];
                 actualData = [compData.actual];
                 planData = [compData.plan];
@@ -752,10 +752,10 @@ window.RevenueModule = {
         const result = {
             departments: [],
             total: {
-                day:   { ds_kh: 0, ds_th: 0, lg_kh: 0, lg_th: 0, pct_ds: 0, pct_lg: 0, rate_lg: 0 },
+                day: { ds_kh: 0, ds_th: 0, lg_kh: 0, lg_th: 0, pct_ds: 0, pct_lg: 0, rate_lg: 0 },
                 month: { ds_kh: 0, ds_th: 0, lg_kh: 0, lg_th: 0, pct_ds: 0, pct_lg: 0, rate_lg: 0 },
-                week:  { ds_kh: 0, ds_th: 0, lg_kh: 0, lg_th: 0, pct_ds: 0, pct_lg: 0, rate_lg: 0 },
-                year:  { ds_kh: 0, ds_th: 0, lg_kh: 0, lg_th: 0, pct_ds: 0, pct_lg: 0, rate_lg: 0 }
+                week: { ds_kh: 0, ds_th: 0, lg_kh: 0, lg_th: 0, pct_ds: 0, pct_lg: 0, rate_lg: 0 },
+                year: { ds_kh: 0, ds_th: 0, lg_kh: 0, lg_th: 0, pct_ds: 0, pct_lg: 0, rate_lg: 0 }
             }
         };
 
@@ -843,17 +843,17 @@ window.RevenueModule = {
 
                     const itDsKhMonth = item.plan_m_ds !== undefined ? item.plan_m_ds : Math.round((item.plan_year_ds || 0) / 12);
                     const itLgKhMonth = item.plan_m_lg !== undefined ? item.plan_m_lg : Math.round((item.plan_year_lg || 0) / 12);
-                    const itDsKhWeek  = Math.round(itDsKhMonth / 4);
-                    const itLgKhWeek  = Math.round(itLgKhMonth / 4);
-                    const itDsKhDay   = Math.round(itDsKhMonth / 26);
-                    const itLgKhDay   = Math.round(itLgKhMonth / 26);
+                    const itDsKhWeek = Math.round(itDsKhMonth / 4);
+                    const itLgKhWeek = Math.round(itLgKhMonth / 4);
+                    const itDsKhDay = Math.round(itDsKhMonth / 26);
+                    const itLgKhDay = Math.round(itLgKhMonth / 26);
 
                     let itDsThMonth = item.m8_ds !== undefined ? item.m8_ds : Math.round(compActualMonthDs * rDs);
                     let itLgThMonth = item.m8_lg !== undefined ? item.m8_lg : Math.round(compActualMonthLg * rLg);
-                    let itDsThWeek  = isItemWeekly ? itDsThMonth : Math.round(itDsThMonth / 4);
-                    let itLgThWeek  = isItemWeekly ? itLgThMonth : Math.round(itLgThMonth / 4);
-                    let itDsThDay   = Math.round(itDsThMonth / 26);
-                    let itLgThDay   = Math.round(itLgThMonth / 26);
+                    let itDsThWeek = isItemWeekly ? itDsThMonth : Math.round(itDsThMonth / 4);
+                    let itLgThWeek = isItemWeekly ? itLgThMonth : Math.round(itLgThMonth / 4);
+                    let itDsThDay = Math.round(itDsThMonth / 26);
+                    let itLgThDay = Math.round(itLgThMonth / 26);
 
                     let itDsThYear = item.ytd_ds !== undefined ? item.ytd_ds : 0;
                     let itLgThYear = item.ytd_lg !== undefined ? item.ytd_lg : 0;
@@ -1040,7 +1040,7 @@ window.RevenueModule = {
             if (this.currentDeptMode === 'day') modeText = 'Đang xem: Bình quân Ngày (26 ngày/tháng)';
             else if (this.currentDeptMode === 'week') modeText = `Đang xem: Theo Tuần (${wTitle})`;
             else if (this.currentDeptMode === 'year') modeText = 'Đang xem: Lũy kế cả năm (YTD)';
-            
+
             const safeBadge = ['8', '9', '10'].includes(String(this.currentDeptMonth))
                 ? `🔒 Dữ liệu Tháng ${this.currentDeptMonth.padStart(2, '0')}/2026 đã chốt sổ (bảo toàn 100%)`
                 : (this.currentDeptMonth === '11' ? '⚡ Tháng 11 đang cập nhật theo tuần (T8, T9, T10 đã khóa bảo toàn)' : '');
@@ -1158,9 +1158,9 @@ window.RevenueModule = {
 
         const labels = data.departments.map(d => d.shortName);
         const actualRev = data.departments.map(d => isDayMode ? Math.round(d.day.ds_th) : (isYearMode ? Math.round(d.year.ds_th) : (isWeekMode ? Math.round(d.week.ds_th) : Math.round(d.month.ds_th))));
-        const planRev   = data.departments.map(d => isDayMode ? Math.round(d.day.ds_kh) : (isYearMode ? Math.round(d.year.ds_kh) : (isWeekMode ? Math.round(d.week.ds_kh) : Math.round(d.month.ds_kh))));
-        const actualLg  = data.departments.map(d => isDayMode ? Math.round(d.day.lg_th) : (isYearMode ? Math.round(d.year.lg_th) : (isWeekMode ? Math.round(d.week.lg_th) : Math.round(d.month.lg_th))));
-        const rateLg    = data.departments.map(d => {
+        const planRev = data.departments.map(d => isDayMode ? Math.round(d.day.ds_kh) : (isYearMode ? Math.round(d.year.ds_kh) : (isWeekMode ? Math.round(d.week.ds_kh) : Math.round(d.month.ds_kh))));
+        const actualLg = data.departments.map(d => isDayMode ? Math.round(d.day.lg_th) : (isYearMode ? Math.round(d.year.lg_th) : (isWeekMode ? Math.round(d.week.lg_th) : Math.round(d.month.lg_th))));
+        const rateLg = data.departments.map(d => {
             const val = isDayMode ? d.day.rate_lg : (isYearMode ? d.year.rate_lg : (isWeekMode ? d.week.rate_lg : d.month.rate_lg));
             return parseFloat((val || 0).toFixed(1));
         });
@@ -1332,7 +1332,7 @@ window.RevenueModule = {
 
         const getPctColor = (pct) => {
             if (pct >= 100) return '#15803d'; // Green
-            if (pct >= 70)  return '#b45309'; // Yellow/Amber
+            if (pct >= 70) return '#b45309'; // Yellow/Amber
             return '#dc2626'; // Red
         };
 
@@ -1383,10 +1383,10 @@ window.RevenueModule = {
             if (isExpanded && hasSub) {
                 dept.subItems.forEach((item) => {
                     const c = item.calculated || {
-                        day:   { ds_kh: 0, ds_th: 0, pct_ds: 0, lg_kh: 0, lg_th: 0, pct_lg: 0, rate_lg: 0 },
+                        day: { ds_kh: 0, ds_th: 0, pct_ds: 0, lg_kh: 0, lg_th: 0, pct_lg: 0, rate_lg: 0 },
                         month: { ds_kh: 0, ds_th: 0, pct_ds: 0, lg_kh: 0, lg_th: 0, pct_lg: 0, rate_lg: 0 },
-                        week:  { ds_kh: 0, ds_th: 0, pct_ds: 0, lg_kh: 0, lg_th: 0, pct_lg: 0, rate_lg: 0 },
-                        year:  { ds_kh: 0, ds_th: 0, pct_ds: 0, lg_kh: 0, lg_th: 0, pct_lg: 0, rate_lg: 0 }
+                        week: { ds_kh: 0, ds_th: 0, pct_ds: 0, lg_kh: 0, lg_th: 0, pct_lg: 0, rate_lg: 0 },
+                        year: { ds_kh: 0, ds_th: 0, pct_ds: 0, lg_kh: 0, lg_th: 0, pct_lg: 0, rate_lg: 0 }
                     };
                     const itP = isDayMode ? c.day : (isWeekMode ? c.week : c.month);
                     const itY = c.year;
