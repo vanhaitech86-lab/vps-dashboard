@@ -269,30 +269,30 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
   },
   "debt_by_company": {
     "THH": {
-      "current": 28.84,
-      "overdue": 1.66,
+      "current": 34.3,
+      "overdue": 0.57,
       "bad": 0.0,
-      "total": 30.49,
-      "rawCurrent": 28836000000.0,
-      "rawOverdue": 1655000000.0,
+      "total": 34.86,
+      "rawCurrent": 34298000000.0,
+      "rawOverdue": 566000000.0,
       "rawBad": 0.0
     },
     "Viet": {
-      "current": 4.93,
-      "overdue": 1.4,
+      "current": 4.52,
+      "overdue": 1.55,
       "bad": 0.0,
-      "total": 6.34,
-      "rawCurrent": 4934911753.0,
-      "rawOverdue": 1403611265.0,
+      "total": 6.07,
+      "rawCurrent": 4520114795.0,
+      "rawOverdue": 1554590054.0,
       "rawBad": 0.0
     },
     "XemSon": {
-      "current": 8.53,
-      "overdue": 1.21,
+      "current": 5.89,
+      "overdue": 1.13,
       "bad": 0.0,
-      "total": 9.74,
-      "rawCurrent": 8528292339.0,
-      "rawOverdue": 1208865108.0,
+      "total": 7.01,
+      "rawCurrent": 5887886623.0,
+      "rawOverdue": 1125503901.0,
       "rawBad": 0.0
     },
     "VPSM": {
@@ -314,11 +314,11 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
       "rawBad": 0.0
     },
     "VPVPS": {
-      "current": 0.29,
+      "current": 0.18,
       "overdue": 0.0,
       "bad": 0.0,
-      "total": 0.29,
-      "rawCurrent": 291854062.0,
+      "total": 0.18,
+      "rawCurrent": 182823315.0,
       "rawOverdue": 0.0,
       "rawBad": 0.0
     }
@@ -1305,7 +1305,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
     "XemSon": {
       "thue_may": {
         "dau": {
-          "may": 793,
+          "may": 792,
           "kh": 241
         },
         "ke_hoach": {
@@ -1313,16 +1313,16 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
           "kh": 250
         },
         "tang": {
-          "may": 1,
-          "kh": 0
-        },
-        "giam": {
           "may": 2,
           "kh": 0
         },
+        "giam": {
+          "may": 3,
+          "kh": 3
+        },
         "cuoi": {
-          "may": 792,
-          "kh": 241
+          "may": 791,
+          "kh": 238
         }
       },
       "mc": {
@@ -1339,30 +1339,30 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
           "kh": 0
         },
         "giam": {
-          "may": 0,
+          "may": 2,
           "kh": 0
         },
         "cuoi": {
-          "may": 216,
+          "may": 214,
           "kh": 51
         }
       },
       "dv_photo": {
         "dau": {
-          "may": 1419,
-          "kh": 361
+          "may": 1393,
+          "kh": 347
         },
         "ke_hoach": {
           "may": 1400,
           "kh": 390
         },
         "tang": {
-          "may": 1,
+          "may": 0,
           "kh": 0
         },
         "giam": {
-          "may": 27,
-          "kh": 14
+          "may": 0,
+          "kh": 0
         },
         "cuoi": {
           "may": 1393,
@@ -1371,7 +1371,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
       },
       "dv_may_in": {
         "dau": {
-          "may": 390,
+          "may": 391,
           "kh": 43
         },
         "ke_hoach": {
@@ -1379,11 +1379,11 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
           "kh": 100
         },
         "tang": {
-          "may": 2,
+          "may": 0,
           "kh": 0
         },
         "giam": {
-          "may": 1,
+          "may": 0,
           "kh": 0
         },
         "cuoi": {
@@ -1416,7 +1416,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
       "phan_phoi": {
         "dau": {
           "may": 0,
-          "kh": 501
+          "kh": 503
         },
         "ke_hoach": {
           "may": 0,
@@ -1424,7 +1424,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
         },
         "tang": {
           "may": 0,
-          "kh": 2
+          "kh": 1
         },
         "giam": {
           "may": 0,
@@ -1432,7 +1432,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
         },
         "cuoi": {
           "may": 0,
-          "kh": 503
+          "kh": 504
         }
       },
       "kh_duoi_3_thang": {
@@ -1929,7 +1929,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
     "all": {
       "thue_may": {
         "dau": {
-          "may": 4015,
+          "may": 4014,
           "kh": 1231
         },
         "ke_hoach": {
@@ -1937,16 +1937,16 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
           "kh": 0
         },
         "tang": {
-          "may": 63,
+          "may": 64,
           "kh": 15
         },
         "giam": {
-          "may": 17,
-          "kh": 4
+          "may": 18,
+          "kh": 7
         },
         "cuoi": {
-          "may": 4060,
-          "kh": 1242
+          "may": 4059,
+          "kh": 1239
         }
       },
       "mc": {
@@ -1963,30 +1963,30 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
           "kh": 0
         },
         "giam": {
-          "may": 1,
+          "may": 3,
           "kh": 0
         },
         "cuoi": {
-          "may": 888,
+          "may": 886,
           "kh": 421
         }
       },
       "dv_photo": {
         "dau": {
-          "may": 6751,
-          "kh": 2193
+          "may": 6725,
+          "kh": 2179
         },
         "ke_hoach": {
           "may": 0,
           "kh": 0
         },
         "tang": {
-          "may": 66,
+          "may": 65,
           "kh": 7
         },
         "giam": {
-          "may": 33,
-          "kh": 17
+          "may": 6,
+          "kh": 3
         },
         "cuoi": {
           "may": 6784,
@@ -1995,7 +1995,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
       },
       "dv_may_in": {
         "dau": {
-          "may": 3857,
+          "may": 3858,
           "kh": 525
         },
         "ke_hoach": {
@@ -2003,11 +2003,11 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
           "kh": 0
         },
         "tang": {
-          "may": 7,
+          "may": 5,
           "kh": 2
         },
         "giam": {
-          "may": 1,
+          "may": 0,
           "kh": 0
         },
         "cuoi": {
@@ -2062,7 +2062,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
       "phan_phoi": {
         "dau": {
           "may": 0,
-          "kh": 1258
+          "kh": 1260
         },
         "ke_hoach": {
           "may": 0,
@@ -2070,7 +2070,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
         },
         "tang": {
           "may": 0,
-          "kh": 8
+          "kh": 7
         },
         "giam": {
           "may": 0,
@@ -2078,7 +2078,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
         },
         "cuoi": {
           "may": 0,
-          "kh": 1266
+          "kh": 1267
         }
       },
       "kh_duoi_3_thang": {
@@ -2115,8 +2115,8 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
       "total_may": 833
     },
     "XemSon": {
-      "total_kh": 1185,
-      "total_may": 2792
+      "total_kh": 1183,
+      "total_may": 2789
     },
     "VPSM": {
       "total_kh": 339,
@@ -5234,15 +5234,22 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
         "Viet": true,
         "VPSM": true,
         "XemSon": true
+      },
+      "11/2026-W2": {
+        "Viet": true,
+        "XemSon": true,
+        "ITSS": true,
+        "VPVPS": true,
+        "THH": true
       }
     },
     "current": {
       "THH": "11/2026",
-      "Viet": "11/2026-W2",
-      "XemSon": "11/2026-W2",
+      "Viet": "11/2026-W3",
+      "XemSon": "11/2026-W3",
       "VPSM": "11/2026-W2",
-      "ITSS": "11/2026-W2",
-      "VPVPS": "11/2026-W2"
+      "ITSS": "11/2026-W3",
+      "VPVPS": "11/2026-W3"
     },
     "snapshots": {
       "10/2026": {
@@ -7334,8 +7341,8 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
             "note": "Phân phối đại lý miền Bắc",
             "ytd_ds": 44087.8,
             "ytd_lg": 5504.2,
-            "m8_ds": 3097.0,
-            "m8_lg": 247.76,
+            "m8_ds": 3781.0,
+            "m8_lg": 302.48,
             "plan_m_ds": 10834.0,
             "plan_m_lg": 867.0,
             "plan_year_ds": 100000.0,
@@ -7362,8 +7369,8 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
             "note": "Bảo trì bảo dưỡng sửa chữa",
             "ytd_ds": 11605.8,
             "ytd_lg": 3856.4,
-            "m8_ds": 462.0,
-            "m8_lg": 115.5,
+            "m8_ds": 734.0,
+            "m8_lg": 183.5,
             "plan_m_ds": 1833.0,
             "plan_m_lg": 733.0,
             "plan_year_ds": 20000.0,
@@ -7376,8 +7383,8 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
             "note": "Cung cấp thay thế mực in",
             "ytd_ds": 2836.5,
             "ytd_lg": 1424.0,
-            "m8_ds": 101.0,
-            "m8_lg": 42.42,
+            "m8_ds": 150.0,
+            "m8_lg": 63.0,
             "plan_m_ds": 550.0,
             "plan_m_lg": 220.0,
             "plan_year_ds": 6000.0,
@@ -7404,8 +7411,8 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
             "note": "Bán hàng trực tuyến",
             "ytd_ds": 865.8,
             "ytd_lg": 20.1,
-            "m8_ds": 11.0,
-            "m8_lg": 0.22,
+            "m8_ds": 49.0,
+            "m8_lg": 0.98,
             "plan_m_ds": 275.0,
             "plan_m_lg": 8.3,
             "plan_year_ds": 11000.0,
@@ -7418,8 +7425,8 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
             "note": "Dự án thầu thiết bị miền Bắc",
             "ytd_ds": 19199.9,
             "ytd_lg": 7611.1,
-            "m8_ds": 375.0,
-            "m8_lg": 112.5,
+            "m8_ds": 678.0,
+            "m8_lg": 203.4,
             "plan_m_ds": 30000.0,
             "plan_m_lg": 3000.0,
             "plan_year_ds": 100000.0,
@@ -7432,8 +7439,356 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
             "note": "Thương mại tổng hợp",
             "ytd_ds": 27348.7,
             "ytd_lg": 1673.5,
-            "m8_ds": 4187.0,
-            "m8_lg": 251.22,
+            "m8_ds": 8731.0,
+            "m8_lg": 523.86,
+            "plan_m_ds": 4300.0,
+            "plan_m_lg": 860.0,
+            "plan_year_ds": 30000.0,
+            "plan_year_lg": 6000.0
+          }
+        ]
+      },
+      "11/2026-W3": {
+        "Viet": [
+          {
+            "deptId": "thue_may",
+            "comp": "Viet",
+            "name": "Thuê máy Công ty Việt",
+            "note": "Cho thuê máy Công ty Việt",
+            "ytd_ds": 15576.8,
+            "ytd_lg": 9079.57,
+            "m8_ds": 297.76,
+            "m8_lg": 72.0,
+            "plan_m_ds": 2545.0,
+            "plan_m_lg": 1577.9,
+            "plan_year_ds": 28000.0,
+            "plan_year_lg": 17360.0
+          },
+          {
+            "deptId": "online",
+            "comp": "Viet",
+            "name": "KD Online Việt",
+            "note": "Kênh online sàn TMĐT",
+            "ytd_ds": 25672.93,
+            "ytd_lg": 1629.54,
+            "m8_ds": 1628.97,
+            "m8_lg": 79.66,
+            "plan_m_ds": 3300.0,
+            "plan_m_lg": 264.0,
+            "plan_year_ds": 36000.0,
+            "plan_year_lg": 1800.0
+          },
+          {
+            "deptId": "kdth",
+            "comp": "Viet",
+            "name": "KDTH Công ty Việt",
+            "note": "Kinh doanh tổng hợp",
+            "ytd_ds": 19083.11,
+            "ytd_lg": 1500.14,
+            "m8_ds": 1664.73,
+            "m8_lg": 237.09,
+            "plan_m_ds": 3450.0,
+            "plan_m_lg": 310.5,
+            "plan_year_ds": 36000.0,
+            "plan_year_lg": 2880.0
+          },
+          {
+            "deptId": "khac",
+            "comp": "Viet",
+            "name": "Cửa hàng Việt",
+            "note": "Bán lẻ tại điểm bán",
+            "ytd_ds": 1055.13,
+            "ytd_lg": 502.37,
+            "m8_ds": 21.78,
+            "m8_lg": 2.53,
+            "plan_m_ds": 550.0,
+            "plan_m_lg": 82.5,
+            "plan_year_ds": 6000.0,
+            "plan_year_lg": 900.0
+          },
+          {
+            "deptId": "khac",
+            "comp": "Viet",
+            "name": "Bán nội bộ Việt",
+            "note": "Hoạt động nội bộ",
+            "ytd_ds": 723.99,
+            "ytd_lg": 102.71,
+            "m8_ds": 0.0,
+            "m8_lg": 0.0,
+            "plan_m_ds": 10.0,
+            "plan_m_lg": 1.0,
+            "plan_year_ds": 600.0,
+            "plan_year_lg": 75.0
+          }
+        ],
+        "XemSon": [
+          {
+            "deptId": "phan_phoi",
+            "comp": "XemSon",
+            "name": "Kinh doanh sỉ (KD sỉ)",
+            "note": "Phân phối thiết bị Xesco",
+            "ytd_ds": 36161.0,
+            "ytd_lg": 6239.0,
+            "m8_ds": 2426.0,
+            "m8_lg": 364.0,
+            "plan_m_ds": 5775.0,
+            "plan_m_lg": 525.0,
+            "plan_year_ds": 66000.0,
+            "plan_year_lg": 6300.0
+          },
+          {
+            "deptId": "thue_may",
+            "comp": "XemSon",
+            "name": "Kỹ thuật thuê máy (KT)",
+            "note": "Máy thuê kỹ thuật Xesco",
+            "ytd_ds": 17976.0,
+            "ytd_lg": 11534.0,
+            "m8_ds": 580.0,
+            "m8_lg": 348.0,
+            "plan_m_ds": 2975.0,
+            "plan_m_lg": 1756.0,
+            "plan_year_ds": 34000.0,
+            "plan_year_lg": 21080.0
+          },
+          {
+            "deptId": "thue_may",
+            "comp": "XemSon",
+            "name": "KD Thuê máy (Thương mại)",
+            "note": "Hợp đồng thuê máy mới",
+            "ytd_ds": 4122.0,
+            "ytd_lg": 2864.0,
+            "m8_ds": 116.0,
+            "m8_lg": 70.0,
+            "plan_m_ds": 700.0,
+            "plan_m_lg": 367.0,
+            "plan_year_ds": 8000.0,
+            "plan_year_lg": 4400.0
+          },
+          {
+            "deptId": "dich_vu",
+            "comp": "XemSon",
+            "name": "Dịch vụ kỹ thuật Xem Sơn",
+            "note": "Kỹ thuật dịch vụ máy VP",
+            "ytd_ds": 13648.0,
+            "ytd_lg": 5603.0,
+            "m8_ds": 1029.0,
+            "m8_lg": 360.0,
+            "plan_m_ds": 2275.0,
+            "plan_m_lg": 715.0,
+            "plan_year_ds": 26000.0,
+            "plan_year_lg": 8580.0
+          },
+          {
+            "deptId": "dich_vu",
+            "comp": "XemSon",
+            "name": "Metercharge Xem Sơn",
+            "note": "",
+            "ytd_ds": 0.0,
+            "ytd_lg": 0.0,
+            "m8_ds": 0.0,
+            "m8_lg": 0.0,
+            "plan_m_ds": 0.0,
+            "plan_m_lg": 0.0,
+            "plan_year_ds": 0.0,
+            "plan_year_lg": 0.0
+          },
+          {
+            "deptId": "online",
+            "comp": "XemSon",
+            "name": "KD Online Xem Sơn",
+            "note": "Thương mại điện tử Xesco",
+            "ytd_ds": 32035.0,
+            "ytd_lg": 1105.0,
+            "m8_ds": 2475.0,
+            "m8_lg": 110.0,
+            "plan_m_ds": 2100.0,
+            "plan_m_lg": 100.0,
+            "plan_year_ds": 24000.0,
+            "plan_year_lg": 1200.0
+          },
+          {
+            "deptId": "du_an",
+            "comp": "XemSon",
+            "name": "Dự án Xesco",
+            "note": "Gói thầu thiết bị miền Nam",
+            "ytd_ds": 11214.0,
+            "ytd_lg": 3137.0,
+            "m8_ds": 234.0,
+            "m8_lg": 35.0,
+            "plan_m_ds": 0.0,
+            "plan_m_lg": 0.0,
+            "plan_year_ds": 0.0,
+            "plan_year_lg": 0.0
+          },
+          {
+            "deptId": "khac",
+            "comp": "XemSon",
+            "name": "Bán máy lẻ Xem Sơn",
+            "note": "Bán lẻ thiết bị văn phòng",
+            "ytd_ds": 3981.0,
+            "ytd_lg": 1015.0,
+            "m8_ds": 110.0,
+            "m8_lg": 16.0,
+            "plan_m_ds": 875.0,
+            "plan_m_lg": 125.0,
+            "plan_year_ds": 10000.0,
+            "plan_year_lg": 1500.0
+          }
+        ],
+        "ITSS": [
+          {
+            "deptId": "phan_phoi",
+            "comp": "ITSS",
+            "name": "Outsourcing",
+            "note": "",
+            "ytd_ds": 4914.0,
+            "ytd_lg": 1732.0,
+            "m8_ds": 464.0,
+            "m8_lg": 157.0,
+            "plan_m_ds": 600.0,
+            "plan_m_lg": 175.0,
+            "plan_year_ds": 5400.0,
+            "plan_year_lg": 1500.0
+          },
+          {
+            "deptId": "du_an",
+            "comp": "ITSS",
+            "name": "Dự án CNTT ITSS",
+            "note": "Giải pháp phần mềm và mạng",
+            "ytd_ds": 0.0,
+            "ytd_lg": 0.0,
+            "m8_ds": 0.0,
+            "m8_lg": 0.0,
+            "plan_m_ds": 105.0,
+            "plan_m_lg": 23.0,
+            "plan_year_ds": 1200.0,
+            "plan_year_lg": 165.0
+          }
+        ],
+        "VPVPS": [
+          {
+            "deptId": "khac",
+            "comp": "VPVPS",
+            "name": "VP VPS - Hoạt động KD",
+            "note": "Bán nội bộ, xuất khẩu, thương mại",
+            "ytd_ds": 52507.0,
+            "ytd_lg": 4190.0,
+            "m8_ds": 8240.0,
+            "m8_lg": 373.0,
+            "plan_m_ds": 5000.0,
+            "plan_m_lg": 500.0,
+            "plan_year_ds": 100000.0,
+            "plan_year_lg": 5000.0
+          }
+        ],
+        "THH": [
+          {
+            "deptId": "phan_phoi",
+            "comp": "THH",
+            "name": "Kinh doanh bán buôn",
+            "note": "Phân phối đại lý miền Bắc",
+            "ytd_ds": 44087.8,
+            "ytd_lg": 5504.2,
+            "m8_ds": 3781.0,
+            "m8_lg": 302.48,
+            "plan_m_ds": 10834.0,
+            "plan_m_lg": 867.0,
+            "plan_year_ds": 100000.0,
+            "plan_year_lg": 8000.0
+          },
+          {
+            "deptId": "thue_may",
+            "comp": "THH",
+            "name": "Thuê máy Tân Hồng Hà",
+            "note": "Cho thuê máy photocopy miền Bắc",
+            "ytd_ds": 5709.0,
+            "ytd_lg": 2013.0,
+            "m8_ds": 0.0,
+            "m8_lg": 0.0,
+            "plan_m_ds": 733.0,
+            "plan_m_lg": 440.0,
+            "plan_year_ds": 8000.0,
+            "plan_year_lg": 4800.0
+          },
+          {
+            "deptId": "dich_vu",
+            "comp": "THH",
+            "name": "Tổ Dịch vụ THH",
+            "note": "Bảo trì bảo dưỡng sửa chữa",
+            "ytd_ds": 11605.8,
+            "ytd_lg": 3856.4,
+            "m8_ds": 734.0,
+            "m8_lg": 183.5,
+            "plan_m_ds": 1833.0,
+            "plan_m_lg": 733.0,
+            "plan_year_ds": 20000.0,
+            "plan_year_lg": 8000.0
+          },
+          {
+            "deptId": "dich_vu",
+            "comp": "THH",
+            "name": "Tổ mực in THH",
+            "note": "Cung cấp thay thế mực in",
+            "ytd_ds": 2836.5,
+            "ytd_lg": 1424.0,
+            "m8_ds": 150.0,
+            "m8_lg": 63.0,
+            "plan_m_ds": 550.0,
+            "plan_m_lg": 220.0,
+            "plan_year_ds": 6000.0,
+            "plan_year_lg": 2400.0
+          },
+          {
+            "deptId": "dich_vu",
+            "comp": "THH",
+            "name": "Metercharge THH",
+            "note": "Dịch vụ thu phí bản in chụp",
+            "ytd_ds": 2136.3,
+            "ytd_lg": 1110.9,
+            "m8_ds": 0.0,
+            "m8_lg": 0.0,
+            "plan_m_ds": 458.0,
+            "plan_m_lg": 274.0,
+            "plan_year_ds": 5000.0,
+            "plan_year_lg": 3000.0
+          },
+          {
+            "deptId": "online",
+            "comp": "THH",
+            "name": "Kinh doanh Online THH",
+            "note": "Bán hàng trực tuyến",
+            "ytd_ds": 865.8,
+            "ytd_lg": 20.1,
+            "m8_ds": 49.0,
+            "m8_lg": 0.98,
+            "plan_m_ds": 275.0,
+            "plan_m_lg": 8.3,
+            "plan_year_ds": 11000.0,
+            "plan_year_lg": 890.0
+          },
+          {
+            "deptId": "du_an",
+            "comp": "THH",
+            "name": "Dự án Tân Hồng Hà",
+            "note": "Dự án thầu thiết bị miền Bắc",
+            "ytd_ds": 19199.9,
+            "ytd_lg": 7611.1,
+            "m8_ds": 678.0,
+            "m8_lg": 203.4,
+            "plan_m_ds": 30000.0,
+            "plan_m_lg": 3000.0,
+            "plan_year_ds": 100000.0,
+            "plan_year_lg": 10000.0
+          },
+          {
+            "deptId": "kdth",
+            "comp": "THH",
+            "name": "Kinh doanh tổng hợp THH",
+            "note": "Thương mại tổng hợp",
+            "ytd_ds": 27348.7,
+            "ytd_lg": 1673.5,
+            "m8_ds": 8731.0,
+            "m8_lg": 523.86,
             "plan_m_ds": 4300.0,
             "plan_m_lg": 860.0,
             "plan_year_ds": 30000.0,
@@ -7445,20 +7800,20 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
   },
   "historical_vault": {
     "created_at": "2026-11-09 08:16:15",
-    "last_updated": "2026-11-16 13:35:37",
+    "last_updated": "2026-11-23 13:13:00",
     "units": {
       "THH": {
         "company": "THH",
         "companyName": "Tân Hồng Hà",
         "periods": {
           "10/2026": {
-            "recorded_at": "2026-11-16 13:35:37",
+            "recorded_at": "2026-11-23 13:13:00",
             "ds_7pb_kh_trieu": 48983.0,
             "ds_7pb_th_trieu": 20849.1,
             "lg_7pb_kh_trieu": 6402.3,
             "lg_7pb_th_trieu": 3312.1,
             "debt_10_2026_vnd": 27755000000.0,
-            "debt_latest_vnd": 30490000000.0,
+            "debt_latest_vnd": 34860000000.0,
             "debt_by_month": {
               "08/2026": {
                 "current": 11893000000.0,
@@ -7479,10 +7834,10 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
                 "total": 27755000000.0
               },
               "11/2026": {
-                "current": 28836000000.0,
-                "overdue": 1655000000.0,
+                "current": 34298000000.0,
+                "overdue": 566000000.0,
                 "bad": 0.0,
-                "total": 30491000000.0
+                "total": 34864000000.0
               }
             },
             "inventory_vnd": 28791701143.0,
@@ -7496,13 +7851,13 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
           }
         },
         "latest_snapshot": {
-          "recorded_at": "2026-11-16 13:35:37",
+          "recorded_at": "2026-11-23 13:13:00",
           "ds_7pb_kh_trieu": 48983.0,
           "ds_7pb_th_trieu": 20849.1,
           "lg_7pb_kh_trieu": 6402.3,
           "lg_7pb_th_trieu": 3312.1,
           "debt_10_2026_vnd": 27755000000.0,
-          "debt_latest_vnd": 30490000000.0,
+          "debt_latest_vnd": 34860000000.0,
           "debt_by_month": {
             "08/2026": {
               "current": 11893000000.0,
@@ -7523,10 +7878,10 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
               "total": 27755000000.0
             },
             "11/2026": {
-              "current": 28836000000.0,
-              "overdue": 1655000000.0,
+              "current": 34298000000.0,
+              "overdue": 566000000.0,
               "bad": 0.0,
-              "total": 30491000000.0
+              "total": 34864000000.0
             }
           },
           "inventory_vnd": 28791701143.0,
@@ -7544,13 +7899,13 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
         "companyName": "Việt",
         "periods": {
           "10/2026": {
-            "recorded_at": "2026-11-16 13:35:37",
+            "recorded_at": "2026-11-23 13:13:00",
             "ds_7pb_kh_trieu": 9808.0,
             "ds_7pb_th_trieu": 6433.6,
             "lg_7pb_kh_trieu": 2206.8,
             "lg_7pb_th_trieu": 1368.06,
             "debt_10_2026_vnd": 6148383973.0,
-            "debt_latest_vnd": 6340000000.0,
+            "debt_latest_vnd": 6070000000.0,
             "debt_by_month": {
               "08/2026": {
                 "current": 3975482293.0,
@@ -7571,10 +7926,10 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
                 "total": 6148383973.0
               },
               "11/2026": {
-                "current": 4934911753.0,
-                "overdue": 1403611265.0,
+                "current": 4520114795.0,
+                "overdue": 1554590054.0,
                 "bad": 0.0,
-                "total": 6338523018.0
+                "total": 6074704849.0
               }
             },
             "inventory_vnd": 7159772470.0,
@@ -7588,13 +7943,13 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
           }
         },
         "latest_snapshot": {
-          "recorded_at": "2026-11-16 13:35:37",
+          "recorded_at": "2026-11-23 13:13:00",
           "ds_7pb_kh_trieu": 9808.0,
           "ds_7pb_th_trieu": 6433.6,
           "lg_7pb_kh_trieu": 2206.8,
           "lg_7pb_th_trieu": 1368.06,
           "debt_10_2026_vnd": 6148383973.0,
-          "debt_latest_vnd": 6340000000.0,
+          "debt_latest_vnd": 6070000000.0,
           "debt_by_month": {
             "08/2026": {
               "current": 3975482293.0,
@@ -7615,10 +7970,10 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
               "total": 6148383973.0
             },
             "11/2026": {
-              "current": 4934911753.0,
-              "overdue": 1403611265.0,
+              "current": 4520114795.0,
+              "overdue": 1554590054.0,
               "bad": 0.0,
-              "total": 6338523018.0
+              "total": 6074704849.0
             }
           },
           "inventory_vnd": 7159772470.0,
@@ -7636,13 +7991,13 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
         "companyName": "Xem Sơn",
         "periods": {
           "10/2026": {
-            "recorded_at": "2026-11-16 13:35:37",
+            "recorded_at": "2026-11-23 13:13:00",
             "ds_7pb_kh_trieu": 14700.0,
             "ds_7pb_th_trieu": 12130.0,
             "lg_7pb_kh_trieu": 3588.0,
             "lg_7pb_th_trieu": 3069.0,
             "debt_10_2026_vnd": 8574768266.0,
-            "debt_latest_vnd": 9740000000.0,
+            "debt_latest_vnd": 7010000000.0,
             "debt_by_month": {
               "09/2026": {
                 "current": 11508057117.0,
@@ -7657,30 +8012,30 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
                 "total": 8574768266.0
               },
               "11/2026": {
-                "current": 8528292339.0,
-                "overdue": 1208865108.0,
+                "current": 5887886623.0,
+                "overdue": 1125503901.0,
                 "bad": 0.0,
-                "total": 9737157447.0
+                "total": 7013390524.0
               }
             },
             "inventory_vnd": 26287425116.0,
             "hr_total": 95,
             "hr_official": 94,
             "hr_probation": 1,
-            "customers_kh": 1185,
-            "customers_may": 2792,
+            "customers_kh": 1183,
+            "customers_may": 2789,
             "products_vnd": 0.0,
             "expense_vnd": 2190033376.0
           }
         },
         "latest_snapshot": {
-          "recorded_at": "2026-11-16 13:35:37",
+          "recorded_at": "2026-11-23 13:13:00",
           "ds_7pb_kh_trieu": 14700.0,
           "ds_7pb_th_trieu": 12130.0,
           "lg_7pb_kh_trieu": 3588.0,
           "lg_7pb_th_trieu": 3069.0,
           "debt_10_2026_vnd": 8574768266.0,
-          "debt_latest_vnd": 9740000000.0,
+          "debt_latest_vnd": 7010000000.0,
           "debt_by_month": {
             "09/2026": {
               "current": 11508057117.0,
@@ -7695,18 +8050,18 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
               "total": 8574768266.0
             },
             "11/2026": {
-              "current": 8528292339.0,
-              "overdue": 1208865108.0,
+              "current": 5887886623.0,
+              "overdue": 1125503901.0,
               "bad": 0.0,
-              "total": 9737157447.0
+              "total": 7013390524.0
             }
           },
           "inventory_vnd": 26287425116.0,
           "hr_total": 95,
           "hr_official": 94,
           "hr_probation": 1,
-          "customers_kh": 1185,
-          "customers_may": 2792,
+          "customers_kh": 1183,
+          "customers_may": 2789,
           "products_vnd": 0.0,
           "expense_vnd": 2190033376.0
         }
@@ -7716,7 +8071,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
         "companyName": "VPS M",
         "periods": {
           "10/2026": {
-            "recorded_at": "2026-11-16 13:35:37",
+            "recorded_at": "2026-11-23 13:13:00",
             "ds_7pb_kh_trieu": 2360.0,
             "ds_7pb_th_trieu": 2147.6,
             "lg_7pb_kh_trieu": 727.0,
@@ -7754,7 +8109,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
           }
         },
         "latest_snapshot": {
-          "recorded_at": "2026-11-16 13:35:37",
+          "recorded_at": "2026-11-23 13:13:00",
           "ds_7pb_kh_trieu": 2360.0,
           "ds_7pb_th_trieu": 2147.6,
           "lg_7pb_kh_trieu": 727.0,
@@ -7796,7 +8151,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
         "companyName": "ITSS",
         "periods": {
           "10/2026": {
-            "recorded_at": "2026-11-16 13:35:37",
+            "recorded_at": "2026-11-23 13:13:00",
             "ds_7pb_kh_trieu": 705.0,
             "ds_7pb_th_trieu": 484.0,
             "lg_7pb_kh_trieu": 198.0,
@@ -7840,7 +8195,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
           }
         },
         "latest_snapshot": {
-          "recorded_at": "2026-11-16 13:35:37",
+          "recorded_at": "2026-11-23 13:13:00",
           "ds_7pb_kh_trieu": 705.0,
           "ds_7pb_th_trieu": 484.0,
           "lg_7pb_kh_trieu": 198.0,
@@ -7888,13 +8243,13 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
         "companyName": "Văn phòng VPS",
         "periods": {
           "10/2026": {
-            "recorded_at": "2026-11-16 13:35:37",
+            "recorded_at": "2026-11-23 13:13:00",
             "ds_7pb_kh_trieu": 5000.0,
             "ds_7pb_th_trieu": 5671.0,
             "lg_7pb_kh_trieu": 500.0,
             "lg_7pb_th_trieu": 504.0,
             "debt_10_2026_vnd": 589277208.0,
-            "debt_latest_vnd": 290000000.0,
+            "debt_latest_vnd": 180000000.0,
             "debt_by_month": {
               "08/2026": {
                 "current": 293925579.0,
@@ -7915,10 +8270,10 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
                 "total": 589277208.0
               },
               "11/2026": {
-                "current": 291854062.0,
+                "current": 182823315.0,
                 "overdue": 0.0,
                 "bad": 0.0,
-                "total": 291854062.0
+                "total": 182823315.0
               }
             },
             "inventory_vnd": 1186520404.0,
@@ -7932,13 +8287,13 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
           }
         },
         "latest_snapshot": {
-          "recorded_at": "2026-11-16 13:35:37",
+          "recorded_at": "2026-11-23 13:13:00",
           "ds_7pb_kh_trieu": 5000.0,
           "ds_7pb_th_trieu": 5671.0,
           "lg_7pb_kh_trieu": 500.0,
           "lg_7pb_th_trieu": 504.0,
           "debt_10_2026_vnd": 589277208.0,
-          "debt_latest_vnd": 290000000.0,
+          "debt_latest_vnd": 180000000.0,
           "debt_by_month": {
             "08/2026": {
               "current": 293925579.0,
@@ -7959,10 +8314,10 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
               "total": 589277208.0
             },
             "11/2026": {
-              "current": 291854062.0,
+              "current": 182823315.0,
               "overdue": 0.0,
               "bad": 0.0,
-              "total": 291854062.0
+              "total": 182823315.0
             }
           },
           "inventory_vnd": 1186520404.0,
@@ -7977,6 +8332,39 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
       }
     },
     "audit_log": [
+      {
+        "timestamp": "2026-11-23 13:13:00",
+        "company": "VPSM",
+        "companyName": "VPS Miền Trung",
+        "module": "2. 7 Phòng ban (DS & LG)",
+        "period": "10/2026",
+        "metric": "Chốt sổ chính thức Doanh số & Lãi gộp Tháng 10/2026",
+        "oldValue": "DS T10: 1.895,00 tr | LG: 221,00 tr",
+        "newValue": "DS KH: 2.360,00 tr | DS TH: 2.147,60 tr (91,0%) | LG KH: 727,00 tr | LG TH: 664,50 tr (91,4%)",
+        "status": "ĐÃ CHỐT SỔ THÁNG 10"
+      },
+      {
+        "timestamp": "2026-11-23 13:12:10",
+        "company": "VPSM",
+        "companyName": "VPS Miền Trung",
+        "module": "2. 7 Phòng ban (DS & LG)",
+        "period": "10/2026",
+        "metric": "Chốt sổ chính thức Doanh số & Lãi gộp Tháng 10/2026",
+        "oldValue": "DS T10: 1.895,00 tr | LG: 221,00 tr",
+        "newValue": "DS KH: 2.360,00 tr | DS TH: 2.147,60 tr (91,0%) | LG KH: 727,00 tr | LG TH: 664,50 tr (91,4%)",
+        "status": "ĐÃ CHỐT SỔ THÁNG 10"
+      },
+      {
+        "timestamp": "2026-11-23 13:12:10",
+        "company": "XemSon",
+        "companyName": "Xem Sơn",
+        "module": "4. Khách hàng & 6. Nhân sự",
+        "period": "10/2026",
+        "metric": "Biến động KH & Nhân sự",
+        "oldValue": "NS: 95 NV | KH: 1185",
+        "newValue": "NS: 95 NV | KH: 1183",
+        "status": "ĐỒNG BỘ KỲ 10/2026"
+      },
       {
         "timestamp": "2026-11-16 13:35:37",
         "company": "VPSM",
