@@ -160,19 +160,23 @@
 
 /* --- Topbar --- */
 .topbar {
-    height: 64px;
+    min-height: 64px;
+    height: auto;
     background-color: var(--clr-surface);
     border-bottom: 1px solid var(--clr-border);
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 0 1.5rem;
+    padding: 8px 1.5rem;
+    gap: 12px;
+    flex-wrap: wrap;
     flex-shrink: 0;
 }
 
 .topbar-left {
     display: flex;
     align-items: center;
+    min-width: 0;
 }
 
 .topbar-left h1 {
@@ -189,7 +193,22 @@
 .topbar-right {
     display: flex;
     align-items: center;
-    gap: 1rem;
+    flex-wrap: wrap;
+    gap: 8px;
+    min-width: 0;
+}
+
+.sidebar-backdrop {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.55);
+    backdrop-filter: blur(2px);
+    z-index: 1040;
+}
+
+.sidebar-backdrop.open {
+    display: block;
 }
 
 /* Time Filters */
@@ -360,45 +379,188 @@
    ========================================================================== */
 
 
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+.app-container {
+    width: 100%;
+    max-width: 100vw;
+    overflow-x: hidden;
+}
+
+.table-responsive,
+.data-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 1024px) {
+    .d-mobile {
+        display: inline-flex !important;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .sidebar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 1050;
+        height: 100dvh;
+        height: 100%;
+        transform: translateX(-100%);
+        transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        box-shadow: 4px 0 24px rgba(15, 23, 42, 0.35);
+        overflow-y: auto;
+    }
+
+    .sidebar.open {
+        transform: translateX(0);
+    }
+
+    .topbar {
+        padding: 8px 14px;
+    }
+
+    .topbar-left .menu-toggle {
+        margin-right: 0.75rem;
+    }
+}
+
 @media (max-width: 768px) {
     .topbar-center {
         display: none !important;
     }
-    .topbar-left {
-        flex-shrink: 0;
-    }
-    #page-title {
-        font-size: 1.1rem;
-    }
-    .company-filter select {
-        max-width: 120px;
+
+    .topbar {
+        min-height: 54px;
+        padding: 8px 12px;
+        gap: 8px;
     }
 
-    .d-mobile {
-        display: block;
+    .topbar-left {
+        flex: 1 1 auto;
+        min-width: 0;
     }
-    
-    .sidebar {
-        position: fixed;
-        z-index: 100;
-        height: 100dvh; /* fallback */ height: 100%;
-        transform: translateX(-100%);
+
+    #page-title {
+        font-size: 1rem;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
     }
-    
-    .sidebar.open {
-        transform: translateX(0);
+
+    .company-filter select,
+    #company-filter {
+        max-width: 140px;
+        font-size: 0.78rem;
+        padding: 4px 8px;
     }
-    
-    .topbar-left .menu-toggle {
-        margin-right: 1rem;
-    }
-    
+
     .topbar-right {
-        gap: 0.5rem;
+        width: 100%;
+        flex-wrap: wrap !important;
+        justify-content: flex-start;
+        gap: 6px !important;
     }
-    
+
+    .topbar-right > a,
+    .topbar-right > button,
+    #realtime-badge {
+        padding: 5px 8px !important;
+        font-size: 0.72rem !important;
+    }
+
     .time-filter {
-        display: none; /* Hide global filter on small mobile, move to a menu later */
+        display: inline-flex;
+        flex-wrap: nowrap;
+        padding: 2px;
+    }
+
+    .filter-btn {
+        padding: 0.3rem 0.55rem;
+        font-size: 0.75rem;
+    }
+
+    #notification-dropdown {
+        position: fixed !important;
+        top: 60px !important;
+        right: 12px !important;
+        left: 12px !important;
+        width: auto !important;
+        max-width: calc(100vw - 24px) !important;
+        z-index: 1200 !important;
+    }
+
+    .dashboard-views {
+        padding: 0.75rem !important;
+    }
+
+    .welcome-banner {
+        padding: 0.75rem 1rem;
+    }
+
+    .welcome-banner h2 {
+        font-size: 1.05rem;
+    }
+
+    .card-header {
+        padding: 0.75rem 1rem !important;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .card-body {
+        padding: 0.85rem !important;
+    }
+
+    .kpi-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.75rem;
+    }
+
+    .kpi-card {
+        padding: 0.9rem;
+    }
+
+    .kpi-value {
+        font-size: 1.2rem;
+    }
+
+    .data-table th,
+    .data-table td {
+        padding: 8px 10px;
+        font-size: 0.8rem;
+    }
+
+    canvas {
+        max-width: 100% !important;
+    }
+
+    .modal-content,
+    .modal-box,
+    [id$="-modal"] > div {
+        max-width: calc(100vw - 20px) !important;
+        max-height: 90dvh !important;
+        overflow-y: auto !important;
+    }
+
+    .login-box {
+        width: min(420px, calc(100vw - 24px)) !important;
+        padding: 1.5rem !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .kpi-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .topbar-left .menu-toggle {
+        margin-right: 0.5rem;
     }
 }
 

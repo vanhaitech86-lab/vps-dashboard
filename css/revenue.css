@@ -505,10 +505,36 @@
     .dept-toolbar-inner {
         flex-direction: column;
         align-items: flex-start;
+        gap: 10px;
     }
     .dept-controls-group {
         width: 100%;
         justify-content: flex-start;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+    .dept-view-toggle {
+        flex-wrap: wrap;
+        width: 100%;
+    }
+    .dept-month-nav-bar {
+        padding: 10px 12px !important;
+    }
+    .dept-nav-label {
+        min-width: 100% !important;
+        margin-bottom: 2px;
+    }
+    .dept-nav-pills {
+        width: 100%;
+        flex-wrap: nowrap !important;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        padding-bottom: 4px;
+    }
+    .dept-table-responsive {
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
     }
 }
 

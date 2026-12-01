@@ -94,15 +94,29 @@ document.addEventListener('DOMContentLoaded', () => {
                         this.showView(target);
                         window.scrollTo(0,0);
                         const sidebar = document.querySelector('.sidebar');
+                        const backdrop = document.getElementById('sidebar-backdrop');
                         if(sidebar) sidebar.classList.remove('open');
+                        if(backdrop) backdrop.classList.remove('open');
                     }
                 });
             });
 
-            // Mobile Menu Toggle
-            document.querySelector('.menu-toggle').addEventListener('click', () => {
-                document.querySelector('.sidebar').classList.toggle('open');
-            });
+            // Mobile Menu Toggle & Backdrop
+            const menuToggleBtn = document.querySelector('.menu-toggle');
+            const sidebarBackdrop = document.getElementById('sidebar-backdrop');
+            const toggleMobileMenu = (forceClose = false) => {
+                const sidebar = document.querySelector('.sidebar');
+                if (!sidebar) return;
+                const willOpen = forceClose ? false : !sidebar.classList.contains('open');
+                sidebar.classList.toggle('open', willOpen);
+                if (sidebarBackdrop) sidebarBackdrop.classList.toggle('open', willOpen);
+            };
+            if (menuToggleBtn) {
+                menuToggleBtn.addEventListener('click', () => toggleMobileMenu());
+            }
+            if (sidebarBackdrop) {
+                sidebarBackdrop.addEventListener('click', () => toggleMobileMenu(true));
+            }
 
             // Nút đồng bộ thủ công Google Sheets
             const btnSync = document.getElementById('btn-sync-sheets');
