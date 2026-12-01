@@ -5299,7 +5299,8 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
       },
       "11/2026-W3": {
         "Viet": true,
-        "XemSon": true
+        "XemSon": true,
+        "VPVPS": true
       }
     },
     "current": {
@@ -5308,7 +5309,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
       "XemSon": "11/2026-W4",
       "VPSM": "11/2026-W4",
       "ITSS": "11/2026-W3",
-      "VPVPS": "11/2026-W3"
+      "VPVPS": "11/2026-W4"
     },
     "snapshots": {
       "10/2026": {
@@ -8255,20 +8256,36 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
             "plan_year_ds": 600.0,
             "plan_year_lg": 108.0
           }
+        ],
+        "VPVPS": [
+          {
+            "deptId": "khac",
+            "comp": "VPVPS",
+            "name": "VP VPS - Hoạt động KD",
+            "note": "Bán nội bộ, xuất khẩu, thương mại",
+            "ytd_ds": 52507.0,
+            "ytd_lg": 4190.0,
+            "m8_ds": 8240.0,
+            "m8_lg": 373.0,
+            "plan_m_ds": 5000.0,
+            "plan_m_lg": 500.0,
+            "plan_year_ds": 100000.0,
+            "plan_year_lg": 5000.0
+          }
         ]
       }
     }
   },
   "historical_vault": {
     "created_at": "2026-11-09 08:16:15",
-    "last_updated": "2026-12-01 13:03:07",
+    "last_updated": "2026-12-01 13:07:25",
     "units": {
       "THH": {
         "company": "THH",
         "companyName": "Tân Hồng Hà",
         "periods": {
           "10/2026": {
-            "recorded_at": "2026-12-01 13:03:07",
+            "recorded_at": "2026-12-01 13:07:25",
             "ds_7pb_kh_trieu": 48983.0,
             "ds_7pb_th_trieu": 20849.1,
             "lg_7pb_kh_trieu": 6402.3,
@@ -8312,7 +8329,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
           }
         },
         "latest_snapshot": {
-          "recorded_at": "2026-12-01 13:03:07",
+          "recorded_at": "2026-12-01 13:07:25",
           "ds_7pb_kh_trieu": 48983.0,
           "ds_7pb_th_trieu": 20849.1,
           "lg_7pb_kh_trieu": 6402.3,
@@ -8360,7 +8377,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
         "companyName": "Việt",
         "periods": {
           "10/2026": {
-            "recorded_at": "2026-12-01 13:03:07",
+            "recorded_at": "2026-12-01 13:07:25",
             "ds_7pb_kh_trieu": 9808.0,
             "ds_7pb_th_trieu": 6433.6,
             "lg_7pb_kh_trieu": 2206.8,
@@ -8404,7 +8421,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
           }
         },
         "latest_snapshot": {
-          "recorded_at": "2026-12-01 13:03:07",
+          "recorded_at": "2026-12-01 13:07:25",
           "ds_7pb_kh_trieu": 9808.0,
           "ds_7pb_th_trieu": 6433.6,
           "lg_7pb_kh_trieu": 2206.8,
@@ -8452,7 +8469,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
         "companyName": "Xem Sơn",
         "periods": {
           "10/2026": {
-            "recorded_at": "2026-12-01 13:03:07",
+            "recorded_at": "2026-12-01 13:07:25",
             "ds_7pb_kh_trieu": 14700.0,
             "ds_7pb_th_trieu": 12130.0,
             "lg_7pb_kh_trieu": 3588.0,
@@ -8490,7 +8507,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
           }
         },
         "latest_snapshot": {
-          "recorded_at": "2026-12-01 13:03:07",
+          "recorded_at": "2026-12-01 13:07:25",
           "ds_7pb_kh_trieu": 14700.0,
           "ds_7pb_th_trieu": 12130.0,
           "lg_7pb_kh_trieu": 3588.0,
@@ -8532,7 +8549,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
         "companyName": "VPS M",
         "periods": {
           "10/2026": {
-            "recorded_at": "2026-12-01 13:03:07",
+            "recorded_at": "2026-12-01 13:07:25",
             "ds_7pb_kh_trieu": 2360.0,
             "ds_7pb_th_trieu": 2147.6,
             "lg_7pb_kh_trieu": 727.0,
@@ -8570,7 +8587,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
           }
         },
         "latest_snapshot": {
-          "recorded_at": "2026-12-01 13:03:07",
+          "recorded_at": "2026-12-01 13:07:25",
           "ds_7pb_kh_trieu": 2360.0,
           "ds_7pb_th_trieu": 2147.6,
           "lg_7pb_kh_trieu": 727.0,
@@ -8612,7 +8629,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
         "companyName": "ITSS",
         "periods": {
           "10/2026": {
-            "recorded_at": "2026-12-01 13:03:07",
+            "recorded_at": "2026-12-01 13:07:25",
             "ds_7pb_kh_trieu": 705.0,
             "ds_7pb_th_trieu": 484.0,
             "lg_7pb_kh_trieu": 198.0,
@@ -8656,7 +8673,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
           }
         },
         "latest_snapshot": {
-          "recorded_at": "2026-12-01 13:03:07",
+          "recorded_at": "2026-12-01 13:07:25",
           "ds_7pb_kh_trieu": 705.0,
           "ds_7pb_th_trieu": 484.0,
           "lg_7pb_kh_trieu": 198.0,
@@ -8704,7 +8721,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
         "companyName": "Văn phòng VPS",
         "periods": {
           "10/2026": {
-            "recorded_at": "2026-12-01 13:03:07",
+            "recorded_at": "2026-12-01 13:07:25",
             "ds_7pb_kh_trieu": 5000.0,
             "ds_7pb_th_trieu": 5671.0,
             "lg_7pb_kh_trieu": 500.0,
@@ -8748,7 +8765,7 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
           }
         },
         "latest_snapshot": {
-          "recorded_at": "2026-12-01 13:03:07",
+          "recorded_at": "2026-12-01 13:07:25",
           "ds_7pb_kh_trieu": 5000.0,
           "ds_7pb_th_trieu": 5671.0,
           "lg_7pb_kh_trieu": 500.0,
@@ -8793,6 +8810,17 @@ window.LIVE_GOOGLE_SHEETS_DATA = {
       }
     },
     "audit_log": [
+      {
+        "timestamp": "2026-12-01 13:07:25",
+        "company": "VPSM",
+        "companyName": "VPS Miền Trung",
+        "module": "2. 7 Phòng ban (DS & LG)",
+        "period": "10/2026",
+        "metric": "Chốt sổ chính thức Doanh số & Lãi gộp Tháng 10/2026",
+        "oldValue": "DS T10: 1.895,00 tr | LG: 221,00 tr",
+        "newValue": "DS KH: 2.360,00 tr | DS TH: 2.147,60 tr (91,0%) | LG KH: 727,00 tr | LG TH: 664,50 tr (91,4%)",
+        "status": "ĐÃ CHỐT SỔ THÁNG 10"
+      },
       {
         "timestamp": "2026-12-01 13:03:07",
         "company": "VPSM",
