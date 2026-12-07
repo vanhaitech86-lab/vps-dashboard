@@ -9,6 +9,14 @@
       "gid": ""
     },
     {
+      "name": "Trang tính2",
+      "gid": ""
+    },
+    {
+      "name": "Trang tính3",
+      "gid": ""
+    },
+    {
       "name": "Công nợ",
       "gid": ""
     },
@@ -87,11 +95,11 @@
       "gid": ""
     },
     {
-      "name": "Chi Phí",
+      "name": "ISO",
       "gid": ""
     },
     {
-      "name": "ISO",
+      "name": "Chi Phí",
       "gid": ""
     },
     {
@@ -179,6 +187,10 @@
       "gid": ""
     },
     {
+      "name": "Sản Phẩm",
+      "gid": ""
+    },
+    {
       "name": "Công nợ",
       "gid": ""
     },
@@ -192,10 +204,6 @@
     },
     {
       "name": "Nhân sự",
-      "gid": ""
-    },
-    {
-      "name": "Sản Phẩm",
       "gid": ""
     },
     {
@@ -315,11 +323,11 @@
       "gid": ""
     },
     {
-      "name": "Chi Phí",
+      "name": "ISO",
       "gid": ""
     },
     {
-      "name": "ISO",
+      "name": "Chi Phí",
       "gid": ""
     },
     {
