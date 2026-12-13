@@ -1,36 +1,91 @@
 /**
  * Admin Settings Module
- * Handles User Management (XSS-safe DOM rendering & hashed password updates)
+ * Handles User Management (XSS-safe DOM rendering, centered modal popup & hashed password updates)
  */
 
 window.AdminModule = {
+    _eventsBound: false,
+
     init() {
         this.bindEvents();
         this.renderUsersTable();
     },
 
+    openModal() {
+        const container = document.getElementById('admin-user-form-container');
+        if (container) {
+            container.classList.remove('hidden');
+            container.style.display = 'flex';
+        }
+    },
+
+    closeModal() {
+        const container = document.getElementById('admin-user-form-container');
+        if (container) {
+            container.classList.add('hidden');
+            container.style.display = 'none';
+        }
+    },
+
     bindEvents() {
-        document.getElementById('btn-add-user').addEventListener('click', () => {
-            this.resetForm();
-            document.getElementById('admin-form-title').textContent = 'Thêm Tài Khoản';
-            document.getElementById('admin-form-id').readOnly = false;
-            document.getElementById('admin-form-password').required = true;
-            document.getElementById('admin-form-password').placeholder = 'Tối thiểu 6 ký tự';
-            document.getElementById('admin-user-form-container').classList.remove('hidden');
-        });
+        if (this._eventsBound) return;
+        this._eventsBound = true;
 
-        document.getElementById('btn-cancel-user').addEventListener('click', () => {
-            document.getElementById('admin-user-form-container').classList.add('hidden');
-        });
+        const container = document.getElementById('admin-user-form-container');
+        if (container && container.classList.contains('hidden')) {
+            container.style.display = 'none';
+        }
 
-        document.getElementById('admin-user-form').addEventListener('submit', (e) => {
-            e.preventDefault();
-            this.saveUser();
-        });
+        const btnAdd = document.getElementById('btn-add-user');
+        if (btnAdd) {
+            btnAdd.addEventListener('click', () => {
+                this.resetForm();
+                document.getElementById('admin-form-title').textContent = 'Thêm Tài Khoản Mới';
+                document.getElementById('admin-form-id').readOnly = false;
+                const passIn = document.getElementById('admin-form-password');
+                passIn.type = 'password';
+                passIn.required = true;
+                passIn.placeholder = 'Tối thiểu 6 ký tự';
+                const toggleBtn = document.getElementById('btn-toggle-admin-pass');
+                if (toggleBtn) toggleBtn.textContent = 'Hiện';
+                this.openModal();
+                document.getElementById('admin-form-id').focus();
+            });
+        }
+
+        const btnCancel = document.getElementById('btn-cancel-user');
+        if (btnCancel) btnCancel.addEventListener('click', () => this.closeModal());
+
+        const btnClose = document.getElementById('btn-close-admin-modal');
+        if (btnClose) btnClose.addEventListener('click', () => this.closeModal());
+
+        if (container) {
+            container.addEventListener('click', (e) => {
+                if (e.target === container) this.closeModal();
+            });
+        }
+
+        const btnTogglePass = document.getElementById('btn-toggle-admin-pass');
+        if (btnTogglePass) {
+            btnTogglePass.addEventListener('click', () => {
+                const passIn = document.getElementById('admin-form-password');
+                if (!passIn) return;
+                const show = passIn.type === 'password';
+                passIn.type = show ? 'text' : 'password';
+                btnTogglePass.textContent = show ? 'Ẩn' : 'Hiện';
+            });
+        }
+
+        const form = document.getElementById('admin-user-form');
+        if (form) {
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                this.saveUser();
+            });
+        }
 
         const tbody = document.getElementById('admin-users-table-body');
-        if (tbody && !tbody.dataset.boundDelegation) {
-            tbody.dataset.boundDelegation = '1';
+        if (tbody) {
             tbody.addEventListener('click', (e) => {
                 const editBtn = e.target.closest('.btn-admin-edit');
                 if (editBtn) {
@@ -86,14 +141,19 @@ window.AdminModule = {
         const user = users[id];
         if (!user) return;
 
-        document.getElementById('admin-form-title').textContent = 'Sửa Tài Khoản';
+        document.getElementById('admin-form-title').textContent = `Sửa Tài Khoản & Đổi Mật Khẩu (${id})`;
         document.getElementById('admin-form-id').value = id;
         document.getElementById('admin-form-id').readOnly = true;
-        // Never pre-fill password in DOM
+
         const passInput = document.getElementById('admin-form-password');
         passInput.value = '';
+        passInput.type = 'password';
         passInput.required = false;
-        passInput.placeholder = 'Để trống nếu giữ nguyên mật khẩu cũ';
+        passInput.placeholder = 'Nhập mật khẩu mới (để trống nếu giữ cũ)';
+
+        const toggleBtn = document.getElementById('btn-toggle-admin-pass');
+        if (toggleBtn) toggleBtn.textContent = 'Hiện';
+
         document.getElementById('admin-form-name').value = user.name;
 
         let roleVal = 'DIRECTOR';
@@ -101,7 +161,8 @@ window.AdminModule = {
         document.getElementById('admin-form-role').value = roleVal;
 
         document.getElementById('admin-form-company').value = user.company;
-        document.getElementById('admin-user-form-container').classList.remove('hidden');
+        this.openModal();
+        passInput.focus();
     },
 
     saveUser() {
@@ -135,9 +196,11 @@ window.AdminModule = {
         }
 
         window.AuthService.saveUser(id, userData);
-        alert('Đã lưu tài khoản thành công!');
+        alert(password
+            ? `Đã lưu tài khoản ${id} và cập nhật mật khẩu mới thành công!`
+            : `Đã lưu thông tin tài khoản ${id} thành công!`);
 
-        document.getElementById('admin-user-form-container').classList.add('hidden');
+        this.closeModal();
         this.renderUsersTable();
     },
 

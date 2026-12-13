@@ -4699,7 +4699,7 @@
                     <div class="card">
                         <div class="card-header"
                             style="display: flex; justify-content: space-between; align-items: center;">
-                            <h3>Quản lý Tài khoản (Hệ thống giả lập)</h3>
+                            <h3>Quản lý Tài khoản & Đổi Mật Khẩu</h3>
                             <button id="btn-add-user" class="btn btn-primary btn-sm"><i data-lucide="plus"
                                     style="width:16px;height:16px;margin-right:4px;"></i> Thêm tài khoản</button>
                         </div>
@@ -4724,52 +4724,63 @@
                         </div>
                     </div>
 
-                    <!-- Add/Edit User Modal (Simple inline form for now) -->
-                    <div id="admin-user-form-container" class="card mt-20 hidden"
-                        style="border: 2px solid var(--clr-primary);">
-                        <div class="card-header">
-                            <h3 id="admin-form-title">Thêm / Sửa Tài Khoản</h3>
-                        </div>
-                        <div class="card-body">
-                            <form id="admin-user-form">
-                                <div class="grid-layout cols-2" style="gap: 15px; margin-bottom: 15px;">
-                                    <div class="form-group">
-                                        <label>Tên đăng nhập (ID)</label>
-                                        <input type="text" id="admin-form-id" class="form-control" required>
+                    <!-- Add/Edit User Centered Modal -->
+                    <div id="admin-user-form-container" class="hidden"
+                        style="position: fixed; inset: 0; background: rgba(15, 23, 42, 0.6); backdrop-filter: blur(2px); z-index: 2000; display: none; align-items: center; justify-content: center; padding: 16px;">
+                        <div class="card"
+                            style="width: min(560px, 100%); max-height: 90dvh; overflow-y: auto; border: 2px solid var(--clr-primary); box-shadow: 0 24px 48px rgba(15, 23, 42, 0.35); margin: 0;">
+                            <div class="card-header" style="display: flex; justify-content: space-between; align-items: center;">
+                                <h3 id="admin-form-title" style="margin: 0;">Thêm / Sửa Tài Khoản</h3>
+                                <button type="button" id="btn-close-admin-modal"
+                                    style="background: none; border: none; font-size: 1.4rem; line-height: 1; cursor: pointer; color: #64748b; padding: 2px 6px;">&times;</button>
+                            </div>
+                            <div class="card-body">
+                                <form id="admin-user-form">
+                                    <div class="grid-layout cols-2" style="gap: 15px; margin-bottom: 15px;">
+                                        <div class="form-group">
+                                            <label>Tên đăng nhập (ID)</label>
+                                            <input type="text" id="admin-form-id" class="form-control" required>
+                                        </div>
+                                        <div class="form-group">
+                                            <label>Mật khẩu mới</label>
+                                            <div style="display: flex; gap: 6px; align-items: center;">
+                                                <input type="password" id="admin-form-password" class="form-control"
+                                                    placeholder="Tối thiểu 6 ký tự" autocomplete="new-password" style="flex: 1;">
+                                                <button type="button" id="btn-toggle-admin-pass"
+                                                    class="btn btn-secondary btn-sm"
+                                                    style="white-space: nowrap; padding: 6px 10px;">Hiện</button>
+                                            </div>
+                                        </div>
+                                        <div class="form-group">
+                                            <label>Tên hiển thị</label>
+                                            <input type="text" id="admin-form-name" class="form-control" required>
+                                        </div>
+                                        <div class="form-group">
+                                            <label>Cấp độ phân quyền</label>
+                                            <select id="admin-form-role" class="form-control" required>
+                                                <option value="CEO">Chủ tịch / CEO (Toàn quyền)</option>
+                                                <option value="DIRECTOR">Giám đốc (Chỉ định công ty)</option>
+                                            </select>
+                                        </div>
+                                        <div class="form-group">
+                                            <label>Công ty phụ trách</label>
+                                            <select id="admin-form-company" class="form-control" required>
+                                                <option value="all">Tất cả (all)</option>
+                                                <option value="Tân Hồng Hà">Tân Hồng Hà</option>
+                                                <option value="Việt">Việt</option>
+                                                <option value="Xem Sơn">Xem Sơn</option>
+                                                <option value="VPS M">VPS M</option>
+                                                <option value="ITSS">ITSS</option>
+                                                <option value="Văn phòng VPS">Văn phòng VPS</option>
+                                            </select>
+                                        </div>
                                     </div>
-                                    <div class="form-group">
-                                        <label>Mật khẩu</label>
-                                        <input type="text" id="admin-form-password" class="form-control" required>
+                                    <div style="display: flex; gap: 10px; justify-content: flex-end;">
+                                        <button type="button" id="btn-cancel-user" class="btn btn-secondary">Hủy</button>
+                                        <button type="submit" class="btn btn-primary">Lưu thay đổi</button>
                                     </div>
-                                    <div class="form-group">
-                                        <label>Tên hiển thị</label>
-                                        <input type="text" id="admin-form-name" class="form-control" required>
-                                    </div>
-                                    <div class="form-group">
-                                        <label>Cấp độ phân quyền</label>
-                                        <select id="admin-form-role" class="form-control" required>
-                                            <option value="CEO">Chủ tịch / CEO (Toàn quyền)</option>
-                                            <option value="DIRECTOR">Giám đốc (Chỉ định công ty)</option>
-                                        </select>
-                                    </div>
-                                    <div class="form-group">
-                                        <label>Công ty phụ trách</label>
-                                        <select id="admin-form-company" class="form-control" required>
-                                            <option value="all">Tất cả (all)</option>
-                                            <option value="Tân Hồng Hà">Tân Hồng Hà</option>
-                                            <option value="Việt">Việt</option>
-                                            <option value="Xem Sơn">Xem Sơn</option>
-                                            <option value="VPS M">VPS M</option>
-                                            <option value="ITSS">ITSS</option>
-                                            <option value="Văn phòng VPS">Văn phòng VPS</option>
-                                        </select>
-                                    </div>
-                                </div>
-                                <div style="display: flex; gap: 10px;">
-                                    <button type="submit" class="btn btn-primary">Lưu tài khoản</button>
-                                    <button type="button" id="btn-cancel-user" class="btn btn-secondary">Hủy</button>
-                                </div>
-                            </form>
+                                </form>
+                            </div>
                         </div>
                     </div>
                 </section>
@@ -5356,7 +5367,7 @@
     <script src="js/inventory.js?v=1794370000"></script>
     <script src="js/debt.js?v=1794370000"></script>
     <script src="js/hr.js?v=1791261000"></script>
-    <script src="js/admin.js?v=1796637000"></script>
+    <script src="js/admin.js?v=1797143000"></script>
     <script src="js/culture.js?v=1789950000"></script>
     <script src="js/iso.js?v=1788780000"></script>
     <script src="js/training.js?v=1789940000"></script>
