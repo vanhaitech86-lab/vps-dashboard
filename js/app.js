@@ -29,10 +29,22 @@ document.addEventListener('DOMContentLoaded', () => {
                 const user = userIn ? userIn.value : '';
                 const pass = passIn ? passIn.value : '';
                 try {
+                    const rem = window.AuthService?.getLockoutRemaining ? window.AuthService.getLockoutRemaining() : 0;
+                    if (rem > 0) {
+                        alert(`Bạn đã nhập sai quá nhiều lần. Vui lòng thử lại sau ${rem} giây.`);
+                        return false;
+                    }
                     if (window.AuthService && window.AuthService.login(user, pass)) {
+                        if (passIn) passIn.value = '';
                         this.showApp();
                     } else {
-                        alert('Đăng nhập thất bại. Kiểm tra lại thông tin.');
+                        if (passIn) passIn.value = '';
+                        const lockRem = window.AuthService?.getLockoutRemaining ? window.AuthService.getLockoutRemaining() : 0;
+                        if (lockRem > 0) {
+                            alert(`Tài khoản tạm khóa ${lockRem} giây do nhập sai mật khẩu nhiều lần.`);
+                        } else {
+                            alert('Đăng nhập thất bại. Kiểm tra lại tên đăng nhập và mật khẩu.');
+                        }
                     }
                 } catch(error) {
                     alert('Lỗi khởi tạo: ' + error.message);
@@ -40,19 +52,16 @@ document.addEventListener('DOMContentLoaded', () => {
                 return false;
             };
 
-            window.quickFillLogin = (u, p) => {
+            window.selectAccountUsername = (u) => {
                 const userIn = document.getElementById('username');
                 const passIn = document.getElementById('password');
-                if (userIn && passIn) {
-                    userIn.value = u;
-                    passIn.value = p;
-                }
-                if (window.AuthService && window.AuthService.login(u, p)) {
-                    this.showApp();
-                } else {
-                    document.getElementById('login-form')?.dispatchEvent(new Event('submit', { cancelable: true }));
+                if (userIn) userIn.value = u || '';
+                if (passIn) {
+                    passIn.value = '';
+                    passIn.focus();
                 }
             };
+            window.quickFillLogin = window.selectAccountUsername;
 
             // Login Form (Đăng nhập tức thì 0ms, không chờ mạng)
             const loginForm = document.getElementById('login-form');

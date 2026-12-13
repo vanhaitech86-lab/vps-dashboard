@@ -1,0 +1,13 @@
+# Mẫu cấu hình Cloudflare Tunnel (cloudflared) chạy trên máy chủ công ty
+# Đổi <TUNNEL_UUID>, <CREDENTIALS_PATH> và <DOMAIN_CONG_TY> theo tên miền thật của công ty bạn.
+
+tunnel: <TUNNEL_UUID>
+credentials-file: C:\cloudflared\<TUNNEL_UUID>.json
+
+ingress:
+  - hostname: dashboard.<DOMAIN_CONG_TY>
+    service: http://127.0.0.1:3000
+    originRequest:
+      noTLSVerify: false
+      connectTimeout: 10s
+  - service: http_status:404

@@ -3,6 +3,8 @@
 
 <head>
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://unpkg.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://docs.google.com https://*.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self';">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>VPS Group Dashboard</title>
@@ -111,7 +113,7 @@
         <div class="login-container"
             style="max-width: 480px; width: 92%; padding: 2.2rem 2rem; border-radius: 16px; box-shadow: 0 20px 40px rgba(0,0,0,0.25);">
             <div class="login-header" style="margin-bottom: 1.5rem; text-align: center;">
-                <h2 ondblclick="quickFillLogin('ADMIN', 'Admin123a@')" title="TẬP ĐOÀN VPS"
+                <h2 ondblclick="selectAccountUsername('ADMIN')" title="TẬP ĐOÀN VPS"
                     style="font-size: 1.65rem; font-weight: 800; color: #1e3a8a; letter-spacing: -0.5px; margin-bottom: 4px; user-select: none; cursor: default;">
                     TẬP ĐOÀN VPS</h2>
                 <p style="font-size: 0.9rem; color: #64748b; font-weight: 600;">Hệ Thống Báo Cáo & Phân Quyền Đơn Vị</p>
@@ -134,19 +136,19 @@
                     Nhập Hệ Thống</button>
             </form>
 
-            <!-- Quick Account Selectors for Demo & Ease of Access -->
+            <!-- Quick Account Username Selectors (Password required) -->
             <div style="margin-top: 20px; padding-top: 16px; border-top: 1px dashed #cbd5e1;">
                 <div
                     style="font-size: 0.8rem; font-weight: 800; color: #1e40af; text-transform: uppercase; margin-bottom: 8px; display: flex; align-items: center; justify-content: space-between;">
                     <span>👑 Ban Lãnh Đạo Tập Đoàn</span>
                 </div>
                 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 14px;">
-                    <button type="button" onclick="quickFillLogin('ADMIN', 'Admin123a@')"
+                    <button type="button" onclick="selectAccountUsername('ADMIN')"
                         style="padding: 9px 12px; font-size: 0.82rem; font-weight: 700; color: #991b1b; background: #fef2f2; border: 1.5px solid #f87171; border-radius: 6px; cursor: pointer; text-align: left; display: flex; align-items: center; justify-content: space-between;">
                         <span style="font-weight: 800;">🛡️ ADMIN</span>
                         <span style="font-size: 0.72rem; color: #b91c1c; font-weight: 600;">Quản Trị Viên</span>
                     </button>
-                    <button type="button" onclick="quickFillLogin('CEO', '123a@')"
+                    <button type="button" onclick="selectAccountUsername('CEO')"
                         style="padding: 9px 12px; font-size: 0.82rem; font-weight: 700; color: #1e40af; background: #eff6ff; border: 1.5px solid #60a5fa; border-radius: 6px; cursor: pointer; text-align: left; display: flex; align-items: center; justify-content: space-between;">
                         <span style="font-weight: 800;">👑 CEO</span>
                         <span style="font-size: 0.72rem; color: #2563eb; font-weight: 600;">Tổng Giám Đốc</span>
@@ -155,30 +157,30 @@
 
                 <div
                     style="font-size: 0.8rem; font-weight: 800; color: #065f46; text-transform: uppercase; margin-bottom: 8px;">
-                    <span>🔒 Phân Quyền Đơn Vị (Chỉ Xem Đơn Vị Mình)</span>
+                    <span>🔒 Phân Quyền Đơn Vị (Chọn mã & nhập mật khẩu)</span>
                 </div>
                 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px;">
-                    <button type="button" onclick="quickFillLogin('XESCO', '123a@')"
+                    <button type="button" onclick="selectAccountUsername('XESCO')"
                         style="padding: 7px 8px; font-size: 0.78rem; font-weight: 700; color: #047857; background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 6px; cursor: pointer; text-align: left;">
                         🏢 <strong>XESCO</strong> (Xem Sơn)
                     </button>
-                    <button type="button" onclick="quickFillLogin('THH', '123a@')"
+                    <button type="button" onclick="selectAccountUsername('THH')"
                         style="padding: 7px 8px; font-size: 0.78rem; font-weight: 700; color: #047857; background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 6px; cursor: pointer; text-align: left;">
                         🏢 <strong>THH</strong> (Tân Hồng Hà)
                     </button>
-                    <button type="button" onclick="quickFillLogin('VIET', '123a@')"
+                    <button type="button" onclick="selectAccountUsername('VIET')"
                         style="padding: 7px 8px; font-size: 0.78rem; font-weight: 700; color: #047857; background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 6px; cursor: pointer; text-align: left;">
                         🏢 <strong>VIET</strong> (Công ty Việt)
                     </button>
-                    <button type="button" onclick="quickFillLogin('VPSM', '123a@')"
+                    <button type="button" onclick="selectAccountUsername('VPSM')"
                         style="padding: 7px 8px; font-size: 0.78rem; font-weight: 700; color: #047857; background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 6px; cursor: pointer; text-align: left;">
                         🏢 <strong>VPSM</strong> (VPS M.Trung)
                     </button>
-                    <button type="button" onclick="quickFillLogin('ITSS', '123a@')"
+                    <button type="button" onclick="selectAccountUsername('ITSS')"
                         style="padding: 7px 8px; font-size: 0.78rem; font-weight: 700; color: #047857; background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 6px; cursor: pointer; text-align: left;">
                         🏢 <strong>ITSS</strong> (Công ty ITSS)
                     </button>
-                    <button type="button" onclick="quickFillLogin('VPVPS', '123a@')"
+                    <button type="button" onclick="selectAccountUsername('VPVPS')"
                         style="padding: 7px 8px; font-size: 0.78rem; font-weight: 700; color: #047857; background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 6px; cursor: pointer; text-align: left;">
                         🏢 <strong>VPVPS</strong> (Văn phòng VPS)
                     </button>
@@ -5338,7 +5340,7 @@
     <script src="js/google_sheets_live_data.js?v=1794370000"></script>
     <script src="js/data.js?v=1794370000"></script>
     <script src="js/google_sheets.js?v=1794370000"></script>
-    <script src="js/auth.js?v=1788780000"></script>
+    <script src="js/auth.js?v=1796637000"></script>
     <script src="js/filters.js?v=1788780000"></script>
     <script src="js/charts.js?v=1788780000"></script>
     <script src="js/overview.js?v=1794290000"></script>
@@ -5354,7 +5356,7 @@
     <script src="js/inventory.js?v=1794370000"></script>
     <script src="js/debt.js?v=1794370000"></script>
     <script src="js/hr.js?v=1791261000"></script>
-    <script src="js/admin.js?v=1788780000"></script>
+    <script src="js/admin.js?v=1796637000"></script>
     <script src="js/culture.js?v=1789950000"></script>
     <script src="js/iso.js?v=1788780000"></script>
     <script src="js/training.js?v=1789940000"></script>
@@ -5364,7 +5366,7 @@
     <script src="js/cashflow.js?v=1789600000"></script>
     <script src="js/notifications.js?v=1789960000"></script>
     <script src="js/assets.js?v=1789970000"></script>
-    <script src="js/app.js?v=1789720000"></script>
+    <script src="js/app.js?v=1796637000"></script>
     <script src="js/slice_matrix.js?v=1791264000"></script>
     <script src="js/reconciliation.js?v=1791262000"></script>
 
