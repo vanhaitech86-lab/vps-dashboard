@@ -15,6 +15,11 @@ export default defineConfig({
     },
     env: {
       ASSETS: bindings.assets(),
+      DB: bindings.d1({
+        id: "a5a49629-e039-4e03-87ac-774e1c77a3b4",
+        name: "vps-dashboard-db",
+      }),
+      SESSION_SECRET: bindings.secret(),
     },
   },
 });

@@ -4,7 +4,7 @@
 
 document.addEventListener('DOMContentLoaded', () => {
     const App = {
-        init() {
+        async init() {
             this.bindEvents();
             window.addEventListener('orientationchange', () => {
                 setTimeout(() => {
@@ -12,8 +12,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 }, 300);
             });
             
-            // Check session
-            if (window.AuthService.checkSession()) {
+            // Check server-side HttpOnly session cookie against Cloudflare D1
+            if (await window.AuthService.checkSession()) {
                 this.showApp();
             } else {
                 this.showLogin();
@@ -22,32 +22,33 @@ document.addEventListener('DOMContentLoaded', () => {
 
         bindEvents() {
             window.App = this;
-            window.handleManualLogin = (e) => {
+            window.handleManualLogin = async (e) => {
                 if (e && e.preventDefault) e.preventDefault();
                 const userIn = document.getElementById('username');
                 const passIn = document.getElementById('password');
+                const submitBtn = document.querySelector('#login-form button[type="submit"]');
                 const user = userIn ? userIn.value : '';
                 const pass = passIn ? passIn.value : '';
                 try {
-                    const rem = window.AuthService?.getLockoutRemaining ? window.AuthService.getLockoutRemaining() : 0;
-                    if (rem > 0) {
-                        alert(`Bạn đã nhập sai quá nhiều lần. Vui lòng thử lại sau ${rem} giây.`);
-                        return false;
+                    if (submitBtn) {
+                        submitBtn.disabled = true;
+                        submitBtn.textContent = 'Đang xác thực...';
                     }
-                    if (window.AuthService && window.AuthService.login(user, pass)) {
+                    const res = await window.AuthService.login(user, pass);
+                    if (res && res.ok) {
                         if (passIn) passIn.value = '';
                         this.showApp();
                     } else {
                         if (passIn) passIn.value = '';
-                        const lockRem = window.AuthService?.getLockoutRemaining ? window.AuthService.getLockoutRemaining() : 0;
-                        if (lockRem > 0) {
-                            alert(`Tài khoản tạm khóa ${lockRem} giây do nhập sai mật khẩu nhiều lần.`);
-                        } else {
-                            alert('Đăng nhập thất bại. Kiểm tra lại tên đăng nhập và mật khẩu.');
-                        }
+                        alert((res && res.error) || 'Đăng nhập thất bại. Kiểm tra lại tên đăng nhập và mật khẩu.');
                     }
                 } catch(error) {
                     alert('Lỗi khởi tạo: ' + error.message);
+                } finally {
+                    if (submitBtn) {
+                        submitBtn.disabled = false;
+                        submitBtn.textContent = 'Đăng Nhập Hệ Thống';
+                    }
                 }
                 return false;
             };
@@ -63,7 +64,7 @@ document.addEventListener('DOMContentLoaded', () => {
             };
             window.quickFillLogin = window.selectAccountUsername;
 
-            // Login Form (Đăng nhập tức thì 0ms, không chờ mạng)
+            // Login Form (Xác thực trực tiếp trên Cloudflare Worker + D1)
             const loginForm = document.getElementById('login-form');
             if (loginForm) {
                 loginForm.addEventListener('submit', (e) => {
@@ -73,8 +74,8 @@ document.addEventListener('DOMContentLoaded', () => {
             }
 
             // Logout
-            document.getElementById('btn-logout').addEventListener('click', () => {
-                window.AuthService.logout();
+            document.getElementById('btn-logout').addEventListener('click', async () => {
+                await window.AuthService.logout();
                 this.showLogin();
             });
 

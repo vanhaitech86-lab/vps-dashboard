@@ -248,9 +248,14 @@
                         <span id="current-user-role" class="badge">CEO</span>
                     </div>
                 </div>
-                <button id="btn-logout" class="btn btn-icon" title="Đăng xuất">
-                    <i data-lucide="log-out"></i>
-                </button>
+                <div style="display: flex; align-items: center; gap: 4px;">
+                    <button id="btn-self-change-pass" class="btn btn-icon" title="Đổi mật khẩu của tôi">
+                        <i data-lucide="key-round"></i>
+                    </button>
+                    <button id="btn-logout" class="btn btn-icon" title="Đăng xuất">
+                        <i data-lucide="log-out"></i>
+                    </button>
+                </div>
             </div>
         </aside>
         <div id="sidebar-backdrop" class="sidebar-backdrop"></div>
@@ -4698,12 +4703,36 @@
                 <section id="view-admin" class="view hidden">
                     <div class="card">
                         <div class="card-header"
-                            style="display: flex; justify-content: space-between; align-items: center;">
-                            <h3>Quản lý Tài khoản & Đổi Mật Khẩu</h3>
-                            <button id="btn-add-user" class="btn btn-primary btn-sm"><i data-lucide="plus"
-                                    style="width:16px;height:16px;margin-right:4px;"></i> Thêm tài khoản</button>
+                            style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+                            <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+                                <h3 style="margin: 0;">Quản lý Tài khoản & Đổi Mật Khẩu (Cloudflare D1)</h3>
+                                <span id="admin-user-count" class="badge"
+                                    style="background: #e0f2fe; color: #0369a1; padding: 3px 10px; border-radius: 12px; font-size: 0.78rem; font-weight: 700;">—</span>
+                            </div>
+                            <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                                <button id="btn-bulk-import-users" class="btn btn-secondary btn-sm"
+                                    style="background: #0f766e; color: white; border: none; padding: 6px 12px; border-radius: 6px; font-weight: 600; cursor: pointer;">
+                                    📥 Nhập hàng loạt (CSV)
+                                </button>
+                                <button id="btn-add-user" class="btn btn-primary btn-sm"><i data-lucide="plus"
+                                        style="width:16px;height:16px;margin-right:4px;"></i> Thêm tài khoản</button>
+                            </div>
                         </div>
                         <div class="card-body">
+                            <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 14px;">
+                                <input type="text" id="admin-search-input" class="form-control"
+                                    placeholder="🔍 Tìm theo mã nhân viên hoặc họ tên..."
+                                    style="flex: 1; min-width: 220px;">
+                                <select id="admin-company-filter" class="form-control" style="width: 220px;">
+                                    <option value="all">Tất cả công ty / đơn vị</option>
+                                    <option value="Tân Hồng Hà">Tân Hồng Hà</option>
+                                    <option value="Việt">Việt</option>
+                                    <option value="Xem Sơn">Xem Sơn</option>
+                                    <option value="VPS M">VPS M</option>
+                                    <option value="ITSS">ITSS</option>
+                                    <option value="Văn phòng VPS">Văn phòng VPS</option>
+                                </select>
+                            </div>
                             <div class="table-responsive"
                                 style="width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch;">
                                 <table class="data-table">
@@ -4713,6 +4742,7 @@
                                             <th>Tên hiển thị</th>
                                             <th>Chức vụ (Role)</th>
                                             <th>Phụ trách Công ty</th>
+                                            <th>Trạng thái</th>
                                             <th>Thao tác</th>
                                         </tr>
                                     </thead>
@@ -4759,7 +4789,11 @@
                                             <label>Cấp độ phân quyền</label>
                                             <select id="admin-form-role" class="form-control" required>
                                                 <option value="CEO">Chủ tịch / CEO (Toàn quyền)</option>
-                                                <option value="DIRECTOR">Giám đốc (Chỉ định công ty)</option>
+                                                <option value="CSO">Phó Chủ tịch / CSO (Xem tất cả)</option>
+                                                <option value="DIRECTOR">Giám đốc (Theo công ty)</option>
+                                                <option value="MANAGER">Trưởng phòng (Theo công ty)</option>
+                                                <option value="LEADER">Tổ trưởng (Theo công ty)</option>
+                                                <option value="STAFF">Nhân viên (Theo công ty)</option>
                                             </select>
                                         </div>
                                         <div class="form-group">
@@ -4774,12 +4808,48 @@
                                                 <option value="Văn phòng VPS">Văn phòng VPS</option>
                                             </select>
                                         </div>
+                                        <div class="form-group" style="display: flex; align-items: center; gap: 8px; padding-top: 24px;">
+                                            <input type="checkbox" id="admin-form-active" checked style="width: 18px; height: 18px;">
+                                            <label for="admin-form-active" style="margin: 0; font-weight: 600; cursor: pointer;">Cho phép đăng nhập (Hoạt động)</label>
+                                        </div>
                                     </div>
                                     <div style="display: flex; gap: 10px; justify-content: flex-end;">
                                         <button type="button" id="btn-cancel-user" class="btn btn-secondary">Hủy</button>
-                                        <button type="submit" class="btn btn-primary">Lưu thay đổi</button>
+                                        <button type="submit" class="btn btn-primary">Lưu lên Cloudflare D1</button>
                                     </div>
                                 </form>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bulk CSV Import Modal (for 200+ employees) -->
+                    <div id="admin-bulk-modal" class="hidden"
+                        style="position: fixed; inset: 0; background: rgba(15, 23, 42, 0.6); backdrop-filter: blur(2px); z-index: 2010; display: none; align-items: center; justify-content: center; padding: 16px;">
+                        <div class="card"
+                            style="width: min(640px, 100%); max-height: 90dvh; overflow-y: auto; border: 2px solid #0f766e; box-shadow: 0 24px 48px rgba(15, 23, 42, 0.35); margin: 0;">
+                            <div class="card-header" style="display: flex; justify-content: space-between; align-items: center;">
+                                <h3 style="margin: 0;">📥 Nhập Hàng Loạt Nhân Viên (CSV / Copy từ Excel)</h3>
+                                <button type="button" id="btn-close-bulk-modal"
+                                    style="background: none; border: none; font-size: 1.4rem; cursor: pointer; color: #64748b;">&times;</button>
+                            </div>
+                            <div class="card-body">
+                                <p style="font-size: 0.85rem; color: #475569; margin-top: 0;">
+                                    Mỗi dòng 1 tài khoản theo thứ tự 5 cột (phân tách bằng dấu phẩy <code>,</code> hoặc copy thẳng từ Excel):<br>
+                                    <strong><code>MA_NV,MAT_KHAU,HO_TEN,CHUC_VU,CONG_TY</code></strong><br>
+                                    <em>Ví dụ:</em> <code>NV001,Vps@2026,Nguyễn Văn A,STAFF,Tân Hồng Hà</code><br>
+                                    <em>Chức vụ hợp lệ:</em> <code>CEO</code>, <code>CSO</code>, <code>DIRECTOR</code>, <code>MANAGER</code>, <code>LEADER</code>, <code>STAFF</code>
+                                </p>
+                                <div style="margin-bottom: 10px;">
+                                    <input type="file" id="admin-bulk-file" accept=".csv,.txt" class="form-control">
+                                </div>
+                                <textarea id="admin-bulk-textarea" rows="8" class="form-control"
+                                    placeholder="NV001,Vps@2026,Nguyễn Văn A,STAFF,Tân Hồng Hà&#10;NV002,Vps@2026,Trần Thị B,MANAGER,Xem Sơn"
+                                    style="font-family: monospace; font-size: 0.82rem; width: 100%; box-sizing: border-box;"></textarea>
+                                <div id="admin-bulk-status" style="margin-top: 8px; font-size: 0.82rem; font-weight: 600; color: #0f766e; white-space: pre-line;"></div>
+                                <div style="display: flex; gap: 10px; justify-content: flex-end; margin-top: 14px;">
+                                    <button type="button" id="btn-cancel-bulk" class="btn btn-secondary">Đóng</button>
+                                    <button type="button" id="btn-submit-bulk" class="btn btn-primary" style="background: #0f766e; border-color: #0f766e;">Bắt đầu nhập lên D1</button>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -5351,7 +5421,7 @@
     <script src="js/google_sheets_live_data.js?v=1794370000"></script>
     <script src="js/data.js?v=1794370000"></script>
     <script src="js/google_sheets.js?v=1794370000"></script>
-    <script src="js/auth.js?v=1796637000"></script>
+    <script src="js/auth.js?v=1797145000"></script>
     <script src="js/filters.js?v=1788780000"></script>
     <script src="js/charts.js?v=1788780000"></script>
     <script src="js/overview.js?v=1794290000"></script>
@@ -5367,7 +5437,7 @@
     <script src="js/inventory.js?v=1794370000"></script>
     <script src="js/debt.js?v=1794370000"></script>
     <script src="js/hr.js?v=1791261000"></script>
-    <script src="js/admin.js?v=1797143000"></script>
+    <script src="js/admin.js?v=1797145000"></script>
     <script src="js/culture.js?v=1789950000"></script>
     <script src="js/iso.js?v=1788780000"></script>
     <script src="js/training.js?v=1789940000"></script>
@@ -5377,7 +5447,7 @@
     <script src="js/cashflow.js?v=1789600000"></script>
     <script src="js/notifications.js?v=1789960000"></script>
     <script src="js/assets.js?v=1789970000"></script>
-    <script src="js/app.js?v=1796637000"></script>
+    <script src="js/app.js?v=1797145000"></script>
     <script src="js/slice_matrix.js?v=1791264000"></script>
     <script src="js/reconciliation.js?v=1791262000"></script>
 
@@ -5889,6 +5959,39 @@
                 if (e.target === this) window.closeTemplateModal();
             });
         </script>
+
+        <!-- Self-Service Change Own Password Modal (available on every view for all 200 employees) -->
+        <div id="self-password-modal" class="hidden"
+            style="position: fixed; inset: 0; background: rgba(15, 23, 42, 0.6); backdrop-filter: blur(2px); z-index: 2020; display: none; align-items: center; justify-content: center; padding: 16px;">
+            <div class="card"
+                style="width: min(440px, 100%); border: 2px solid #2563eb; box-shadow: 0 24px 48px rgba(15, 23, 42, 0.35); margin: 0;">
+                <div class="card-header" style="display: flex; justify-content: space-between; align-items: center;">
+                    <h3 style="margin: 0;">🔑 Đổi Mật Khẩu Cá Nhân</h3>
+                    <button type="button" id="btn-close-self-pass"
+                        style="background: none; border: none; font-size: 1.4rem; cursor: pointer; color: #64748b;">&times;</button>
+                </div>
+                <div class="card-body">
+                    <form id="self-password-form">
+                        <div class="form-group" style="margin-bottom: 12px;">
+                            <label>Mật khẩu hiện tại</label>
+                            <input type="password" id="self-pass-current" class="form-control" required autocomplete="current-password">
+                        </div>
+                        <div class="form-group" style="margin-bottom: 12px;">
+                            <label>Mật khẩu mới (tối thiểu 6 ký tự)</label>
+                            <input type="password" id="self-pass-new" class="form-control" required autocomplete="new-password">
+                        </div>
+                        <div class="form-group" style="margin-bottom: 16px;">
+                            <label>Xác nhận mật khẩu mới</label>
+                            <input type="password" id="self-pass-confirm" class="form-control" required autocomplete="new-password">
+                        </div>
+                        <div style="display: flex; gap: 10px; justify-content: flex-end;">
+                            <button type="button" id="btn-cancel-self-pass" class="btn btn-secondary">Hủy</button>
+                            <button type="submit" class="btn btn-primary">Cập nhật mật khẩu</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
 
 </body>
 
