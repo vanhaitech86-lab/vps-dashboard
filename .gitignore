@@ -1,6 +1,6 @@
 node_modules/
-package.json
-package-lock.json
+.cloudflare/
+dist/
 test_dom.js
 test_scripts.js
 check_dashboard.js
@@ -19,3 +19,5 @@ unit_data_status_audit.json
 new_sheet_gids.json
 
 .env*
+cloudflare/cloudflared.exe
+cloudflare-dist/

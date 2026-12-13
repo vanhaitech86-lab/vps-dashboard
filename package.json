@@ -1,0 +1,19 @@
+{
+  "name": "vps-dashboard",
+  "private": true,
+  "type": "module",
+  "allowScripts": [
+    "workerd",
+    "esbuild"
+  ],
+  "scripts": {
+    "prepare:dist": "node scripts/build_cf_dist.mjs",
+    "build": "node scripts/build_cf_dist.mjs && cf build",
+    "deploy": "node scripts/build_cf_dist.mjs && cf deploy"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.0.0",
+    "cf": "^1.1.0",
+    "vite": "^7.0.0"
+  }
+}
