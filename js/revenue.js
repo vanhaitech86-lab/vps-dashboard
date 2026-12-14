@@ -8,7 +8,7 @@
 window.RevenueModule = {
     currentTab: 'company', // 'company' | 'department'
     currentDeptCompany: 'all',
-    currentDeptMonth: '10', // Mặc định tháng 10/2026 (Đã chốt sổ)
+    currentDeptMonth: '11', // Mặc định tháng 11/2026 (Đã chốt sổ)
     currentDeptWeek: 'all', // 'all' | '1' | '2' | '3' | '4' | '5'
     currentDeptMode: 'month', // 'month' | 'week' | 'year'
     expandedRows: new Set(),
@@ -1041,9 +1041,9 @@ window.RevenueModule = {
             else if (this.currentDeptMode === 'week') modeText = `Đang xem: Theo Tuần (${wTitle})`;
             else if (this.currentDeptMode === 'year') modeText = 'Đang xem: Lũy kế cả năm (YTD)';
 
-            const safeBadge = ['8', '9', '10'].includes(String(this.currentDeptMonth))
+            const safeBadge = ['8', '9', '10', '11'].includes(String(this.currentDeptMonth))
                 ? `🔒 Dữ liệu Tháng ${this.currentDeptMonth.padStart(2, '0')}/2026 đã chốt sổ (bảo toàn 100%)`
-                : (this.currentDeptMonth === '11' ? '⚡ Tháng 11 đang cập nhật theo tuần (T8, T9, T10 đã khóa bảo toàn)' : '');
+                : (this.currentDeptMonth === '12' ? '⚡ Tháng 12 đang cập nhật theo tuần (T8, T9, T10, T11 đã khóa bảo toàn)' : '');
 
             subTitle.textContent = `ĐVT: Triệu VNĐ • Kỳ báo cáo: ${mText}${wText} • ${modeText} ${safeBadge ? '• ' + safeBadge : ''}`;
         }
