@@ -66,8 +66,8 @@ window.RevenueModule = {
             weekWeights: { '1': 0.22, '2': 0.24, '3': 0.26, '4': 0.28, '5': 0.0 }
         },
         '10': {
-            name: 'Tháng 10/2026 (Kỳ hiện tại)',
-            isClosed: false,
+            name: 'Tháng 10/2026 (Chốt sổ)',
+            isClosed: true,
             // Số liệu từng tuần độc lập của Tháng 10
             weeks: {
                 '1': {

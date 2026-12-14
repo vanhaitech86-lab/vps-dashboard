@@ -3954,6 +3954,12 @@
   },
   "log": [
     {
+      "time": "2026-12-14 15:44:42",
+      "company": "ALL",
+      "event": "MANUAL_LOCK",
+      "detail": "Xác nhận chốt sổ chính thức Tháng 10/2026 cho 6 đơn vị: DS 47715.30 tr, LG 9051.66 tr (bảo toàn 100%)"
+    },
+    {
       "time": "2026-12-14 15:40:56",
       "company": "ALL",
       "event": "MANUAL_LOCK",
@@ -4308,5 +4314,5 @@
       "detail": "Lưu kỳ 10/2026"
     }
   ],
-  "last_updated": "2026-12-14 15:40:57"
+  "last_updated": "2026-12-14 15:44:42"
 }
