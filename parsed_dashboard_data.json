@@ -265,38 +265,38 @@
   },
   "debt_by_company": {
     "THH": {
-      "current": 27.74,
-      "overdue": 1.02,
+      "current": 29.81,
+      "overdue": 0.82,
       "bad": 0.0,
-      "total": 28.76,
-      "rawCurrent": 27738000000.0,
-      "rawOverdue": 1020000000.0,
+      "total": 30.63,
+      "rawCurrent": 29814000000.0,
+      "rawOverdue": 820000000.0,
       "rawBad": 0.0
     },
     "Viet": {
-      "current": 6.97,
-      "overdue": 1.25,
+      "current": 4.96,
+      "overdue": 2.42,
       "bad": 0.0,
-      "total": 8.22,
-      "rawCurrent": 6969000000.0,
-      "rawOverdue": 1253000000.0,
+      "total": 7.37,
+      "rawCurrent": 4958976236.0,
+      "rawOverdue": 2415893576.0,
       "rawBad": 0.0
     },
     "XemSon": {
-      "current": 6.87,
-      "overdue": 1.23,
+      "current": 6.07,
+      "overdue": 1.13,
       "bad": 0.0,
-      "total": 8.1,
-      "rawCurrent": 6869869967.0,
-      "rawOverdue": 1228921149.0,
+      "total": 7.2,
+      "rawCurrent": 6070563550.0,
+      "rawOverdue": 1127357296.0,
       "rawBad": 0.0
     },
     "VPSM": {
-      "current": 1.48,
+      "current": 1.41,
       "overdue": 0.0,
       "bad": 0.0,
-      "total": 1.48,
-      "rawCurrent": 1484586601.0,
+      "total": 1.41,
+      "rawCurrent": 1410197988.0,
       "rawOverdue": 0.0,
       "rawBad": 0.0
     },
@@ -756,32 +756,25 @@
           "value": 16994046106.0
         },
         {
-          "category": "option/phần mềm",
+          "category": "Option/phần mềm",
           "name": "",
           "unit": "",
           "qty": 494.0,
           "value": 1374655872.0
         },
         {
-          "category": "consumable",
+          "category": "Consumable",
           "name": "",
           "unit": "",
           "qty": 6136.0,
           "value": 5599070321.0
         },
         {
-          "category": "part",
+          "category": "Part",
           "name": "",
           "unit": "",
           "qty": 3460.0,
           "value": 2656161987.0
-        },
-        {
-          "category": "dự án",
-          "name": "",
-          "unit": "",
-          "qty": 198.0,
-          "value": 2243814831.0
         },
         {
           "category": "Khác",
@@ -789,47 +782,54 @@
           "unit": "",
           "qty": 218.0,
           "value": 14260539.0
+        },
+        {
+          "category": "Dự án",
+          "name": "",
+          "unit": "",
+          "qty": 198.0,
+          "value": 2243814831.0
         }
       ]
     },
     "Viet": {
       "total": 7.34,
-      "total_vnd": 7337817981.0,
-      "totalValue": 7337817981.0,
+      "total_vnd": 7337000943.0,
+      "totalValue": 7337000943.0,
       "totalItems": 5,
       "items": [
         {
           "category": "Máy",
           "name": "",
-          "unit": "Chiếc",
+          "unit": "PCS",
           "qty": 1002.0,
           "value": 3640096573.0
         },
         {
-          "category": "option/phần mềm",
+          "category": "Option/phần mềm",
           "name": "",
-          "unit": "Chiếc",
+          "unit": "PCS",
           "qty": 13.0,
           "value": 6127408.0
         },
         {
-          "category": "consumable",
+          "category": "Consumable",
           "name": "",
-          "unit": "Chiếc",
+          "unit": "PCS",
           "qty": 14785.0,
-          "value": 3160541102.0
+          "value": 3159724064.0
         },
         {
-          "category": "part",
+          "category": "Part",
           "name": "",
-          "unit": "Chiếc",
+          "unit": "PCS",
           "qty": 7105.0,
           "value": 385029316.0
         },
         {
-          "category": "khác",
+          "category": "Khác",
           "name": "",
-          "unit": "Chiếc",
+          "unit": "PCS",
           "qty": 1754.0,
           "value": 146023582.0
         }
@@ -886,52 +886,66 @@
       ]
     },
     "VPSM": {
-      "total": 5.12,
-      "total_vnd": 5122302829.0,
-      "totalValue": 5122302829.0,
-      "totalItems": 6,
+      "total": 6.34,
+      "total_vnd": 6340991266.0,
+      "totalValue": 6340991266.0,
+      "totalItems": 8,
       "items": [
         {
-          "category": "Máy Photocopy/in",
-          "name": "",
-          "unit": "PCS",
-          "qty": 285.0,
-          "value": 2180620492.0
+          "category": "Máy Photocopy",
+          "name": "Hp",
+          "unit": "Chiếc",
+          "qty": 30.0,
+          "value": 1318101133.0
         },
         {
-          "category": "option/phần mềm",
-          "name": "",
-          "unit": "PCS",
-          "qty": 29.0,
-          "value": 73301927.0
+          "category": "Máy Photocopy",
+          "name": "Fuji",
+          "unit": "Chiếc",
+          "qty": 26.0,
+          "value": 1129267967.0
         },
         {
-          "category": "consumable",
-          "name": "",
-          "unit": "PCS",
-          "qty": 1328.0,
-          "value": 2024084411.0
+          "category": "Máy in",
+          "name": "Pr2",
+          "unit": "Chiếc",
+          "qty": 22.0,
+          "value": 179623174.0
         },
         {
-          "category": "part",
-          "name": "",
-          "unit": "PCS",
-          "qty": 878.0,
-          "value": 408091336.0
+          "category": "Máy hủy",
+          "name": "HP",
+          "unit": "Chiếc",
+          "qty": 80.0,
+          "value": 175645140.0
         },
         {
-          "category": "Khác",
-          "name": "",
-          "unit": "PCS",
-          "qty": 1259.0,
-          "value": 246917158.0
+          "category": "Máy hủy",
+          "name": "Eba",
+          "unit": "Chiếc",
+          "qty": 3.0,
+          "value": 19590000.0
         },
         {
-          "category": "Dự án",
-          "name": "",
-          "unit": "PCS",
-          "qty": 6.0,
-          "value": 189287505.0
+          "category": "",
+          "name": "hp khác",
+          "unit": "",
+          "qty": 737.0,
+          "value": 1982837103.0
+        },
+        {
+          "category": "",
+          "name": "Fuji khác",
+          "unit": "",
+          "qty": 1021.0,
+          "value": 1192132354.0
+        },
+        {
+          "category": "",
+          "name": "Khác",
+          "unit": "",
+          "qty": 0.0,
+          "value": 343794395.0
         }
       ]
     },
@@ -943,66 +957,45 @@
       "items": []
     },
     "VPVPS": {
-      "total": 2.31,
-      "total_vnd": 2314498168.0,
-      "totalValue": 2314498168.0,
-      "totalItems": 8,
+      "total": 3.16,
+      "total_vnd": 3155313925.0,
+      "totalValue": 3155313925.0,
+      "totalItems": 5,
       "items": [
         {
           "category": "Máy",
-          "name": "HP",
+          "name": "",
           "unit": "PCS",
-          "qty": 9.0,
-          "value": 362945315.0
-        },
-        {
-          "category": "Máy",
-          "name": "FUJIFILM",
-          "unit": "PCS",
-          "qty": 16.0,
-          "value": 264287501.0
-        },
-        {
-          "category": "Máy",
-          "name": "Khác",
-          "unit": "PCS",
-          "qty": 8.0,
-          "value": 416682234.0
+          "qty": 63.0,
+          "value": 2334172945.0
         },
         {
           "category": "Option/phần mềm",
-          "name": "FUJIFILM",
+          "name": "",
           "unit": "PCS",
           "qty": 2.0,
           "value": 9587147.0
         },
         {
-          "category": "Comsumable",
-          "name": "FUJIFILM",
+          "category": "Consumable/ vật tư tiêu hao",
+          "name": "",
           "unit": "PCS",
-          "qty": 296.0,
-          "value": 592872264.0
+          "qty": 56.0,
+          "value": 190422264.0
         },
         {
-          "category": "Part",
-          "name": "HP",
+          "category": "Part/ Linh kiện",
+          "name": "",
           "unit": "PCS",
-          "qty": 1.0,
-          "value": 3008139.0
+          "qty": 146.0,
+          "value": 557455394.0
         },
         {
-          "category": "Part",
-          "name": "Khác",
+          "category": "Khác",
+          "name": "",
           "unit": "PCS",
-          "qty": 85.0,
-          "value": 64093175.0
-        },
-        {
-          "category": "Part",
-          "name": "FUJIFILM",
-          "unit": "PCS",
-          "qty": 150.0,
-          "value": 601022393.0
+          "qty": 82.0,
+          "value": 63676175.0
         }
       ]
     }
@@ -3243,7 +3236,7 @@
       "11",
       "Khác",
       "Khác",
-      "468.0"
+      "878.0"
     ],
     [
       "ITSS",
@@ -5379,22 +5372,24 @@
       "11/2026-W3": {
         "Viet": true,
         "XemSon": true,
-        "VPVPS": true
+        "VPVPS": true,
+        "ITSS": true
       },
       "11/2026-W4": {
         "THH": true,
         "Viet": true,
         "XemSon": true,
-        "VPSM": true
+        "VPSM": true,
+        "VPVPS": true
       }
     },
     "current": {
-      "THH": "11/2026-W1",
+      "THH": "11/2026-W2",
       "Viet": "11/2026",
       "XemSon": "11/2026",
       "VPSM": "12/2026-W1",
-      "ITSS": "11/2026-W3",
-      "VPVPS": "11/2026-W4"
+      "ITSS": "12/2026-W2",
+      "VPVPS": "12/2026-W2"
     },
     "snapshots": {
       "10/2026": {
@@ -7784,8 +7779,8 @@
             "note": "Cho thuê máy Công ty Việt",
             "ytd_ds": 15576.8,
             "ytd_lg": 9079.57,
-            "m8_ds": 3.28,
-            "m8_lg": -43.0,
+            "m8_ds": 90.83,
+            "m8_lg": -29.4,
             "plan_m_ds": 2592.0,
             "plan_m_lg": 1577.9,
             "plan_year_ds": 28000.0,
@@ -7798,8 +7793,8 @@
             "note": "Kênh online sàn TMĐT",
             "ytd_ds": 25672.93,
             "ytd_lg": 1629.54,
-            "m8_ds": 549.69,
-            "m8_lg": 25.82,
+            "m8_ds": 1126.7,
+            "m8_lg": 34.69,
             "plan_m_ds": 3600.0,
             "plan_m_lg": 264.0,
             "plan_year_ds": 36000.0,
@@ -7812,8 +7807,8 @@
             "note": "Kinh doanh tổng hợp",
             "ytd_ds": 19083.11,
             "ytd_lg": 1500.14,
-            "m8_ds": 264.56,
-            "m8_lg": 68.93,
+            "m8_ds": 794.21,
+            "m8_lg": 70.11,
             "plan_m_ds": 3450.0,
             "plan_m_lg": 310.5,
             "plan_year_ds": 36000.0,
@@ -7826,8 +7821,8 @@
             "note": "Bán lẻ tại điểm bán",
             "ytd_ds": 1055.13,
             "ytd_lg": 502.37,
-            "m8_ds": 6.8,
-            "m8_lg": 0.77,
+            "m8_ds": 24.85,
+            "m8_lg": 13.36,
             "plan_m_ds": 600.0,
             "plan_m_lg": 82.5,
             "plan_year_ds": 6000.0,
@@ -7966,10 +7961,10 @@
             "comp": "XemSon",
             "name": "Kinh doanh sỉ (KD sỉ)",
             "note": "Phân phối thiết bị Xesco",
-            "ytd_ds": 34456.0,
-            "ytd_lg": 5983.0,
-            "m8_ds": 721.0,
-            "m8_lg": 108.0,
+            "ytd_ds": 35593.0,
+            "ytd_lg": 6098.0,
+            "m8_ds": 1858.0,
+            "m8_lg": 223.0,
             "plan_m_ds": 6600.0,
             "plan_m_lg": 630.0,
             "plan_year_ds": 66000.0,
@@ -7980,10 +7975,10 @@
             "comp": "XemSon",
             "name": "Kỹ thuật thuê máy (KT)",
             "note": "Máy thuê kỹ thuật Xesco",
-            "ytd_ds": 17434.0,
-            "ytd_lg": 11209.0,
-            "m8_ds": 38.0,
-            "m8_lg": 23.0,
+            "ytd_ds": 17534.0,
+            "ytd_lg": 11268.0,
+            "m8_ds": 138.0,
+            "m8_lg": 82.0,
             "plan_m_ds": 3400.0,
             "plan_m_lg": 2108.0,
             "plan_year_ds": 34000.0,
@@ -8008,10 +8003,10 @@
             "comp": "XemSon",
             "name": "Dịch vụ kỹ thuật Xem Sơn",
             "note": "Kỹ thuật dịch vụ máy VP",
-            "ytd_ds": 12935.0,
-            "ytd_lg": 5353.0,
-            "m8_ds": 316.0,
-            "m8_lg": 110.0,
+            "ytd_ds": 13339.0,
+            "ytd_lg": 5495.0,
+            "m8_ds": 720.0,
+            "m8_lg": 252.0,
             "plan_m_ds": 2600.0,
             "plan_m_lg": 858.0,
             "plan_year_ds": 26000.0,
@@ -8036,10 +8031,10 @@
             "comp": "XemSon",
             "name": "KD Online Xem Sơn",
             "note": "Thương mại điện tử Xesco",
-            "ytd_ds": 30219.0,
-            "ytd_lg": 1022.0,
-            "m8_ds": 659.0,
-            "m8_lg": 27.0,
+            "ytd_ds": 31510.0,
+            "ytd_lg": 1070.0,
+            "m8_ds": 1950.0,
+            "m8_lg": 75.0,
             "plan_m_ds": 2400.0,
             "plan_m_lg": 120.0,
             "plan_year_ds": 24000.0,
@@ -8050,9 +8045,9 @@
             "comp": "XemSon",
             "name": "Dự án Xesco",
             "note": "Gói thầu thiết bị miền Nam",
-            "ytd_ds": 11268.0,
+            "ytd_ds": 11370.0,
             "ytd_lg": 3142.0,
-            "m8_ds": 288.0,
+            "m8_ds": 390.0,
             "m8_lg": 40.0,
             "plan_m_ds": 0.0,
             "plan_m_lg": 0.0,
@@ -8064,10 +8059,10 @@
             "comp": "XemSon",
             "name": "Bán máy lẻ Xem Sơn",
             "note": "Bán lẻ thiết bị văn phòng",
-            "ytd_ds": 3899.0,
-            "ytd_lg": 1004.0,
-            "m8_ds": 28.0,
-            "m8_lg": 5.0,
+            "ytd_ds": 4115.0,
+            "ytd_lg": 1047.0,
+            "m8_ds": 244.0,
+            "m8_lg": 48.0,
             "plan_m_ds": 1000.0,
             "plan_m_lg": 150.0,
             "plan_year_ds": 10000.0,
@@ -8616,8 +8611,8 @@
             "note": "Cho thuê máy Công ty Việt",
             "ytd_ds": 15576.8,
             "ytd_lg": 9079.57,
-            "m8_ds": 3.28,
-            "m8_lg": -43.0,
+            "m8_ds": 90.83,
+            "m8_lg": -29.4,
             "plan_m_ds": 2592.0,
             "plan_m_lg": 1577.9,
             "plan_year_ds": 28000.0,
@@ -8630,8 +8625,8 @@
             "note": "Kênh online sàn TMĐT",
             "ytd_ds": 25672.93,
             "ytd_lg": 1629.54,
-            "m8_ds": 549.69,
-            "m8_lg": 25.82,
+            "m8_ds": 1126.7,
+            "m8_lg": 34.69,
             "plan_m_ds": 3600.0,
             "plan_m_lg": 264.0,
             "plan_year_ds": 36000.0,
@@ -8644,8 +8639,8 @@
             "note": "Kinh doanh tổng hợp",
             "ytd_ds": 19083.11,
             "ytd_lg": 1500.14,
-            "m8_ds": 264.56,
-            "m8_lg": 68.93,
+            "m8_ds": 794.21,
+            "m8_lg": 70.11,
             "plan_m_ds": 3450.0,
             "plan_m_lg": 310.5,
             "plan_year_ds": 36000.0,
@@ -8658,8 +8653,8 @@
             "note": "Bán lẻ tại điểm bán",
             "ytd_ds": 1055.13,
             "ytd_lg": 502.37,
-            "m8_ds": 6.8,
-            "m8_lg": 0.77,
+            "m8_ds": 24.85,
+            "m8_lg": 13.36,
             "plan_m_ds": 600.0,
             "plan_m_lg": 82.5,
             "plan_year_ds": 6000.0,
@@ -8798,10 +8793,10 @@
             "comp": "XemSon",
             "name": "Kinh doanh sỉ (KD sỉ)",
             "note": "Phân phối thiết bị Xesco",
-            "ytd_ds": 34456.0,
-            "ytd_lg": 5983.0,
-            "m8_ds": 721.0,
-            "m8_lg": 108.0,
+            "ytd_ds": 35593.0,
+            "ytd_lg": 6098.0,
+            "m8_ds": 1858.0,
+            "m8_lg": 223.0,
             "plan_m_ds": 6600.0,
             "plan_m_lg": 630.0,
             "plan_year_ds": 66000.0,
@@ -8812,10 +8807,10 @@
             "comp": "XemSon",
             "name": "Kỹ thuật thuê máy (KT)",
             "note": "Máy thuê kỹ thuật Xesco",
-            "ytd_ds": 17434.0,
-            "ytd_lg": 11209.0,
-            "m8_ds": 38.0,
-            "m8_lg": 23.0,
+            "ytd_ds": 17534.0,
+            "ytd_lg": 11268.0,
+            "m8_ds": 138.0,
+            "m8_lg": 82.0,
             "plan_m_ds": 3400.0,
             "plan_m_lg": 2108.0,
             "plan_year_ds": 34000.0,
@@ -8840,10 +8835,10 @@
             "comp": "XemSon",
             "name": "Dịch vụ kỹ thuật Xem Sơn",
             "note": "Kỹ thuật dịch vụ máy VP",
-            "ytd_ds": 12935.0,
-            "ytd_lg": 5353.0,
-            "m8_ds": 316.0,
-            "m8_lg": 110.0,
+            "ytd_ds": 13339.0,
+            "ytd_lg": 5495.0,
+            "m8_ds": 720.0,
+            "m8_lg": 252.0,
             "plan_m_ds": 2600.0,
             "plan_m_lg": 858.0,
             "plan_year_ds": 26000.0,
@@ -8868,10 +8863,10 @@
             "comp": "XemSon",
             "name": "KD Online Xem Sơn",
             "note": "Thương mại điện tử Xesco",
-            "ytd_ds": 30219.0,
-            "ytd_lg": 1022.0,
-            "m8_ds": 659.0,
-            "m8_lg": 27.0,
+            "ytd_ds": 31510.0,
+            "ytd_lg": 1070.0,
+            "m8_ds": 1950.0,
+            "m8_lg": 75.0,
             "plan_m_ds": 2400.0,
             "plan_m_lg": 120.0,
             "plan_year_ds": 24000.0,
@@ -8882,9 +8877,9 @@
             "comp": "XemSon",
             "name": "Dự án Xesco",
             "note": "Gói thầu thiết bị miền Nam",
-            "ytd_ds": 11268.0,
+            "ytd_ds": 11370.0,
             "ytd_lg": 3142.0,
-            "m8_ds": 288.0,
+            "m8_ds": 390.0,
             "m8_lg": 40.0,
             "plan_m_ds": 0.0,
             "plan_m_lg": 0.0,
@@ -8896,10 +8891,10 @@
             "comp": "XemSon",
             "name": "Bán máy lẻ Xem Sơn",
             "note": "Bán lẻ thiết bị văn phòng",
-            "ytd_ds": 3899.0,
-            "ytd_lg": 1004.0,
-            "m8_ds": 28.0,
-            "m8_lg": 5.0,
+            "ytd_ds": 4115.0,
+            "ytd_lg": 1047.0,
+            "m8_ds": 244.0,
+            "m8_lg": 48.0,
             "plan_m_ds": 1000.0,
             "plan_m_lg": 150.0,
             "plan_year_ds": 10000.0,
@@ -9030,10 +9025,10 @@
             "comp": "VPSM",
             "name": "Kinh doanh máy - bán buôn",
             "note": "Bán buôn máy VPS Miền Trung",
-            "ytd_ds": 6667.0,
+            "ytd_ds": 10042.0,
             "ytd_lg": 600.0,
-            "m8_ds": 736.0,
-            "m8_lg": 52.0,
+            "m8_ds": 770.0,
+            "m8_lg": 55.0,
             "plan_m_ds": 1089.8,
             "plan_m_lg": 75.0,
             "plan_year_ds": 10000.0,
@@ -9044,10 +9039,10 @@
             "comp": "VPSM",
             "name": "Kinh doanh linh kiện - bán buôn",
             "note": "Bán buôn linh kiện mực in",
-            "ytd_ds": 2333.0,
+            "ytd_ds": 2555.0,
             "ytd_lg": 300.0,
-            "m8_ds": 192.0,
-            "m8_lg": 40.0,
+            "m8_ds": 209.0,
+            "m8_lg": 44.0,
             "plan_m_ds": 149.9,
             "plan_m_lg": 38.0,
             "plan_year_ds": 3500.0,
@@ -9058,10 +9053,10 @@
             "comp": "VPSM",
             "name": "Thuê máy Miền Trung",
             "note": "Thuê máy khu vực miền Trung",
-            "ytd_ds": 800.0,
+            "ytd_ds": 1092.0,
             "ytd_lg": 520.0,
-            "m8_ds": 110.0,
-            "m8_lg": 70.0,
+            "m8_ds": 146.0,
+            "m8_lg": 121.0,
             "plan_m_ds": 197.0,
             "plan_m_lg": 65.0,
             "plan_year_ds": 1200.0,
@@ -9072,10 +9067,10 @@
             "comp": "VPSM",
             "name": "Dịch vụ kỹ thuật VPSM",
             "note": "Bảo trì sửa chữa máy",
-            "ytd_ds": 1800.0,
+            "ytd_ds": 2397.0,
             "ytd_lg": 900.0,
-            "m8_ds": 211.0,
-            "m8_lg": 90.0,
+            "m8_ds": 191.0,
+            "m8_lg": 97.0,
             "plan_m_ds": 350.0,
             "plan_m_lg": 112.0,
             "plan_year_ds": 2700.0,
@@ -9086,10 +9081,10 @@
             "comp": "VPSM",
             "name": "Dịch vụ toàn phần VPSM",
             "note": "Hợp đồng bảo trì trọn gói",
-            "ytd_ds": 533.0,
+            "ytd_ds": 654.0,
             "ytd_lg": 313.0,
-            "m8_ds": 60.0,
-            "m8_lg": 40.0,
+            "m8_ds": 63.0,
+            "m8_lg": 45.0,
             "plan_m_ds": 67.0,
             "plan_m_lg": 39.0,
             "plan_year_ds": 800.0,
@@ -9100,9 +9095,9 @@
             "comp": "VPSM",
             "name": "Shopee-Online VPSM",
             "note": "Gian hàng Shopee Miền Trung",
-            "ytd_ds": 933.0,
+            "ytd_ds": 1188.0,
             "ytd_lg": 56.0,
-            "m8_ds": 24.0,
+            "m8_ds": 36.0,
             "m8_lg": 1.0,
             "plan_m_ds": 158.0,
             "plan_m_lg": 7.0,
@@ -9114,14 +9109,62 @@
             "comp": "VPSM",
             "name": "Bán lẻ VPS Miền Trung",
             "note": "Bán lẻ tại showroom",
-            "ytd_ds": 400.0,
+            "ytd_ds": 659.0,
             "ytd_lg": 72.0,
-            "m8_ds": 43.0,
-            "m8_lg": 4.0,
+            "m8_ds": 54.0,
+            "m8_lg": 13.0,
             "plan_m_ds": 103.0,
             "plan_m_lg": 9.0,
             "plan_year_ds": 600.0,
             "plan_year_lg": 108.0
+          }
+        ]
+      },
+      "12/2026-W2": {
+        "ITSS": [
+          {
+            "deptId": "phan_phoi",
+            "comp": "ITSS",
+            "name": "Outsourcing",
+            "note": "",
+            "ytd_ds": 4985.0,
+            "ytd_lg": 1731.0,
+            "m8_ds": 30.0,
+            "m8_lg": -14.0,
+            "plan_m_ds": 600.0,
+            "plan_m_lg": 175.0,
+            "plan_year_ds": 5400.0,
+            "plan_year_lg": 1500.0
+          },
+          {
+            "deptId": "du_an",
+            "comp": "ITSS",
+            "name": "Dự án CNTT ITSS",
+            "note": "Giải pháp phần mềm và mạng",
+            "ytd_ds": 0.0,
+            "ytd_lg": 0.0,
+            "m8_ds": 0.0,
+            "m8_lg": 0.0,
+            "plan_m_ds": 105.0,
+            "plan_m_lg": 0.0,
+            "plan_year_ds": 0.0,
+            "plan_year_lg": 0.0
+          }
+        ],
+        "VPVPS": [
+          {
+            "deptId": "khac",
+            "comp": "VPVPS",
+            "name": "VP VPS - Hoạt động KD",
+            "note": "Bán nội bộ, xuất khẩu, thương mại",
+            "ytd_ds": 59938.0,
+            "ytd_lg": 4349.0,
+            "m8_ds": 6953.0,
+            "m8_lg": 110.6,
+            "plan_m_ds": 5000.0,
+            "plan_m_lg": 500.0,
+            "plan_year_ds": 100000.0,
+            "plan_year_lg": 5000.0
           }
         ]
       }
@@ -9129,20 +9172,20 @@
   },
   "historical_vault": {
     "created_at": "2026-11-09 08:16:15",
-    "last_updated": "2026-12-07 16:50:39",
+    "last_updated": "2026-12-14 15:15:08",
     "units": {
       "THH": {
         "company": "THH",
         "companyName": "Tân Hồng Hà",
         "periods": {
           "10/2026": {
-            "recorded_at": "2026-12-07 16:50:39",
+            "recorded_at": "2026-12-14 15:15:08",
             "ds_7pb_kh_trieu": 48983.0,
             "ds_7pb_th_trieu": 20849.1,
             "lg_7pb_kh_trieu": 6402.3,
             "lg_7pb_th_trieu": 3312.1,
             "debt_10_2026_vnd": 27755000000.0,
-            "debt_latest_vnd": 28760000000.0,
+            "debt_latest_vnd": 30630000000.0,
             "debt_by_month": {
               "08/2026": {
                 "current": 11893000000.0,
@@ -9169,10 +9212,10 @@
                 "total": 30689000000.0
               },
               "12/2026": {
-                "current": 27738000000.0,
-                "overdue": 1020000000.0,
+                "current": 29814000000.0,
+                "overdue": 820000000.0,
                 "bad": 0.0,
-                "total": 28758000000.0
+                "total": 30634000000.0
               }
             },
             "inventory_vnd": 28882009656.0,
@@ -9186,13 +9229,13 @@
           }
         },
         "latest_snapshot": {
-          "recorded_at": "2026-12-07 16:50:39",
+          "recorded_at": "2026-12-14 15:15:08",
           "ds_7pb_kh_trieu": 48983.0,
           "ds_7pb_th_trieu": 20849.1,
           "lg_7pb_kh_trieu": 6402.3,
           "lg_7pb_th_trieu": 3312.1,
           "debt_10_2026_vnd": 27755000000.0,
-          "debt_latest_vnd": 28760000000.0,
+          "debt_latest_vnd": 30630000000.0,
           "debt_by_month": {
             "08/2026": {
               "current": 11893000000.0,
@@ -9219,10 +9262,10 @@
               "total": 30689000000.0
             },
             "12/2026": {
-              "current": 27738000000.0,
-              "overdue": 1020000000.0,
+              "current": 29814000000.0,
+              "overdue": 820000000.0,
               "bad": 0.0,
-              "total": 28758000000.0
+              "total": 30634000000.0
             }
           },
           "inventory_vnd": 28882009656.0,
@@ -9240,13 +9283,13 @@
         "companyName": "Việt",
         "periods": {
           "10/2026": {
-            "recorded_at": "2026-12-07 16:50:39",
+            "recorded_at": "2026-12-14 15:15:08",
             "ds_7pb_kh_trieu": 9808.0,
             "ds_7pb_th_trieu": 6433.6,
             "lg_7pb_kh_trieu": 2206.8,
             "lg_7pb_th_trieu": 1368.06,
             "debt_10_2026_vnd": 6148383973.0,
-            "debt_latest_vnd": 8220000000.000001,
+            "debt_latest_vnd": 7370000000.0,
             "debt_by_month": {
               "08/2026": {
                 "current": 3975482293.0,
@@ -9273,13 +9316,13 @@
                 "total": 7856412989.0
               },
               "12/2026": {
-                "current": 6969000000.0,
-                "overdue": 1253000000.0,
+                "current": 4958976236.0,
+                "overdue": 2415893576.0,
                 "bad": 0.0,
-                "total": 8222000000.0
+                "total": 7374869812.0
               }
             },
-            "inventory_vnd": 7337817981.0,
+            "inventory_vnd": 7337000943.0,
             "hr_total": 40,
             "hr_official": 39,
             "hr_probation": 1,
@@ -9290,13 +9333,13 @@
           }
         },
         "latest_snapshot": {
-          "recorded_at": "2026-12-07 16:50:39",
+          "recorded_at": "2026-12-14 15:15:08",
           "ds_7pb_kh_trieu": 9808.0,
           "ds_7pb_th_trieu": 6433.6,
           "lg_7pb_kh_trieu": 2206.8,
           "lg_7pb_th_trieu": 1368.06,
           "debt_10_2026_vnd": 6148383973.0,
-          "debt_latest_vnd": 8220000000.000001,
+          "debt_latest_vnd": 7370000000.0,
           "debt_by_month": {
             "08/2026": {
               "current": 3975482293.0,
@@ -9323,13 +9366,13 @@
               "total": 7856412989.0
             },
             "12/2026": {
-              "current": 6969000000.0,
-              "overdue": 1253000000.0,
+              "current": 4958976236.0,
+              "overdue": 2415893576.0,
               "bad": 0.0,
-              "total": 8222000000.0
+              "total": 7374869812.0
             }
           },
-          "inventory_vnd": 7337817981.0,
+          "inventory_vnd": 7337000943.0,
           "hr_total": 40,
           "hr_official": 39,
           "hr_probation": 1,
@@ -9344,13 +9387,13 @@
         "companyName": "Xem Sơn",
         "periods": {
           "10/2026": {
-            "recorded_at": "2026-12-07 16:50:39",
+            "recorded_at": "2026-12-14 15:15:08",
             "ds_7pb_kh_trieu": 14700.0,
             "ds_7pb_th_trieu": 12130.0,
             "lg_7pb_kh_trieu": 3588.0,
             "lg_7pb_th_trieu": 3069.0,
             "debt_10_2026_vnd": 8574768266.0,
-            "debt_latest_vnd": 8100000000.0,
+            "debt_latest_vnd": 7200000000.0,
             "debt_by_month": {
               "09/2026": {
                 "current": 11508057117.0,
@@ -9371,10 +9414,10 @@
                 "total": 7339008357.0
               },
               "12/2026": {
-                "current": 6869869967.0,
-                "overdue": 1228921149.0,
+                "current": 6070563550.0,
+                "overdue": 1127357296.0,
                 "bad": 0.0,
-                "total": 8098791116.0
+                "total": 7197920846.0
               }
             },
             "inventory_vnd": 26981749265.0,
@@ -9388,13 +9431,13 @@
           }
         },
         "latest_snapshot": {
-          "recorded_at": "2026-12-07 16:50:39",
+          "recorded_at": "2026-12-14 15:15:08",
           "ds_7pb_kh_trieu": 14700.0,
           "ds_7pb_th_trieu": 12130.0,
           "lg_7pb_kh_trieu": 3588.0,
           "lg_7pb_th_trieu": 3069.0,
           "debt_10_2026_vnd": 8574768266.0,
-          "debt_latest_vnd": 8100000000.0,
+          "debt_latest_vnd": 7200000000.0,
           "debt_by_month": {
             "09/2026": {
               "current": 11508057117.0,
@@ -9415,10 +9458,10 @@
               "total": 7339008357.0
             },
             "12/2026": {
-              "current": 6869869967.0,
-              "overdue": 1228921149.0,
+              "current": 6070563550.0,
+              "overdue": 1127357296.0,
               "bad": 0.0,
-              "total": 8098791116.0
+              "total": 7197920846.0
             }
           },
           "inventory_vnd": 26981749265.0,
@@ -9436,13 +9479,13 @@
         "companyName": "VPS M",
         "periods": {
           "10/2026": {
-            "recorded_at": "2026-12-07 16:50:39",
+            "recorded_at": "2026-12-14 15:15:08",
             "ds_7pb_kh_trieu": 2360.0,
             "ds_7pb_th_trieu": 2147.6,
             "lg_7pb_kh_trieu": 727.0,
             "lg_7pb_th_trieu": 664.5,
             "debt_10_2026_vnd": 1762398047.0,
-            "debt_latest_vnd": 1480000000.0,
+            "debt_latest_vnd": 1410000000.0,
             "debt_by_month": {
               "09/2026": {
                 "current": 1648229466.0,
@@ -9457,30 +9500,30 @@
                 "total": 1762398047.0
               },
               "11/2026": {
-                "current": 1484586601.0,
+                "current": 1410197988.0,
                 "overdue": 0.0,
                 "bad": 0.0,
-                "total": 1484586601.0
+                "total": 1410197988.0
               }
             },
-            "inventory_vnd": 5122302829.0,
+            "inventory_vnd": 6340991266.0,
             "hr_total": 10,
             "hr_official": 10,
             "hr_probation": 0,
             "customers_kh": 339,
             "customers_may": 687,
-            "products_vnd": 660.0,
+            "products_vnd": 1070.0,
             "expense_vnd": 183300000.0
           }
         },
         "latest_snapshot": {
-          "recorded_at": "2026-12-07 16:50:39",
+          "recorded_at": "2026-12-14 15:15:08",
           "ds_7pb_kh_trieu": 2360.0,
           "ds_7pb_th_trieu": 2147.6,
           "lg_7pb_kh_trieu": 727.0,
           "lg_7pb_th_trieu": 664.5,
           "debt_10_2026_vnd": 1762398047.0,
-          "debt_latest_vnd": 1480000000.0,
+          "debt_latest_vnd": 1410000000.0,
           "debt_by_month": {
             "09/2026": {
               "current": 1648229466.0,
@@ -9495,19 +9538,19 @@
               "total": 1762398047.0
             },
             "11/2026": {
-              "current": 1484586601.0,
+              "current": 1410197988.0,
               "overdue": 0.0,
               "bad": 0.0,
-              "total": 1484586601.0
+              "total": 1410197988.0
             }
           },
-          "inventory_vnd": 5122302829.0,
+          "inventory_vnd": 6340991266.0,
           "hr_total": 10,
           "hr_official": 10,
           "hr_probation": 0,
           "customers_kh": 339,
           "customers_may": 687,
-          "products_vnd": 660.0,
+          "products_vnd": 1070.0,
           "expense_vnd": 183300000.0
         }
       },
@@ -9516,7 +9559,7 @@
         "companyName": "ITSS",
         "periods": {
           "10/2026": {
-            "recorded_at": "2026-12-07 16:50:39",
+            "recorded_at": "2026-12-14 15:15:08",
             "ds_7pb_kh_trieu": 705.0,
             "ds_7pb_th_trieu": 484.0,
             "lg_7pb_kh_trieu": 198.0,
@@ -9560,7 +9603,7 @@
           }
         },
         "latest_snapshot": {
-          "recorded_at": "2026-12-07 16:50:39",
+          "recorded_at": "2026-12-14 15:15:08",
           "ds_7pb_kh_trieu": 705.0,
           "ds_7pb_th_trieu": 484.0,
           "lg_7pb_kh_trieu": 198.0,
@@ -9608,7 +9651,7 @@
         "companyName": "Văn phòng VPS",
         "periods": {
           "10/2026": {
-            "recorded_at": "2026-12-07 16:50:39",
+            "recorded_at": "2026-12-14 15:15:08",
             "ds_7pb_kh_trieu": 5000.0,
             "ds_7pb_th_trieu": 5671.0,
             "lg_7pb_kh_trieu": 500.0,
@@ -9641,7 +9684,7 @@
                 "total": 182823315.0
               }
             },
-            "inventory_vnd": 2314498168.0,
+            "inventory_vnd": 3155313925.0,
             "hr_total": 18,
             "hr_official": 18,
             "hr_probation": 0,
@@ -9652,7 +9695,7 @@
           }
         },
         "latest_snapshot": {
-          "recorded_at": "2026-12-07 16:50:39",
+          "recorded_at": "2026-12-14 15:15:08",
           "ds_7pb_kh_trieu": 5000.0,
           "ds_7pb_th_trieu": 5671.0,
           "lg_7pb_kh_trieu": 500.0,
@@ -9685,7 +9728,7 @@
               "total": 182823315.0
             }
           },
-          "inventory_vnd": 2314498168.0,
+          "inventory_vnd": 3155313925.0,
           "hr_total": 18,
           "hr_official": 18,
           "hr_probation": 0,
@@ -9697,6 +9740,50 @@
       }
     },
     "audit_log": [
+      {
+        "timestamp": "2026-12-14 15:15:08",
+        "company": "VPSM",
+        "companyName": "VPS Miền Trung",
+        "module": "2. 7 Phòng ban (DS & LG)",
+        "period": "10/2026",
+        "metric": "Chốt sổ chính thức Doanh số & Lãi gộp Tháng 10/2026",
+        "oldValue": "DS T10: 1.895,00 tr | LG: 221,00 tr",
+        "newValue": "DS KH: 2.360,00 tr | DS TH: 2.147,60 tr (91,0%) | LG KH: 727,00 tr | LG TH: 664,50 tr (91,4%)",
+        "status": "ĐÃ CHỐT SỔ THÁNG 10"
+      },
+      {
+        "timestamp": "2026-12-14 15:15:08",
+        "company": "VPVPS",
+        "companyName": "Văn phòng VPS",
+        "module": "5. Tồn kho Vật tư",
+        "period": "10/2026",
+        "metric": "Tổng Giá trị Tồn kho T10",
+        "oldValue": "2.31 tỷ VNĐ",
+        "newValue": "3.16 tỷ VNĐ",
+        "status": "CẬP NHẬT TỒN KHO T10"
+      },
+      {
+        "timestamp": "2026-12-14 15:15:08",
+        "company": "VPSM",
+        "companyName": "VPS M",
+        "module": "5. Tồn kho Vật tư",
+        "period": "10/2026",
+        "metric": "Tổng Giá trị Tồn kho T10",
+        "oldValue": "5.12 tỷ VNĐ",
+        "newValue": "6.34 tỷ VNĐ",
+        "status": "CẬP NHẬT TỒN KHO T10"
+      },
+      {
+        "timestamp": "2026-12-14 15:15:08",
+        "company": "Viet",
+        "companyName": "Việt",
+        "module": "5. Tồn kho Vật tư",
+        "period": "10/2026",
+        "metric": "Tổng Giá trị Tồn kho T10",
+        "oldValue": "7.34 tỷ VNĐ",
+        "newValue": "7.34 tỷ VNĐ",
+        "status": "CẬP NHẬT TỒN KHO T10"
+      },
       {
         "timestamp": "2026-12-07 16:50:39",
         "company": "VPSM",
